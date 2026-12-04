@@ -35,8 +35,9 @@ Sonra: değerin arkasındaki SQL, ekiple paylaşım (herkes kendi BigQuery eriş
 
 ## Proje yönetimi açısından
 
-- **Bütçe–ilerleme farkı, kazanılmış değer analizinin (earned value) sade hâlidir.** Örnekteki Liman projesinde bütçe 4,8 milyon TL, harcanan (AC) 3,36 milyon TL, biten işin değeri (EV) 1,92 milyon TL. Maliyet performans endeksi CPI = EV / AC = 0,57: harcanan her 1 liraya 57 kuruşluk iş. Bu hız sürerse proje yaklaşık 8,4 milyon TL'de biter (EAC = BAC / CPI). İlerleme burada iş kalemi sayısıyla ölçülür; efor puanıyla ağırlıklandırmak daha doğru bir EV verir.
-- **Sıfır, "sorun yok" demek değil.** Örnek veride takvim sapması ve kapsam büyümesi her projede sıfır görünüyor: tahmini bitiş tarihleri hiç güncellenmemiş, Eylül'den beri yeni iş kalemi açılmamış. Öngörülen bütçe sapması da takvime dayandığı için panoya girmedi. Güvenmediğiniz rakamı panoya koymayın.
+- **Bütçe–ilerleme farkı, kazanılmış değer analizinin (earned value) sade hâlidir.** Örnekteki Liman projesinde bütçe 4,8 milyon TL, harcanan (AC) 3,36 milyon TL, biten işin değeri (EV) 1,92 milyon TL. Maliyet performans endeksi CPI = EV / AC = 0,57: harcanan her 1 liraya 57 kuruşluk iş. Bu verimlilik sürerse proje yaklaşık 8,4 milyon TL'de biter (EAC = BAC / CPI); bu tahmin takvime bağlı değildir. Bütçede kalmak için kalan işte CPI 2,0 gerekir (TCPI). Panoda yalnız bütçe–ilerleme farkı durur; bu hesaplar aynı iki sayıdan çıkar.
+- **İki sınır.** İlerleme iş kalemi sayısıyla ölçülür, efor ağırlığı yoktur; gerçek projede EV'yi efor puanıyla ya da kilometre taşlarıyla hesaplayın. Güvenilir bir takvim olmadığı için planlanan değer (PV) ve SPI de yoktur.
+- **Sıfır, "sorun yok" demek değil.** Örnek veride takvim sapması ve kapsam büyümesi her projede sıfır görünüyor: tahmini bitiş tarihleri hiç güncellenmemiş, Eylül'den beri yeni iş kalemi açılmamış. Tahmini bitiş tarihine dayanan bütçe öngörüsü de panoya girmedi (CPI'ya dayalı EAC takvimden bağımsızdır, yukarıda). Güvenmediğiniz rakamı panoya koymayın.
 - **Harcama verisi bir hafta geriden gelir.** Panoda küçük bir notla durur; zamanlanmış görev de bunu hesaba katar.
 
 ## Örnek veri
