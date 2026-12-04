@@ -1,0 +1,284 @@
+hata_id,proje_id,baslik,oncelik,durum,acilis_tarihi,cozulme_tarihi
+B00001,P01,Bakım iş emri hatası,Kritik,Açık,2026-11-09,
+B00002,P01,Yat sahibi portalı hatası,Kritik,Açık,2026-04-28,
+B00003,P01,Mobil giriş hatası,Düşük,Çözüldü,2026-07-10,2026-08-20
+B00004,P01,Bakım iş emri hatası,Düşük,Çözüldü,2026-10-28,2026-11-07
+B00005,P01,Yat sahibi portalı hatası,Düşük,Çözüldü,2026-06-03,2026-06-04
+B00006,P01,Yat sahibi portalı hatası,Yüksek,Çözüldü,2026-10-11,2026-11-06
+B00007,P01,Tekne bağlama planı hatası,Orta,Açık,2026-04-16,
+B00008,P01,Bakım iş emri hatası,Orta,Çözüldü,2026-10-04,2026-11-17
+B00009,P01,Rıhtım doluluk haritası hatası,Orta,Çözüldü,2026-06-18,2026-11-22
+B00010,P01,Liman ücret tarifesi hatası,Düşük,Çözüldü,2026-10-27,2026-10-31
+B00011,P01,Rıhtım doluluk haritası hatası,Düşük,Açık,2026-11-21,
+B00012,P01,Rezervasyon ekranı hatası,Kritik,Çözüldü,2026-09-14,2026-11-15
+B00013,P01,Tekne bağlama planı hatası,Orta,Çözüldü,2026-11-08,2026-11-13
+B00014,P01,Rıhtım doluluk haritası hatası,Orta,Çözüldü,2026-10-26,2026-10-30
+B00015,P01,Rezervasyon ekranı hatası,Düşük,Çözüldü,2026-04-20,2026-11-01
+B00016,P01,Tekne bağlama planı hatası,Düşük,Çözüldü,2026-07-14,2026-07-30
+B00017,P01,Kıyı tesisi elektrik ve su sayacı hatası,Düşük,Çözüldü,2026-05-31,2026-09-11
+B00018,P01,Rıhtım doluluk haritası hatası,Düşük,Açık,2026-09-06,
+B00019,P01,Tekne bağlama planı hatası,Yüksek,Çözüldü,2026-07-30,2026-11-13
+B00020,P01,Yat sahibi portalı hatası,Düşük,Çözüldü,2026-11-24,2026-11-24
+B00021,P01,Liman ücret tarifesi hatası,Orta,Çözüldü,2026-10-13,2026-10-16
+B00022,P01,Bakım iş emri hatası,Düşük,Çözüldü,2026-09-03,2026-10-11
+B00023,P01,Rezervasyon ekranı hatası,Orta,Açık,2026-07-15,
+B00024,P01,Ödeme altyapısı hatası,Düşük,Çözüldü,2026-04-25,2026-05-16
+B00025,P01,Bakım iş emri hatası,Yüksek,Çözüldü,2026-09-29,2026-11-16
+B00026,P01,Bakım iş emri hatası,Düşük,Çözüldü,2026-08-20,2026-10-10
+B00027,P02,Bildirim servisi hatası,Kritik,Açık,2026-11-16,
+B00028,P02,Başvuru formu hatası,Orta,Çözüldü,2026-11-10,2026-11-16
+B00029,P02,Başvuru takip ekranı hatası,Orta,Açık,2026-07-16,
+B00030,P02,Bildirim servisi hatası,Orta,Çözüldü,2026-10-29,2026-11-16
+B00031,P02,Yetki yönetimi hatası,Kritik,Çözüldü,2026-07-19,2026-11-24
+B00032,P02,Bildirim servisi hatası,Yüksek,Çözüldü,2026-09-19,2026-10-24
+B00033,P02,Belge yükleme hatası,Orta,Çözüldü,2026-06-02,2026-09-03
+B00034,P02,Belge yükleme hatası,Yüksek,Çözüldü,2026-06-18,2026-06-28
+B00035,P02,Bildirim servisi hatası,Orta,Çözüldü,2026-07-06,2026-07-31
+B00036,P02,Belge yükleme hatası,Yüksek,Çözüldü,2026-07-11,2026-08-01
+B00037,P02,Belge yükleme hatası,Düşük,Çözüldü,2026-03-30,2026-04-30
+B00038,P02,Belge yükleme hatası,Düşük,Çözüldü,2026-03-03,2026-05-05
+B00039,P02,E-imza entegrasyonu hatası,Orta,Çözüldü,2026-07-21,2026-10-19
+B00040,P02,Yetki yönetimi hatası,Orta,Çözüldü,2026-07-16,2026-08-04
+B00041,P02,Bildirim servisi hatası,Düşük,Çözüldü,2026-11-12,2026-11-26
+B00042,P02,Başvuru formu hatası,Kritik,Çözüldü,2026-07-29,2026-08-10
+B00043,P02,E-imza entegrasyonu hatası,Orta,Çözüldü,2026-02-20,2026-11-15
+B00044,P02,Belge yükleme hatası,Düşük,Açık,2026-08-18,
+B00045,P02,E-imza entegrasyonu hatası,Düşük,Açık,2026-06-11,
+B00046,P02,Bildirim servisi hatası,Orta,Çözüldü,2026-06-12,2026-07-28
+B00047,P02,Belge yükleme hatası,Düşük,Çözüldü,2026-06-26,2026-06-26
+B00048,P02,Bildirim servisi hatası,Orta,Çözüldü,2026-07-13,2026-09-01
+B00049,P02,Başvuru formu hatası,Düşük,Çözüldü,2026-10-31,2026-11-04
+B00050,P02,Başvuru formu hatası,Yüksek,Çözüldü,2026-03-21,2026-08-24
+B00051,P02,Başvuru takip ekranı hatası,Kritik,Çözüldü,2026-08-16,2026-11-03
+B00052,P02,Bildirim servisi hatası,Düşük,Açık,2026-07-27,
+B00053,P02,Başvuru formu hatası,Orta,Çözüldü,2026-07-22,2026-08-25
+B00054,P02,Belge yükleme hatası,Düşük,Açık,2026-09-13,
+B00055,P02,Yetki yönetimi hatası,Düşük,Açık,2026-07-08,
+B00056,P02,Başvuru formu hatası,Orta,Çözüldü,2026-09-20,2026-09-22
+B00057,P02,Bildirim servisi hatası,Yüksek,Çözüldü,2026-10-06,2026-10-07
+B00058,P02,Belge yükleme hatası,Yüksek,Çözüldü,2026-05-13,2026-08-17
+B00059,P02,Yetki yönetimi hatası,Düşük,Açık,2026-07-11,
+B00060,P02,Bildirim servisi hatası,Orta,Çözüldü,2026-07-11,2026-08-28
+B00061,P02,Yetki yönetimi hatası,Orta,Açık,2026-03-28,
+B00062,P02,Bildirim servisi hatası,Düşük,Çözüldü,2026-03-29,2026-08-11
+B00063,P02,Belge yükleme hatası,Orta,Çözüldü,2026-08-29,2026-10-10
+B00064,P02,Yetki yönetimi hatası,Düşük,Çözüldü,2026-09-24,2026-09-27
+B00065,P03,Bordro görüntüleme hatası,Kritik,Çözüldü,2026-10-11,2026-11-22
+B00066,P03,Performans değerlendirme hatası,Orta,Çözüldü,2026-09-18,2026-11-13
+B00067,P03,Bordro görüntüleme hatası,Yüksek,Çözüldü,2026-08-17,2026-10-18
+B00068,P03,Organizasyon şeması hatası,Yüksek,Açık,2026-10-28,
+B00069,P03,Organizasyon şeması hatası,Yüksek,Çözüldü,2026-10-31,2026-11-27
+B00070,P03,Performans değerlendirme hatası,Orta,Çözüldü,2026-06-08,2026-10-09
+B00071,P03,Performans değerlendirme hatası,Yüksek,Çözüldü,2026-09-21,2026-10-13
+B00072,P03,Performans değerlendirme hatası,Düşük,Çözüldü,2026-10-28,2026-11-06
+B00073,P03,Performans değerlendirme hatası,Orta,Çözüldü,2026-07-19,2026-11-26
+B00074,P03,İzin talepleri hatası,Düşük,Açık,2026-08-20,
+B00075,P03,İzin talepleri hatası,Orta,Çözüldü,2026-08-08,2026-10-12
+B00076,P03,İzin talepleri hatası,Yüksek,Çözüldü,2026-10-18,2026-11-12
+B00077,P03,Organizasyon şeması hatası,Düşük,Açık,2026-06-29,
+B00078,P03,Organizasyon şeması hatası,Düşük,Çözüldü,2026-06-24,2026-08-05
+B00079,P03,Bordro görüntüleme hatası,Orta,Çözüldü,2026-07-02,2026-11-07
+B00080,P03,Tek oturum açma hatası,Düşük,Açık,2026-11-26,
+B00081,P03,İzin talepleri hatası,Düşük,Çözüldü,2026-08-30,2026-10-03
+B00082,P03,Organizasyon şeması hatası,Düşük,Çözüldü,2026-11-12,2026-11-17
+B00083,P03,Performans değerlendirme hatası,Yüksek,Çözüldü,2026-06-14,2026-09-05
+B00084,P03,Organizasyon şeması hatası,Orta,Çözüldü,2026-07-10,2026-11-26
+B00085,P03,Tek oturum açma hatası,Yüksek,Çözüldü,2026-09-29,2026-10-20
+B00086,P03,Tek oturum açma hatası,Orta,Açık,2026-10-15,
+B00087,P03,İzin talepleri hatası,Düşük,Çözüldü,2026-09-08,2026-09-29
+B00088,P03,Performans değerlendirme hatası,Yüksek,Çözüldü,2026-09-10,2026-09-26
+B00089,P03,Performans değerlendirme hatası,Düşük,Açık,2026-07-26,
+B00090,P03,Performans değerlendirme hatası,Düşük,Çözüldü,2026-08-03,2026-09-19
+B00091,P03,Organizasyon şeması hatası,Orta,Çözüldü,2026-11-15,2026-11-16
+B00092,P03,İzin talepleri hatası,Düşük,Çözüldü,2026-06-08,2026-08-20
+B00093,P03,Bordro görüntüleme hatası,Orta,Çözüldü,2026-10-20,2026-11-18
+B00094,P03,İzin talepleri hatası,Orta,Açık,2026-10-01,
+B00095,P03,Bordro görüntüleme hatası,Düşük,Çözüldü,2026-10-10,2026-10-24
+B00096,P03,Tek oturum açma hatası,Orta,Çözüldü,2026-09-09,2026-11-03
+B00097,P03,Organizasyon şeması hatası,Düşük,Çözüldü,2026-08-24,2026-11-16
+B00098,P03,İzin talepleri hatası,Düşük,Çözüldü,2026-06-28,2026-08-12
+B00099,P03,Organizasyon şeması hatası,Düşük,Çözüldü,2026-07-03,2026-10-15
+B00100,P03,Performans değerlendirme hatası,Düşük,Açık,2026-10-10,
+B00101,P03,Bordro görüntüleme hatası,Kritik,Çözüldü,2026-11-07,2026-11-09
+B00102,P03,Organizasyon şeması hatası,Kritik,Çözüldü,2026-11-28,2026-11-29
+B00103,P03,Performans değerlendirme hatası,Düşük,Çözüldü,2026-07-05,2026-09-30
+B00104,P03,Tek oturum açma hatası,Orta,Çözüldü,2026-10-21,2026-10-28
+B00105,P03,Performans değerlendirme hatası,Yüksek,Çözüldü,2026-07-05,2026-11-13
+B00106,P03,Bordro görüntüleme hatası,Düşük,Çözüldü,2026-06-26,2026-09-03
+B00107,P03,Bordro görüntüleme hatası,Kritik,Çözüldü,2026-07-16,2026-08-03
+B00108,P03,Bordro görüntüleme hatası,Orta,Çözüldü,2026-11-19,2026-11-29
+B00109,P03,İzin talepleri hatası,Düşük,Çözüldü,2026-06-29,2026-09-16
+B00110,P04,Teslimat kanıtı hatası,Kritik,Açık,2026-06-10,
+B00111,P04,Sevkiyat planlama hatası,Düşük,Açık,2026-08-11,
+B00112,P04,Teslimat kanıtı hatası,Yüksek,Açık,2026-04-25,
+B00113,P04,Araç takip haritası hatası,Yüksek,Çözüldü,2026-09-10,2026-11-14
+B00114,P04,Müşteri bildirimleri hatası,Düşük,Çözüldü,2026-08-16,2026-09-28
+B00115,P04,Araç takip haritası hatası,Orta,Çözüldü,2026-03-23,2026-10-31
+B00116,P04,Araç takip haritası hatası,Düşük,Çözüldü,2026-08-13,2026-09-24
+B00117,P04,Sevkiyat planlama hatası,Orta,Çözüldü,2026-10-09,2026-11-22
+B00118,P04,Rota optimizasyonu hatası,Orta,Çözüldü,2026-05-16,2026-05-23
+B00119,P04,Teslimat kanıtı hatası,Orta,Çözüldü,2026-04-06,2026-11-14
+B00120,P04,Rota optimizasyonu hatası,Yüksek,Çözüldü,2026-06-27,2026-09-16
+B00121,P04,Araç takip haritası hatası,Orta,Çözüldü,2026-05-18,2026-06-16
+B00122,P04,Sevkiyat planlama hatası,Düşük,Çözüldü,2026-11-06,2026-11-25
+B00123,P04,Teslimat kanıtı hatası,Orta,Çözüldü,2026-06-01,2026-09-25
+B00124,P04,Müşteri bildirimleri hatası,Orta,Çözüldü,2026-03-27,2026-09-18
+B00125,P04,Sevkiyat planlama hatası,Orta,Çözüldü,2026-11-21,2026-11-21
+B00126,P04,Sevkiyat planlama hatası,Düşük,Çözüldü,2026-07-31,2026-08-15
+B00127,P04,Rota optimizasyonu hatası,Düşük,Çözüldü,2026-08-11,2026-08-20
+B00128,P04,Araç takip haritası hatası,Orta,Çözüldü,2026-05-23,2026-07-14
+B00129,P04,Sevkiyat planlama hatası,Düşük,Açık,2026-04-16,
+B00130,P04,Teslimat kanıtı hatası,Düşük,Çözüldü,2026-06-21,2026-08-09
+B00131,P04,Sevkiyat planlama hatası,Kritik,Çözüldü,2026-06-30,2026-09-20
+B00132,P04,Rota optimizasyonu hatası,Orta,Çözüldü,2026-11-23,2026-11-29
+B00133,P04,Rota optimizasyonu hatası,Orta,Çözüldü,2026-08-16,2026-09-18
+B00134,P04,Sevkiyat planlama hatası,Yüksek,Açık,2026-03-05,
+B00135,P04,Sevkiyat planlama hatası,Düşük,Çözüldü,2026-07-03,2026-07-09
+B00136,P04,Müşteri bildirimleri hatası,Orta,Çözüldü,2026-03-29,2026-05-07
+B00137,P04,Araç takip haritası hatası,Orta,Çözüldü,2026-11-01,2026-11-17
+B00138,P05,SMS hatırlatma hatası,Kritik,Açık,2026-03-07,
+B00139,P05,Poliklinik ekranı hatası,Kritik,Açık,2026-03-31,
+B00140,P05,Raporlama hatası,Kritik,Açık,2026-05-25,
+B00141,P05,Hasta kabul hatası,Kritik,Açık,2026-10-07,
+B00142,P05,Hasta kabul hatası,Düşük,Çözüldü,2026-03-20,2026-08-29
+B00143,P05,Hekim çalışma planı hatası,Düşük,Çözüldü,2026-04-22,2026-10-19
+B00144,P05,Poliklinik ekranı hatası,Orta,Çözüldü,2026-03-17,2026-04-19
+B00145,P05,Raporlama hatası,Düşük,Çözüldü,2026-04-29,2026-11-24
+B00146,P05,SMS hatırlatma hatası,Yüksek,Çözüldü,2026-03-11,2026-10-08
+B00147,P05,Hekim çalışma planı hatası,Orta,Açık,2026-08-15,
+B00148,P05,SMS hatırlatma hatası,Düşük,Açık,2026-10-14,
+B00149,P05,Randevu takvimi hatası,Düşük,Çözüldü,2026-11-24,2026-11-25
+B00150,P05,Hekim çalışma planı hatası,Orta,Açık,2026-06-22,
+B00151,P05,Poliklinik ekranı hatası,Düşük,Çözüldü,2026-04-16,2026-04-18
+B00152,P05,Poliklinik ekranı hatası,Yüksek,Açık,2026-06-15,
+B00153,P05,Poliklinik ekranı hatası,Yüksek,Çözüldü,2026-04-09,2026-11-02
+B00154,P05,SMS hatırlatma hatası,Yüksek,Çözüldü,2026-05-04,2026-07-01
+B00155,P05,Hasta kabul hatası,Orta,Açık,2026-01-08,
+B00156,P05,Hekim çalışma planı hatası,Orta,Çözüldü,2026-09-19,2026-11-08
+B00157,P05,Poliklinik ekranı hatası,Düşük,Açık,2026-01-29,
+B00158,P05,Hekim çalışma planı hatası,Yüksek,Çözüldü,2026-01-09,2026-11-17
+B00159,P05,Randevu takvimi hatası,Düşük,Çözüldü,2026-03-30,2026-11-09
+B00160,P05,SMS hatırlatma hatası,Orta,Çözüldü,2026-08-05,2026-08-21
+B00161,P05,Hekim çalışma planı hatası,Düşük,Açık,2026-06-07,
+B00162,P05,Hekim çalışma planı hatası,Orta,Çözüldü,2026-02-13,2026-10-04
+B00163,P05,Poliklinik ekranı hatası,Düşük,Çözüldü,2026-09-16,2026-11-04
+B00164,P05,Hasta kabul hatası,Orta,Çözüldü,2026-02-11,2026-09-13
+B00165,P05,Hasta kabul hatası,Yüksek,Çözüldü,2026-02-23,2026-07-24
+B00166,P05,SMS hatırlatma hatası,Düşük,Açık,2026-10-03,
+B00167,P05,Raporlama hatası,Yüksek,Çözüldü,2026-01-18,2026-06-02
+B00168,P05,Hasta kabul hatası,Düşük,Çözüldü,2026-11-29,2026-11-29
+B00169,P06,Dışa aktarma hatası,Orta,Açık,2026-08-14,
+B00170,P06,Rapor şablonları hatası,Yüksek,Açık,2026-07-04,
+B00171,P06,Yetkilendirme hatası,Yüksek,Çözüldü,2026-09-17,2026-11-14
+B00172,P06,Dışa aktarma hatası,Orta,Çözüldü,2026-05-15,2026-09-15
+B00173,P06,Yetkilendirme hatası,Orta,Çözüldü,2026-09-14,2026-11-08
+B00174,P06,Veri aktarımı hatası,Düşük,Çözüldü,2026-05-30,2026-11-07
+B00175,P06,Rapor şablonları hatası,Orta,Çözüldü,2026-07-07,2026-07-19
+B00176,P06,Rapor şablonları hatası,Düşük,Açık,2026-10-15,
+B00177,P06,Dışa aktarma hatası,Orta,Çözüldü,2026-06-23,2026-09-08
+B00178,P06,Veri aktarımı hatası,Yüksek,Çözüldü,2026-10-09,2026-10-19
+B00179,P06,Yetkilendirme hatası,Düşük,Açık,2026-09-16,
+B00180,P06,Veri aktarımı hatası,Orta,Çözüldü,2026-11-21,2026-11-23
+B00181,P06,Dışa aktarma hatası,Düşük,Çözüldü,2026-09-13,2026-10-23
+B00182,P06,Yetkilendirme hatası,Orta,Çözüldü,2026-08-07,2026-11-03
+B00183,P06,Yetkilendirme hatası,Düşük,Açık,2026-10-01,
+B00184,P06,Rapor şablonları hatası,Orta,Açık,2026-10-08,
+B00185,P06,Veri aktarımı hatası,Orta,Çözüldü,2026-11-12,2026-11-27
+B00186,P06,Veri aktarımı hatası,Orta,Çözüldü,2026-08-21,2026-10-16
+B00187,P06,Dışa aktarma hatası,Yüksek,Açık,2026-05-22,
+B00188,P06,Gösterge kartları hatası,Orta,Açık,2026-05-30,
+B00189,P06,Gösterge kartları hatası,Orta,Çözüldü,2026-06-05,2026-11-02
+B00190,P06,Veri aktarımı hatası,Yüksek,Açık,2026-11-05,
+B00191,P06,Dışa aktarma hatası,Orta,Çözüldü,2026-09-02,2026-11-12
+B00192,P06,Gösterge kartları hatası,Orta,Çözüldü,2026-06-22,2026-07-09
+B00193,P06,Veri aktarımı hatası,Düşük,Çözüldü,2026-08-06,2026-09-02
+B00194,P06,Dışa aktarma hatası,Orta,Açık,2026-10-07,
+B00195,P06,Veri aktarımı hatası,Yüksek,Çözüldü,2026-05-28,2026-08-28
+B00196,P06,Veri aktarımı hatası,Yüksek,Çözüldü,2026-08-07,2026-11-22
+B00197,P06,Veri aktarımı hatası,Kritik,Çözüldü,2026-06-14,2026-10-22
+B00198,P07,Hız sınırlama hatası,Kritik,Açık,2026-05-03,
+B00199,P07,API geçidi hatası,Düşük,Çözüldü,2026-01-06,2026-05-30
+B00200,P07,Hız sınırlama hatası,Yüksek,Çözüldü,2026-06-26,2026-11-01
+B00201,P07,Servis kataloğu hatası,Orta,Çözüldü,2026-04-15,2026-08-08
+B00202,P07,API geçidi hatası,Yüksek,Çözüldü,2026-03-14,2026-11-14
+B00203,P07,API geçidi hatası,Düşük,Çözüldü,2026-05-04,2026-09-11
+B00204,P07,Kimlik doğrulama hatası,Düşük,Çözüldü,2026-03-29,2026-05-29
+B00205,P07,API geçidi hatası,Kritik,Çözüldü,2026-05-25,2026-06-07
+B00206,P07,Kayıt ve izleme hatası,Düşük,Açık,2026-04-21,
+B00207,P07,API geçidi hatası,Düşük,Çözüldü,2025-12-12,2026-07-26
+B00208,P07,API geçidi hatası,Yüksek,Çözüldü,2026-07-29,2026-11-10
+B00209,P07,Kimlik doğrulama hatası,Yüksek,Çözüldü,2026-03-19,2026-08-14
+B00210,P07,Kayıt ve izleme hatası,Düşük,Çözüldü,2026-01-05,2026-11-21
+B00211,P07,Kayıt ve izleme hatası,Düşük,Açık,2026-02-22,
+B00212,P07,API geçidi hatası,Orta,Çözüldü,2026-02-27,2026-03-21
+B00213,P07,API geçidi hatası,Orta,Çözüldü,2026-02-17,2026-11-28
+B00214,P07,Hız sınırlama hatası,Yüksek,Çözüldü,2026-08-31,2026-11-25
+B00215,P07,Hız sınırlama hatası,Orta,Çözüldü,2026-08-29,2026-10-12
+B00216,P07,Kimlik doğrulama hatası,Orta,Çözüldü,2026-11-15,2026-11-29
+B00217,P07,Kimlik doğrulama hatası,Orta,Çözüldü,2026-05-14,2026-07-21
+B00218,P07,Kayıt ve izleme hatası,Düşük,Açık,2026-04-16,
+B00219,P07,Servis kataloğu hatası,Düşük,Çözüldü,2026-09-07,2026-10-13
+B00220,P07,Kayıt ve izleme hatası,Yüksek,Açık,2026-07-31,
+B00221,P07,Kayıt ve izleme hatası,Düşük,Açık,2026-06-27,
+B00222,P07,API geçidi hatası,Düşük,Açık,2026-03-11,
+B00223,P07,API geçidi hatası,Düşük,Açık,2026-03-30,
+B00224,P07,Kimlik doğrulama hatası,Orta,Çözüldü,2026-08-18,2026-09-30
+B00225,P07,API geçidi hatası,Kritik,Çözüldü,2026-08-01,2026-10-13
+B00226,P07,Kimlik doğrulama hatası,Orta,Çözüldü,2026-03-31,2026-11-27
+B00227,P07,Kimlik doğrulama hatası,Orta,Çözüldü,2026-08-23,2026-10-04
+B00228,P07,Hız sınırlama hatası,Düşük,Açık,2026-01-15,
+B00229,P07,Kayıt ve izleme hatası,Kritik,Çözüldü,2026-09-25,2026-10-28
+B00230,P07,Hız sınırlama hatası,Düşük,Çözüldü,2026-07-02,2026-10-07
+B00231,P07,Kimlik doğrulama hatası,Orta,Çözüldü,2026-03-12,2026-09-08
+B00232,P07,Kayıt ve izleme hatası,Kritik,Çözüldü,2026-03-10,2026-10-28
+B00233,P07,Kimlik doğrulama hatası,Düşük,Açık,2026-07-25,
+B00234,P07,Kayıt ve izleme hatası,Yüksek,Açık,2026-10-29,
+B00235,P07,Servis kataloğu hatası,Yüksek,Açık,2026-08-17,
+B00236,P07,Kimlik doğrulama hatası,Düşük,Çözüldü,2026-10-09,2026-11-07
+B00237,P07,Kayıt ve izleme hatası,Yüksek,Çözüldü,2026-02-05,2026-06-06
+B00238,P07,Hız sınırlama hatası,Düşük,Çözüldü,2026-01-29,2026-05-30
+B00239,P07,Kayıt ve izleme hatası,Yüksek,Çözüldü,2026-10-30,2026-11-20
+B00240,P08,Çevrimdışı çalışma hatası,Düşük,Açık,2026-11-09,
+B00241,P08,Saha iş emri hatası,Kritik,Çözüldü,2026-11-27,2026-11-28
+B00242,P08,Arıza bildirimi hatası,Düşük,Çözüldü,2026-11-02,2026-11-09
+B00243,P08,Çevrimdışı çalışma hatası,Düşük,Çözüldü,2026-08-10,2026-11-05
+B00244,P08,Saha iş emri hatası,Orta,Çözüldü,2026-08-18,2026-08-19
+B00245,P08,Fotoğraf ekleme hatası,Orta,Çözüldü,2026-10-01,2026-10-01
+B00246,P08,Fotoğraf ekleme hatası,Yüksek,Çözüldü,2026-09-03,2026-11-01
+B00247,P08,Konum takibi hatası,Düşük,Çözüldü,2026-10-24,2026-11-13
+B00248,P08,Arıza bildirimi hatası,Yüksek,Çözüldü,2026-09-22,2026-10-20
+B00249,P08,Konum takibi hatası,Yüksek,Çözüldü,2026-09-06,2026-10-06
+B00250,P08,Arıza bildirimi hatası,Düşük,Çözüldü,2026-09-03,2026-10-12
+B00251,P08,Saha iş emri hatası,Yüksek,Çözüldü,2026-08-24,2026-09-19
+B00252,P08,Saha iş emri hatası,Yüksek,Çözüldü,2026-09-05,2026-10-28
+B00253,P08,Saha iş emri hatası,Yüksek,Çözüldü,2026-08-29,2026-09-29
+B00254,P08,Konum takibi hatası,Yüksek,Çözüldü,2026-09-21,2026-10-20
+B00255,P08,Fotoğraf ekleme hatası,Düşük,Çözüldü,2026-08-06,2026-09-01
+B00256,P08,Arıza bildirimi hatası,Orta,Açık,2026-10-10,
+B00257,P08,Fotoğraf ekleme hatası,Yüksek,Çözüldü,2026-09-06,2026-09-16
+B00258,P08,Saha iş emri hatası,Yüksek,Çözüldü,2026-08-17,2026-10-01
+B00259,P08,Konum takibi hatası,Kritik,Çözüldü,2026-10-03,2026-10-04
+B00260,P08,Fotoğraf ekleme hatası,Düşük,Çözüldü,2026-10-07,2026-11-12
+B00261,P08,Saha iş emri hatası,Orta,Açık,2026-11-18,
+B00262,P08,Saha iş emri hatası,Düşük,Çözüldü,2026-09-22,2026-09-29
+B00263,P08,Arıza bildirimi hatası,Orta,Çözüldü,2026-09-29,2026-10-02
+B00264,P08,Çevrimdışı çalışma hatası,Orta,Çözüldü,2026-11-19,2026-11-19
+B00265,P08,Saha iş emri hatası,Düşük,Çözüldü,2026-09-29,2026-10-22
+B00266,P08,Konum takibi hatası,Orta,Çözüldü,2026-10-07,2026-11-08
+B00267,P08,Saha iş emri hatası,Orta,Açık,2026-10-03,
+B00268,P08,Arıza bildirimi hatası,Düşük,Çözüldü,2026-11-04,2026-11-07
+B00269,P08,Konum takibi hatası,Orta,Açık,2026-09-27,
+B00270,P08,Arıza bildirimi hatası,Orta,Çözüldü,2026-09-13,2026-11-19
+B00271,P08,Arıza bildirimi hatası,Düşük,Çözüldü,2026-08-22,2026-08-23
+B00272,P08,Arıza bildirimi hatası,Orta,Çözüldü,2026-10-02,2026-10-16
+B00273,P08,Fotoğraf ekleme hatası,Düşük,Çözüldü,2026-08-15,2026-08-31
+B00274,P08,Fotoğraf ekleme hatası,Düşük,Çözüldü,2026-09-16,2026-10-31
+B00275,P08,Saha iş emri hatası,Orta,Çözüldü,2026-09-14,2026-11-22
+B00276,P08,Arıza bildirimi hatası,Düşük,Çözüldü,2026-09-13,2026-09-20
+B00277,P08,Çevrimdışı çalışma hatası,Düşük,Çözüldü,2026-11-13,2026-11-27
+B00278,P08,Fotoğraf ekleme hatası,Kritik,Çözüldü,2026-08-12,2026-08-13
+B00279,P08,Konum takibi hatası,Düşük,Çözüldü,2026-09-16,2026-10-26
+B00280,P08,Fotoğraf ekleme hatası,Orta,Açık,2026-09-12,
+B00281,P08,Saha iş emri hatası,Orta,Açık,2026-10-25,
+B00282,P08,Arıza bildirimi hatası,Orta,Çözüldü,2026-09-23,2026-11-29
+B00283,P08,Konum takibi hatası,Yüksek,Çözüldü,2026-11-12,2026-11-28

@@ -1,0 +1,9 @@
+proje_id,proje_adi,aciklama,musteri,proje_yoneticisi,baslangic_tarihi,planlanan_bitis,tahmini_bitis,durum
+P01,Liman,"Marina yönetim yazılımı: tekne bağlama, rezervasyon, faturalama",Örnek Marina İşletmesi,Selin A.,2026-03-02,2027-02-26,2027-02-26,Devam ediyor
+P02,Pusula,Belediye e-başvuru portalı,Örnek Belediye,Murat T.,2026-01-12,2026-12-18,2026-12-18,Devam ediyor
+P03,Atlas,Kurumsal insan kaynakları portalı,Örnek Holding,Deniz Y.,2026-05-04,2027-04-30,2027-04-30,Devam ediyor
+P04,Kervan,Lojistik sevkiyat takip sistemi,Örnek Lojistik A.Ş.,Can B.,2026-02-02,2027-01-29,2027-01-29,Devam ediyor
+P05,Çınar,Hastane randevu ve kabul sistemi,Örnek Eğitim ve Araştırma Hastanesi,Elif K.,2025-12-01,2026-12-11,2026-12-11,Devam ediyor
+P06,Ayna,Kamu raporlama ve gösterge sistemi,Örnek Kamu Kurumu,Burak S.,2026-04-06,2027-03-26,2027-03-26,Devam ediyor
+P07,Köprü,Kurum içi entegrasyon katmanı (API geçidi),Örnek Enerji Şirketi,Zeynep D.,2025-11-03,2026-12-04,2026-12-04,Devam ediyor
+P08,Fener,Saha ekipleri mobil uygulaması,Örnek Altyapı İdaresi,Okan E.,2026-07-06,2027-06-25,2027-06-25,Devam ediyor

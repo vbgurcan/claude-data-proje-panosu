@@ -1,0 +1,1398 @@
+kalem_id,proje_id,baslik,tur,durum,olusturma_tarihi,tamamlanma_tarihi,iptal_tarihi,efor_puani
+K00001,P01,Rıhtım doluluk haritası raporu,Geliştirme,Tamamlandı,2026-04-14,2026-10-01,,3
+K00002,P01,Yat sahibi portalı raporu,Geliştirme,Tamamlandı,2026-03-15,2026-08-28,,8
+K00003,P01,Liman ücret tarifesi raporu,Geliştirme,Tamamlandı,2026-03-07,2026-05-16,,3
+K00004,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Geliştirme,Tamamlandı,2026-04-02,2026-04-15,,3
+K00005,P01,Kıyı tesisi elektrik ve su sayacı testleri,Analiz,Tamamlandı,2026-03-03,2026-07-02,,5
+K00006,P01,Yat sahibi portalı veri modeli,Geliştirme,Tamamlandı,2026-05-01,2026-08-08,,3
+K00007,P01,Rıhtım doluluk haritası raporu,Test,Tamamlandı,2026-03-24,2026-06-13,,3
+K00008,P01,Kıyı tesisi elektrik ve su sayacı testleri,Test,Tamamlandı,2026-04-08,2026-06-04,,8
+K00009,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Geliştirme,Tamamlandı,2026-03-16,2026-07-20,,3
+K00010,P01,Tekne bağlama planı raporu,Geliştirme,Tamamlandı,2026-04-10,2026-10-30,,3
+K00011,P01,Ödeme altyapısı doğrulaması,Test,Tamamlandı,2026-04-15,2026-11-04,,8
+K00012,P01,Bakım iş emri servisi,Test,Tamamlandı,2026-04-26,2026-07-09,,8
+K00013,P01,Bakım iş emri raporu,Tasarım,Tamamlandı,2026-04-13,2026-11-12,,1
+K00014,P01,Faturalama entegrasyonu doğrulaması,Geliştirme,Tamamlandı,2026-03-17,2026-10-24,,1
+K00015,P01,Liman ücret tarifesi raporu,Analiz,Tamamlandı,2026-04-09,2026-06-09,,3
+K00016,P01,Tekne bağlama planı entegrasyonu,Geliştirme,Tamamlandı,2026-04-25,2026-11-06,,3
+K00017,P01,Tekne bağlama planı doğrulaması,Tasarım,Tamamlandı,2026-03-23,2026-06-10,,2
+K00018,P01,Faturalama entegrasyonu doğrulaması,Analiz,Tamamlandı,2026-03-25,2026-09-30,,5
+K00019,P01,Tekne bağlama planı raporu,Geliştirme,Tamamlandı,2026-03-20,2026-06-16,,1
+K00020,P01,Bakım iş emri ekranı,Geliştirme,Tamamlandı,2026-04-04,2026-05-13,,1
+K00021,P01,Faturalama entegrasyonu servisi,Geliştirme,Tamamlandı,2026-04-28,2026-06-04,,2
+K00022,P01,Tekne bağlama planı testleri,Tasarım,Tamamlandı,2026-03-07,2026-07-17,,2
+K00023,P01,Rıhtım doluluk haritası ekranı,Geliştirme,Tamamlandı,2026-04-10,2026-08-13,,2
+K00024,P01,Bakım iş emri iyileştirmesi,Geliştirme,Tamamlandı,2026-04-05,2026-09-29,,3
+K00025,P01,Bakım iş emri ekranı,Geliştirme,Tamamlandı,2026-04-30,2026-06-24,,8
+K00026,P01,Tekne bağlama planı iyileştirmesi,Geliştirme,Tamamlandı,2026-04-18,2026-06-02,,3
+K00027,P01,Kıyı tesisi elektrik ve su sayacı veri modeli,Geliştirme,Tamamlandı,2026-04-17,2026-05-13,,5
+K00028,P01,Tekne bağlama planı entegrasyonu,Test,Tamamlandı,2026-03-27,2026-07-07,,5
+K00029,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Geliştirme,Tamamlandı,2026-03-16,2026-10-11,,5
+K00030,P01,Rezervasyon ekranı entegrasyonu,Geliştirme,Tamamlandı,2026-03-26,2026-08-24,,5
+K00031,P01,Rıhtım doluluk haritası ekranı,Analiz,Tamamlandı,2026-04-11,2026-07-26,,2
+K00032,P01,Ödeme altyapısı iyileştirmesi,Test,Tamamlandı,2026-03-16,2026-06-05,,2
+K00033,P01,Faturalama entegrasyonu doğrulaması,Geliştirme,Tamamlandı,2026-04-27,2026-08-31,,2
+K00034,P01,Mobil giriş entegrasyonu,Geliştirme,Tamamlandı,2026-04-22,2026-10-06,,8
+K00035,P01,Tekne bağlama planı testleri,Tasarım,Tamamlandı,2026-03-16,2026-08-07,,3
+K00036,P01,Faturalama entegrasyonu veri modeli,Tasarım,Tamamlandı,2026-04-01,2026-09-08,,8
+K00037,P01,Ödeme altyapısı testleri,Test,Tamamlandı,2026-03-02,2026-04-09,,8
+K00038,P01,Kıyı tesisi elektrik ve su sayacı ekranı,Geliştirme,Tamamlandı,2026-04-03,2026-07-07,,8
+K00039,P01,Tekne bağlama planı veri modeli,Geliştirme,Tamamlandı,2026-03-25,2026-04-02,,5
+K00040,P01,Yat sahibi portalı raporu,Test,Tamamlandı,2026-03-03,2026-07-02,,3
+K00041,P01,Mobil giriş veri modeli,Analiz,Tamamlandı,2026-03-25,2026-09-07,,3
+K00042,P01,Rezervasyon ekranı raporu,Tasarım,Tamamlandı,2026-03-03,2026-05-08,,2
+K00043,P01,Mobil giriş testleri,Test,Tamamlandı,2026-04-26,2026-09-26,,1
+K00044,P01,Yat sahibi portalı raporu,Test,Tamamlandı,2026-04-01,2026-08-29,,3
+K00045,P01,Tekne bağlama planı testleri,Geliştirme,Tamamlandı,2026-03-10,2026-08-05,,1
+K00046,P01,Yat sahibi portalı ekranı,Tasarım,Tamamlandı,2026-03-26,2026-07-01,,2
+K00047,P01,Liman ücret tarifesi doğrulaması,Geliştirme,Tamamlandı,2026-04-07,2026-06-25,,8
+K00048,P01,Bakım iş emri veri modeli,Geliştirme,Tamamlandı,2026-04-03,2026-09-12,,8
+K00049,P01,Yat sahibi portalı doğrulaması,Analiz,Tamamlandı,2026-04-08,2026-10-26,,2
+K00050,P01,Liman ücret tarifesi veri modeli,Test,Tamamlandı,2026-04-30,2026-09-17,,5
+K00051,P01,Kıyı tesisi elektrik ve su sayacı iyileştirmesi,Test,Tamamlandı,2026-04-05,2026-10-14,,3
+K00052,P01,Liman ücret tarifesi iyileştirmesi,Analiz,Tamamlandı,2026-04-25,2026-09-10,,8
+K00053,P01,Mobil giriş testleri,Geliştirme,Tamamlandı,2026-03-15,2026-07-02,,3
+K00054,P01,Ödeme altyapısı servisi,Geliştirme,Tamamlandı,2026-03-15,2026-06-04,,2
+K00055,P01,Rezervasyon ekranı doğrulaması,Geliştirme,Tamamlandı,2026-04-05,2026-07-06,,1
+K00056,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Test,Tamamlandı,2026-04-28,2026-10-02,,5
+K00057,P01,Mobil giriş doğrulaması,Geliştirme,Tamamlandı,2026-03-10,2026-05-05,,5
+K00058,P01,Faturalama entegrasyonu entegrasyonu,Geliştirme,Tamamlandı,2026-03-25,2026-05-11,,1
+K00059,P01,Rezervasyon ekranı doğrulaması,Geliştirme,Tamamlandı,2026-04-30,2026-10-01,,1
+K00060,P01,Faturalama entegrasyonu ekranı,Tasarım,Tamamlandı,2026-03-10,2026-08-01,,3
+K00061,P01,Bakım iş emri servisi,Geliştirme,Tamamlandı,2026-04-19,2026-05-06,,3
+K00062,P01,Liman ücret tarifesi doğrulaması,Geliştirme,Tamamlandı,2026-03-03,2026-04-11,,3
+K00063,P01,Tekne bağlama planı entegrasyonu,Tasarım,Tamamlandı,2026-04-20,2026-11-05,,2
+K00064,P01,Liman ücret tarifesi doğrulaması,Geliştirme,Tamamlandı,2026-03-12,2026-06-25,,5
+K00065,P01,Kıyı tesisi elektrik ve su sayacı iyileştirmesi,Tasarım,Tamamlandı,2026-04-06,2026-06-15,,8
+K00066,P01,Liman ücret tarifesi servisi,Tasarım,Tamamlandı,2026-04-07,2026-09-22,,8
+K00067,P01,Mobil giriş doğrulaması,Geliştirme,Tamamlandı,2026-04-26,2026-04-27,,1
+K00068,P01,Kıyı tesisi elektrik ve su sayacı doğrulaması,Geliştirme,Tamamlandı,2026-04-07,2026-06-01,,1
+K00069,P01,Ödeme altyapısı doğrulaması,Tasarım,Tamamlandı,2026-03-12,2026-04-14,,5
+K00070,P01,Rezervasyon ekranı testleri,Geliştirme,Tamamlandı,2026-03-12,2026-07-08,,5
+K00071,P01,Liman ücret tarifesi raporu,Geliştirme,Tamamlandı,2026-04-18,2026-11-11,,2
+K00072,P01,Mobil giriş raporu,Geliştirme,Tamamlandı,2026-04-14,2026-10-16,,3
+K00073,P01,Tekne bağlama planı iyileştirmesi,Test,Tamamlandı,2026-03-11,2026-07-20,,3
+K00074,P01,Rıhtım doluluk haritası ekranı,Geliştirme,Tamamlandı,2026-03-13,2026-10-16,,3
+K00075,P01,Yat sahibi portalı entegrasyonu,Test,Tamamlandı,2026-03-11,2026-04-14,,2
+K00076,P01,Mobil giriş doğrulaması,Geliştirme,Tamamlandı,2026-04-18,2026-08-17,,3
+K00077,P01,Mobil giriş raporu,Geliştirme,Tamamlandı,2026-04-04,2026-05-22,,5
+K00078,P01,Liman ücret tarifesi servisi,Geliştirme,Tamamlandı,2026-04-05,2026-09-17,,3
+K00079,P01,Tekne bağlama planı ekranı,Test,Tamamlandı,2026-04-06,2026-11-20,,2
+K00080,P01,Mobil giriş servisi,Test,Tamamlandı,2026-04-15,2026-11-16,,8
+K00081,P01,Rezervasyon ekranı servisi,Geliştirme,Devam ediyor,2026-03-19,,,5
+K00082,P01,Yat sahibi portalı doğrulaması,Geliştirme,Devam ediyor,2026-03-06,,,1
+K00083,P01,Bakım iş emri testleri,Analiz,Devam ediyor,2026-04-27,,,8
+K00084,P01,Tekne bağlama planı doğrulaması,Geliştirme,Devam ediyor,2026-03-09,,,3
+K00085,P01,Yat sahibi portalı raporu,Analiz,Devam ediyor,2026-04-04,,,3
+K00086,P01,Mobil giriş entegrasyonu,Geliştirme,Devam ediyor,2026-04-17,,,3
+K00087,P01,Liman ücret tarifesi servisi,Geliştirme,Devam ediyor,2026-04-11,,,1
+K00088,P01,Ödeme altyapısı ekranı,Geliştirme,Devam ediyor,2026-03-30,,,1
+K00089,P01,Ödeme altyapısı entegrasyonu,Tasarım,Yapılacak,2026-04-03,,,3
+K00090,P01,Mobil giriş ekranı,Analiz,Yapılacak,2026-03-07,,,5
+K00091,P01,Bakım iş emri iyileştirmesi,Test,Yapılacak,2026-03-14,,,5
+K00092,P01,Ödeme altyapısı raporu,Geliştirme,Yapılacak,2026-04-14,,,3
+K00093,P01,Mobil giriş entegrasyonu,Geliştirme,Yapılacak,2026-04-24,,,1
+K00094,P01,Bakım iş emri doğrulaması,Geliştirme,Yapılacak,2026-04-26,,,8
+K00095,P01,Rıhtım doluluk haritası iyileştirmesi,Analiz,Yapılacak,2026-03-22,,,3
+K00096,P01,Ödeme altyapısı entegrasyonu,Tasarım,Yapılacak,2026-03-16,,,3
+K00097,P01,Bakım iş emri iyileştirmesi,Geliştirme,Yapılacak,2026-03-29,,,3
+K00098,P01,Ödeme altyapısı iyileştirmesi,Geliştirme,Yapılacak,2026-04-20,,,8
+K00099,P01,Liman ücret tarifesi veri modeli,Geliştirme,Yapılacak,2026-04-08,,,1
+K00100,P01,Tekne bağlama planı ekranı,Analiz,Yapılacak,2026-03-08,,,3
+K00101,P01,Faturalama entegrasyonu servisi,Geliştirme,Yapılacak,2026-03-10,,,8
+K00102,P01,Ödeme altyapısı testleri,Test,Yapılacak,2026-04-08,,,1
+K00103,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Geliştirme,Yapılacak,2026-04-12,,,3
+K00104,P01,Bakım iş emri veri modeli,Test,Yapılacak,2026-04-07,,,2
+K00105,P01,Faturalama entegrasyonu veri modeli,Geliştirme,Yapılacak,2026-03-06,,,8
+K00106,P01,Ödeme altyapısı ekranı,Analiz,Yapılacak,2026-04-23,,,3
+K00107,P01,Bakım iş emri testleri,Analiz,Yapılacak,2026-03-09,,,2
+K00108,P01,Tekne bağlama planı entegrasyonu,Analiz,Yapılacak,2026-04-06,,,8
+K00109,P01,Kıyı tesisi elektrik ve su sayacı veri modeli,Geliştirme,Yapılacak,2026-04-04,,,8
+K00110,P01,Rezervasyon ekranı doğrulaması,Test,Yapılacak,2026-04-06,,,1
+K00111,P01,Bakım iş emri ekranı,Geliştirme,Yapılacak,2026-03-16,,,2
+K00112,P01,Rezervasyon ekranı raporu,Analiz,Yapılacak,2026-03-14,,,1
+K00113,P01,Faturalama entegrasyonu raporu,Test,Yapılacak,2026-04-30,,,3
+K00114,P01,Yat sahibi portalı iyileştirmesi,Geliştirme,Yapılacak,2026-04-22,,,1
+K00115,P01,Liman ücret tarifesi doğrulaması,Tasarım,Yapılacak,2026-04-17,,,3
+K00116,P01,Yat sahibi portalı raporu,Geliştirme,Yapılacak,2026-04-09,,,3
+K00117,P01,Liman ücret tarifesi ekranı,Analiz,Yapılacak,2026-03-14,,,3
+K00118,P01,Liman ücret tarifesi entegrasyonu,Geliştirme,Yapılacak,2026-03-29,,,1
+K00119,P01,Kıyı tesisi elektrik ve su sayacı testleri,Tasarım,Yapılacak,2026-04-21,,,5
+K00120,P01,Yat sahibi portalı entegrasyonu,Test,Yapılacak,2026-04-02,,,3
+K00121,P01,Mobil giriş testleri,Analiz,Yapılacak,2026-04-20,,,2
+K00122,P01,Yat sahibi portalı raporu,Geliştirme,Yapılacak,2026-04-29,,,1
+K00123,P01,Ödeme altyapısı iyileştirmesi,Test,Yapılacak,2026-04-03,,,8
+K00124,P01,Kıyı tesisi elektrik ve su sayacı servisi,Analiz,Yapılacak,2026-04-06,,,1
+K00125,P01,Tekne bağlama planı iyileştirmesi,Geliştirme,Yapılacak,2026-04-18,,,3
+K00126,P01,Rezervasyon ekranı iyileştirmesi,Geliştirme,Yapılacak,2026-03-17,,,1
+K00127,P01,Rıhtım doluluk haritası veri modeli,Analiz,Yapılacak,2026-04-20,,,5
+K00128,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Tasarım,Yapılacak,2026-04-03,,,5
+K00129,P01,Rezervasyon ekranı iyileştirmesi,Geliştirme,Yapılacak,2026-03-23,,,5
+K00130,P01,Yat sahibi portalı servisi,Tasarım,Yapılacak,2026-03-16,,,2
+K00131,P01,Tekne bağlama planı testleri,Tasarım,Yapılacak,2026-04-10,,,1
+K00132,P01,Bakım iş emri doğrulaması,Geliştirme,Yapılacak,2026-04-27,,,1
+K00133,P01,Kıyı tesisi elektrik ve su sayacı veri modeli,Geliştirme,Yapılacak,2026-03-15,,,8
+K00134,P01,Bakım iş emri iyileştirmesi,Geliştirme,Yapılacak,2026-04-04,,,2
+K00135,P01,Rezervasyon ekranı servisi,Tasarım,Yapılacak,2026-03-09,,,2
+K00136,P01,Yat sahibi portalı testleri,Tasarım,Yapılacak,2026-03-27,,,1
+K00137,P01,Kıyı tesisi elektrik ve su sayacı iyileştirmesi,Geliştirme,Yapılacak,2026-05-01,,,2
+K00138,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Geliştirme,Yapılacak,2026-04-23,,,1
+K00139,P01,Mobil giriş veri modeli,Geliştirme,Yapılacak,2026-04-20,,,1
+K00140,P01,Kıyı tesisi elektrik ve su sayacı servisi,Geliştirme,Yapılacak,2026-04-02,,,2
+K00141,P01,Liman ücret tarifesi veri modeli,Geliştirme,Yapılacak,2026-04-22,,,2
+K00142,P01,Liman ücret tarifesi raporu,Tasarım,Yapılacak,2026-04-21,,,1
+K00143,P01,Kıyı tesisi elektrik ve su sayacı ekranı,Analiz,Yapılacak,2026-04-26,,,3
+K00144,P01,Faturalama entegrasyonu doğrulaması,Geliştirme,Yapılacak,2026-03-16,,,2
+K00145,P01,Rıhtım doluluk haritası veri modeli,Test,Yapılacak,2026-03-26,,,5
+K00146,P01,Rıhtım doluluk haritası testleri,Analiz,Yapılacak,2026-03-08,,,1
+K00147,P01,Bakım iş emri ekranı,Geliştirme,Yapılacak,2026-03-08,,,1
+K00148,P01,Yat sahibi portalı iyileştirmesi,Analiz,Yapılacak,2026-04-03,,,3
+K00149,P01,Rıhtım doluluk haritası raporu,Analiz,Yapılacak,2026-03-09,,,2
+K00150,P01,Faturalama entegrasyonu iyileştirmesi,Tasarım,Yapılacak,2026-04-07,,,3
+K00151,P01,Faturalama entegrasyonu iyileştirmesi,Geliştirme,Yapılacak,2026-04-21,,,2
+K00152,P01,Tekne bağlama planı ekranı,Analiz,Yapılacak,2026-04-29,,,1
+K00153,P01,Tekne bağlama planı iyileştirmesi,Test,Yapılacak,2026-04-10,,,5
+K00154,P01,Liman ücret tarifesi testleri,Tasarım,Yapılacak,2026-04-01,,,2
+K00155,P01,Liman ücret tarifesi servisi,Geliştirme,Yapılacak,2026-04-20,,,3
+K00156,P01,Yat sahibi portalı ekranı,Geliştirme,Yapılacak,2026-03-03,,,3
+K00157,P01,Faturalama entegrasyonu iyileştirmesi,Geliştirme,Yapılacak,2026-03-03,,,3
+K00158,P01,Bakım iş emri testleri,Geliştirme,Yapılacak,2026-03-28,,,1
+K00159,P01,Rezervasyon ekranı servisi,Tasarım,Yapılacak,2026-04-06,,,3
+K00160,P01,Rezervasyon ekranı servisi,Geliştirme,Yapılacak,2026-03-05,,,3
+K00161,P01,Yat sahibi portalı veri modeli,Tasarım,Yapılacak,2026-04-27,,,2
+K00162,P01,Mobil giriş ekranı,Tasarım,Yapılacak,2026-04-12,,,3
+K00163,P01,Mobil giriş veri modeli,Geliştirme,Yapılacak,2026-04-13,,,3
+K00164,P01,Ödeme altyapısı testleri,Analiz,Yapılacak,2026-03-29,,,5
+K00165,P01,Bakım iş emri servisi,Geliştirme,Yapılacak,2026-04-02,,,3
+K00166,P01,Liman ücret tarifesi entegrasyonu,Test,Yapılacak,2026-03-09,,,3
+K00167,P01,Yat sahibi portalı testleri,Analiz,Yapılacak,2026-03-04,,,3
+K00168,P01,Kıyı tesisi elektrik ve su sayacı ekranı,Test,Yapılacak,2026-04-09,,,5
+K00169,P01,Rıhtım doluluk haritası iyileştirmesi,Test,Yapılacak,2026-03-17,,,2
+K00170,P01,Yat sahibi portalı doğrulaması,Geliştirme,Yapılacak,2026-03-19,,,3
+K00171,P01,Tekne bağlama planı raporu,Tasarım,Yapılacak,2026-03-02,,,5
+K00172,P01,Bakım iş emri testleri,Geliştirme,Yapılacak,2026-04-28,,,3
+K00173,P01,Yat sahibi portalı servisi,Geliştirme,Yapılacak,2026-04-02,,,1
+K00174,P01,Bakım iş emri raporu,Geliştirme,Yapılacak,2026-04-03,,,3
+K00175,P01,Faturalama entegrasyonu raporu,Tasarım,Yapılacak,2026-03-23,,,8
+K00176,P01,Kıyı tesisi elektrik ve su sayacı ekranı,Tasarım,Yapılacak,2026-04-15,,,5
+K00177,P01,Tekne bağlama planı raporu,Geliştirme,Yapılacak,2026-04-02,,,3
+K00178,P01,Liman ücret tarifesi doğrulaması,Analiz,Yapılacak,2026-04-26,,,8
+K00179,P01,Rezervasyon ekranı servisi,Geliştirme,Yapılacak,2026-03-22,,,5
+K00180,P01,Tekne bağlama planı testleri,Geliştirme,Yapılacak,2026-04-04,,,2
+K00181,P01,Bakım iş emri entegrasyonu,Geliştirme,Yapılacak,2026-04-11,,,3
+K00182,P01,Tekne bağlama planı servisi,Analiz,Yapılacak,2026-04-14,,,3
+K00183,P01,Rezervasyon ekranı servisi,Tasarım,Yapılacak,2026-04-24,,,5
+K00184,P01,Rıhtım doluluk haritası doğrulaması,Geliştirme,Yapılacak,2026-03-18,,,1
+K00185,P01,Faturalama entegrasyonu veri modeli,Analiz,Yapılacak,2026-03-02,,,3
+K00186,P01,Mobil giriş veri modeli,Geliştirme,Yapılacak,2026-03-17,,,5
+K00187,P01,Mobil giriş ekranı,Test,Yapılacak,2026-04-18,,,1
+K00188,P01,Kıyı tesisi elektrik ve su sayacı doğrulaması,Geliştirme,Yapılacak,2026-03-15,,,1
+K00189,P01,Ödeme altyapısı iyileştirmesi,Geliştirme,Yapılacak,2026-03-05,,,8
+K00190,P01,Kıyı tesisi elektrik ve su sayacı servisi,Geliştirme,Yapılacak,2026-03-03,,,3
+K00191,P01,Rezervasyon ekranı doğrulaması,Geliştirme,Yapılacak,2026-03-06,,,3
+K00192,P01,Faturalama entegrasyonu entegrasyonu,Tasarım,Yapılacak,2026-05-01,,,8
+K00193,P01,Yat sahibi portalı doğrulaması,Test,Yapılacak,2026-03-07,,,5
+K00194,P01,Liman ücret tarifesi entegrasyonu,Tasarım,Yapılacak,2026-03-31,,,1
+K00195,P01,Tekne bağlama planı doğrulaması,Test,Yapılacak,2026-03-26,,,3
+K00196,P01,Faturalama entegrasyonu iyileştirmesi,Analiz,Yapılacak,2026-03-16,,,8
+K00197,P01,Ödeme altyapısı ekranı,Geliştirme,Yapılacak,2026-04-21,,,5
+K00198,P01,Ödeme altyapısı testleri,Geliştirme,Yapılacak,2026-03-17,,,3
+K00199,P01,Tekne bağlama planı veri modeli,Tasarım,Yapılacak,2026-04-20,,,1
+K00200,P01,Bakım iş emri veri modeli,Geliştirme,Yapılacak,2026-03-12,,,1
+K00201,P01,Yat sahibi portalı ekranı,Tasarım,İptal,2026-05-01,,2026-06-15,3
+K00202,P01,Liman ücret tarifesi testleri,Tasarım,İptal,2026-04-08,,2026-05-04,2
+K00203,P01,Kıyı tesisi elektrik ve su sayacı veri modeli,Test,İptal,2026-04-07,,2026-10-29,5
+K00204,P01,Ödeme altyapısı entegrasyonu,Test,İptal,2026-03-02,,2026-10-22,8
+K00205,P01,Tekne bağlama planı veri modeli,Analiz,İptal,2026-03-29,,2026-10-26,3
+K00206,P01,Bakım iş emri ekranı,Geliştirme,İptal,2026-04-01,,2026-05-29,3
+K00207,P01,Faturalama entegrasyonu iyileştirmesi,Analiz,İptal,2026-03-18,,2026-05-16,3
+K00208,P01,Liman ücret tarifesi raporu,Geliştirme,İptal,2026-03-11,,2026-03-15,3
+K00209,P01,Rezervasyon ekranı ekranı,Tasarım,İptal,2026-04-21,,2026-05-18,2
+K00210,P01,Ödeme altyapısı testleri,Geliştirme,İptal,2026-03-28,,2026-07-11,1
+K00211,P01,Ödeme altyapısı ekranı,Geliştirme,İptal,2026-03-12,,2026-07-12,8
+K00212,P01,Rezervasyon ekranı servisi,Geliştirme,İptal,2026-03-22,,2026-10-01,3
+K00213,P01,Mobil giriş iyileştirmesi,Tasarım,İptal,2026-04-28,,2026-09-24,1
+K00214,P01,Bakım iş emri veri modeli,Test,İptal,2026-04-14,,2026-09-27,2
+K00215,P01,Mobil giriş ekranı,Geliştirme,İptal,2026-03-19,,2026-08-23,5
+K00216,P01,Bakım iş emri entegrasyonu,Geliştirme,İptal,2026-04-24,,2026-08-30,3
+K00217,P01,Liman ücret tarifesi ekranı,Test,İptal,2026-04-07,,2026-04-12,5
+K00218,P01,Kıyı tesisi elektrik ve su sayacı veri modeli,Analiz,İptal,2026-04-21,,2026-07-26,8
+K00219,P01,Rezervasyon ekranı entegrasyonu,Analiz,İptal,2026-04-20,,2026-06-12,8
+K00220,P01,Mobil giriş ekranı,Test,İptal,2026-04-15,,2026-09-07,3
+K00221,P01,Bakım iş emri veri modeli,Geliştirme,İptal,2026-03-08,,2026-08-24,1
+K00222,P01,Bakım iş emri veri modeli,Geliştirme,İptal,2026-03-31,,2026-05-16,8
+K00223,P01,Kıyı tesisi elektrik ve su sayacı entegrasyonu,Geliştirme,İptal,2026-04-01,,2026-04-15,5
+K00224,P01,Rıhtım doluluk haritası testleri,Geliştirme,İptal,2026-03-14,,2026-08-03,5
+K00225,P01,Liman ücret tarifesi servisi,Analiz,İptal,2026-04-01,,2026-11-09,1
+K00226,P02,Yetki yönetimi raporu,Tasarım,Tamamlandı,2026-02-04,2026-07-21,,8
+K00227,P02,Bildirim servisi entegrasyonu,Analiz,Tamamlandı,2026-02-25,2026-06-29,,3
+K00228,P02,Yetki yönetimi testleri,Test,Tamamlandı,2026-02-07,2026-09-24,,2
+K00229,P02,Belge yükleme servisi,Geliştirme,Tamamlandı,2026-01-20,2026-02-15,,2
+K00230,P02,Başvuru formu iyileştirmesi,Geliştirme,Tamamlandı,2026-02-09,2026-08-03,,1
+K00231,P02,Başvuru formu testleri,Tasarım,Tamamlandı,2026-02-06,2026-04-14,,8
+K00232,P02,Bildirim servisi iyileştirmesi,Geliştirme,Tamamlandı,2026-02-22,2026-05-10,,1
+K00233,P02,Bildirim servisi iyileştirmesi,Test,Tamamlandı,2026-02-09,2026-06-26,,3
+K00234,P02,Bildirim servisi servisi,Geliştirme,Tamamlandı,2026-02-23,2026-11-08,,3
+K00235,P02,Bildirim servisi doğrulaması,Geliştirme,Tamamlandı,2026-02-12,2026-07-20,,1
+K00236,P02,Belge yükleme iyileştirmesi,Geliştirme,Tamamlandı,2026-02-08,2026-11-09,,1
+K00237,P02,E-imza entegrasyonu raporu,Geliştirme,Tamamlandı,2026-03-05,2026-07-26,,5
+K00238,P02,Yetki yönetimi servisi,Geliştirme,Tamamlandı,2026-03-11,2026-08-07,,5
+K00239,P02,E-imza entegrasyonu servisi,Geliştirme,Tamamlandı,2026-02-26,2026-05-04,,3
+K00240,P02,E-imza entegrasyonu servisi,Test,Tamamlandı,2026-03-05,2026-08-02,,8
+K00241,P02,Başvuru formu testleri,Geliştirme,Tamamlandı,2026-03-11,2026-05-01,,3
+K00242,P02,Başvuru formu ekranı,Analiz,Tamamlandı,2026-02-25,2026-06-16,,1
+K00243,P02,Bildirim servisi entegrasyonu,Geliştirme,Tamamlandı,2026-01-12,2026-09-25,,3
+K00244,P02,Başvuru takip ekranı testleri,Geliştirme,Tamamlandı,2026-02-21,2026-05-24,,5
+K00245,P02,E-imza entegrasyonu entegrasyonu,Geliştirme,Tamamlandı,2026-01-12,2026-11-10,,5
+K00246,P02,Belge yükleme raporu,Tasarım,Tamamlandı,2026-03-01,2026-09-04,,3
+K00247,P02,Bildirim servisi entegrasyonu,Tasarım,Tamamlandı,2026-03-10,2026-05-08,,3
+K00248,P02,Yetki yönetimi entegrasyonu,Geliştirme,Tamamlandı,2026-02-06,2026-09-10,,3
+K00249,P02,Bildirim servisi testleri,Geliştirme,Tamamlandı,2026-01-20,2026-04-18,,3
+K00250,P02,Başvuru formu veri modeli,Tasarım,Tamamlandı,2026-01-22,2026-05-29,,8
+K00251,P02,Bildirim servisi testleri,Analiz,Tamamlandı,2026-03-06,2026-06-11,,2
+K00252,P02,Başvuru takip ekranı raporu,Geliştirme,Tamamlandı,2026-02-02,2026-07-28,,2
+K00253,P02,Başvuru takip ekranı entegrasyonu,Geliştirme,Tamamlandı,2026-01-27,2026-02-11,,3
+K00254,P02,Başvuru formu raporu,Geliştirme,Tamamlandı,2026-02-16,2026-06-06,,3
+K00255,P02,Bildirim servisi servisi,Tasarım,Tamamlandı,2026-03-12,2026-04-19,,1
+K00256,P02,E-imza entegrasyonu iyileştirmesi,Geliştirme,Tamamlandı,2026-01-23,2026-09-02,,3
+K00257,P02,Bildirim servisi servisi,Geliştirme,Tamamlandı,2026-03-11,2026-04-30,,8
+K00258,P02,Bildirim servisi iyileştirmesi,Geliştirme,Tamamlandı,2026-03-12,2026-08-19,,5
+K00259,P02,Başvuru formu raporu,Geliştirme,Tamamlandı,2026-03-13,2026-04-29,,1
+K00260,P02,Belge yükleme entegrasyonu,Geliştirme,Tamamlandı,2026-02-04,2026-03-14,,3
+K00261,P02,Başvuru takip ekranı raporu,Geliştirme,Tamamlandı,2026-01-27,2026-08-13,,1
+K00262,P02,Bildirim servisi servisi,Geliştirme,Tamamlandı,2026-02-18,2026-08-12,,1
+K00263,P02,E-imza entegrasyonu entegrasyonu,Test,Tamamlandı,2026-03-01,2026-10-17,,3
+K00264,P02,Belge yükleme doğrulaması,Test,Tamamlandı,2026-03-05,2026-08-28,,3
+K00265,P02,Bildirim servisi iyileştirmesi,Analiz,Tamamlandı,2026-02-03,2026-06-26,,5
+K00266,P02,Başvuru formu servisi,Analiz,Tamamlandı,2026-02-05,2026-02-13,,1
+K00267,P02,Bildirim servisi veri modeli,Tasarım,Tamamlandı,2026-01-22,2026-02-08,,8
+K00268,P02,Başvuru takip ekranı servisi,Analiz,Tamamlandı,2026-02-08,2026-05-25,,2
+K00269,P02,Belge yükleme raporu,Geliştirme,Tamamlandı,2026-01-30,2026-09-26,,8
+K00270,P02,Başvuru takip ekranı iyileştirmesi,Geliştirme,Tamamlandı,2026-01-16,2026-03-05,,5
+K00271,P02,E-imza entegrasyonu veri modeli,Geliştirme,Tamamlandı,2026-03-02,2026-07-28,,5
+K00272,P02,Bildirim servisi testleri,Test,Tamamlandı,2026-01-24,2026-11-09,,3
+K00273,P02,Belge yükleme raporu,Test,Tamamlandı,2026-02-09,2026-09-30,,3
+K00274,P02,Belge yükleme entegrasyonu,Geliştirme,Tamamlandı,2026-01-17,2026-07-29,,3
+K00275,P02,Başvuru takip ekranı iyileştirmesi,Analiz,Tamamlandı,2026-03-09,2026-06-18,,8
+K00276,P02,Bildirim servisi iyileştirmesi,Geliştirme,Tamamlandı,2026-01-15,2026-05-13,,3
+K00277,P02,Bildirim servisi entegrasyonu,Analiz,Tamamlandı,2026-01-27,2026-04-07,,1
+K00278,P02,Başvuru formu veri modeli,Geliştirme,Tamamlandı,2026-02-10,2026-05-02,,5
+K00279,P02,Başvuru formu veri modeli,Tasarım,Tamamlandı,2026-01-26,2026-04-02,,8
+K00280,P02,Başvuru takip ekranı ekranı,Geliştirme,Tamamlandı,2026-02-01,2026-10-21,,5
+K00281,P02,Başvuru takip ekranı doğrulaması,Geliştirme,Tamamlandı,2026-02-25,2026-10-26,,5
+K00282,P02,Başvuru takip ekranı raporu,Geliştirme,Tamamlandı,2026-02-15,2026-05-22,,5
+K00283,P02,E-imza entegrasyonu veri modeli,Test,Tamamlandı,2026-01-27,2026-08-08,,3
+K00284,P02,Yetki yönetimi testleri,Analiz,Tamamlandı,2026-01-25,2026-09-09,,5
+K00285,P02,Belge yükleme iyileştirmesi,Tasarım,Tamamlandı,2026-02-06,2026-08-16,,2
+K00286,P02,Yetki yönetimi doğrulaması,Geliştirme,Tamamlandı,2026-03-03,2026-05-21,,2
+K00287,P02,E-imza entegrasyonu ekranı,Test,Tamamlandı,2026-01-18,2026-09-10,,5
+K00288,P02,Başvuru takip ekranı iyileştirmesi,Geliştirme,Tamamlandı,2026-02-11,2026-02-16,,2
+K00289,P02,Başvuru takip ekranı entegrasyonu,Geliştirme,Tamamlandı,2026-01-26,2026-09-28,,3
+K00290,P02,Yetki yönetimi doğrulaması,Analiz,Tamamlandı,2026-01-17,2026-05-18,,8
+K00291,P02,Başvuru takip ekranı veri modeli,Tasarım,Tamamlandı,2026-02-14,2026-03-23,,2
+K00292,P02,E-imza entegrasyonu testleri,Test,Tamamlandı,2026-03-06,2026-06-18,,1
+K00293,P02,Belge yükleme testleri,Analiz,Tamamlandı,2026-03-07,2026-07-24,,3
+K00294,P02,Başvuru takip ekranı ekranı,Analiz,Tamamlandı,2026-02-10,2026-10-05,,3
+K00295,P02,E-imza entegrasyonu raporu,Geliştirme,Tamamlandı,2026-03-04,2026-08-22,,5
+K00296,P02,Bildirim servisi entegrasyonu,Geliştirme,Tamamlandı,2026-01-23,2026-07-01,,5
+K00297,P02,Başvuru formu raporu,Tasarım,Tamamlandı,2026-03-08,2026-06-11,,8
+K00298,P02,Başvuru formu entegrasyonu,Test,Tamamlandı,2026-01-18,2026-03-18,,2
+K00299,P02,Bildirim servisi doğrulaması,Tasarım,Tamamlandı,2026-02-22,2026-07-19,,5
+K00300,P02,Belge yükleme veri modeli,Analiz,Tamamlandı,2026-03-01,2026-09-12,,5
+K00301,P02,Yetki yönetimi ekranı,Test,Tamamlandı,2026-02-10,2026-07-31,,1
+K00302,P02,Yetki yönetimi ekranı,Test,Tamamlandı,2026-03-05,2026-04-13,,8
+K00303,P02,Bildirim servisi raporu,Test,Tamamlandı,2026-02-16,2026-05-20,,3
+K00304,P02,Belge yükleme raporu,Test,Tamamlandı,2026-02-02,2026-10-25,,3
+K00305,P02,E-imza entegrasyonu raporu,Geliştirme,Tamamlandı,2026-01-31,2026-08-28,,5
+K00306,P02,Başvuru takip ekranı ekranı,Analiz,Tamamlandı,2026-02-11,2026-05-18,,2
+K00307,P02,E-imza entegrasyonu iyileştirmesi,Test,Tamamlandı,2026-02-05,2026-04-24,,8
+K00308,P02,Başvuru formu servisi,Test,Tamamlandı,2026-02-16,2026-06-18,,5
+K00309,P02,E-imza entegrasyonu veri modeli,Analiz,Tamamlandı,2026-02-18,2026-10-06,,5
+K00310,P02,Başvuru formu servisi,Geliştirme,Tamamlandı,2026-02-12,2026-07-28,,1
+K00311,P02,Bildirim servisi doğrulaması,Geliştirme,Tamamlandı,2026-01-27,2026-07-13,,2
+K00312,P02,Başvuru takip ekranı ekranı,Geliştirme,Tamamlandı,2026-03-10,2026-07-18,,5
+K00313,P02,Başvuru formu doğrulaması,Tasarım,Tamamlandı,2026-01-30,2026-05-07,,5
+K00314,P02,Başvuru formu veri modeli,Geliştirme,Tamamlandı,2026-01-12,2026-08-14,,2
+K00315,P02,Başvuru takip ekranı doğrulaması,Geliştirme,Tamamlandı,2026-01-26,2026-08-27,,1
+K00316,P02,Başvuru formu veri modeli,Geliştirme,Tamamlandı,2026-02-27,2026-08-27,,3
+K00317,P02,E-imza entegrasyonu ekranı,Geliştirme,Tamamlandı,2026-03-10,2026-04-12,,8
+K00318,P02,Başvuru formu veri modeli,Geliştirme,Tamamlandı,2026-01-20,2026-10-29,,2
+K00319,P02,Başvuru takip ekranı iyileştirmesi,Geliştirme,Tamamlandı,2026-01-28,2026-06-24,,8
+K00320,P02,Yetki yönetimi iyileştirmesi,Analiz,Tamamlandı,2026-03-01,2026-05-31,,1
+K00321,P02,Belge yükleme iyileştirmesi,Tasarım,Tamamlandı,2026-03-11,2026-08-31,,3
+K00322,P02,Bildirim servisi doğrulaması,Geliştirme,Tamamlandı,2026-02-03,2026-04-12,,3
+K00323,P02,E-imza entegrasyonu doğrulaması,Geliştirme,Tamamlandı,2026-01-28,2026-09-24,,3
+K00324,P02,Başvuru formu entegrasyonu,Test,Tamamlandı,2026-01-21,2026-03-22,,5
+K00325,P02,Bildirim servisi entegrasyonu,Geliştirme,Tamamlandı,2026-02-17,2026-03-19,,3
+K00326,P02,Başvuru takip ekranı veri modeli,Geliştirme,Tamamlandı,2026-03-08,2026-05-11,,2
+K00327,P02,Bildirim servisi entegrasyonu,Geliştirme,Tamamlandı,2026-01-26,2026-05-01,,8
+K00328,P02,Başvuru formu entegrasyonu,Tasarım,Tamamlandı,2026-02-15,2026-03-08,,1
+K00329,P02,Başvuru takip ekranı servisi,Geliştirme,Tamamlandı,2026-01-12,2026-01-28,,5
+K00330,P02,E-imza entegrasyonu servisi,Geliştirme,Tamamlandı,2026-02-25,2026-03-05,,8
+K00331,P02,Belge yükleme iyileştirmesi,Geliştirme,Tamamlandı,2026-01-26,2026-04-28,,3
+K00332,P02,Bildirim servisi raporu,Geliştirme,Tamamlandı,2026-02-06,2026-09-18,,3
+K00333,P02,Yetki yönetimi servisi,Analiz,Tamamlandı,2026-01-25,2026-07-28,,1
+K00334,P02,Bildirim servisi doğrulaması,Tasarım,Tamamlandı,2026-01-20,2026-03-23,,1
+K00335,P02,E-imza entegrasyonu doğrulaması,Test,Tamamlandı,2026-03-08,2026-06-23,,1
+K00336,P02,Belge yükleme veri modeli,Test,Tamamlandı,2026-01-19,2026-05-10,,5
+K00337,P02,Bildirim servisi servisi,Geliştirme,Tamamlandı,2026-02-27,2026-03-16,,8
+K00338,P02,Yetki yönetimi raporu,Geliştirme,Tamamlandı,2026-02-21,2026-08-04,,3
+K00339,P02,E-imza entegrasyonu servisi,Tasarım,Tamamlandı,2026-02-05,2026-04-10,,3
+K00340,P02,E-imza entegrasyonu ekranı,Geliştirme,Tamamlandı,2026-02-10,2026-11-17,,1
+K00341,P02,Başvuru formu veri modeli,Geliştirme,Tamamlandı,2026-01-28,2026-11-17,,1
+K00342,P02,Başvuru formu veri modeli,Geliştirme,Tamamlandı,2026-01-24,2026-11-26,,3
+K00343,P02,E-imza entegrasyonu doğrulaması,Geliştirme,Tamamlandı,2026-03-13,2026-11-25,,5
+K00344,P02,Bildirim servisi testleri,Geliştirme,Tamamlandı,2026-01-12,2026-11-17,,8
+K00345,P02,E-imza entegrasyonu iyileştirmesi,Geliştirme,Tamamlandı,2026-01-17,2026-11-29,,8
+K00346,P02,Bildirim servisi iyileştirmesi,Analiz,Devam ediyor,2026-01-30,,,5
+K00347,P02,Başvuru takip ekranı entegrasyonu,Tasarım,Devam ediyor,2026-01-14,,,1
+K00348,P02,Başvuru takip ekranı veri modeli,Geliştirme,Devam ediyor,2026-02-25,,,1
+K00349,P02,Başvuru takip ekranı iyileştirmesi,Tasarım,Devam ediyor,2026-02-15,,,5
+K00350,P02,E-imza entegrasyonu iyileştirmesi,Geliştirme,Devam ediyor,2026-02-23,,,3
+K00351,P02,Başvuru takip ekranı entegrasyonu,Analiz,Devam ediyor,2026-01-23,,,3
+K00352,P02,Yetki yönetimi iyileştirmesi,Geliştirme,Devam ediyor,2026-02-14,,,5
+K00353,P02,Başvuru takip ekranı veri modeli,Geliştirme,Devam ediyor,2026-01-22,,,5
+K00354,P02,E-imza entegrasyonu ekranı,Test,Yapılacak,2026-02-10,,,3
+K00355,P02,E-imza entegrasyonu raporu,Test,Yapılacak,2026-02-22,,,3
+K00356,P02,Başvuru takip ekranı doğrulaması,Geliştirme,Yapılacak,2026-01-26,,,3
+K00357,P02,Belge yükleme veri modeli,Geliştirme,Yapılacak,2026-01-30,,,3
+K00358,P02,Belge yükleme veri modeli,Tasarım,Yapılacak,2026-03-02,,,3
+K00359,P02,Bildirim servisi raporu,Geliştirme,Yapılacak,2026-03-09,,,8
+K00360,P02,Belge yükleme testleri,Geliştirme,Yapılacak,2026-03-03,,,8
+K00361,P02,E-imza entegrasyonu servisi,Tasarım,Yapılacak,2026-01-19,,,8
+K00362,P02,Bildirim servisi testleri,Geliştirme,Yapılacak,2026-01-26,,,2
+K00363,P02,E-imza entegrasyonu iyileştirmesi,Analiz,Yapılacak,2026-02-07,,,1
+K00364,P02,Başvuru takip ekranı veri modeli,Analiz,Yapılacak,2026-01-30,,,5
+K00365,P02,Bildirim servisi entegrasyonu,Geliştirme,Yapılacak,2026-03-09,,,8
+K00366,P02,Başvuru formu veri modeli,Tasarım,Yapılacak,2026-01-15,,,3
+K00367,P02,Belge yükleme servisi,Geliştirme,Yapılacak,2026-03-02,,,3
+K00368,P02,Başvuru formu entegrasyonu,Test,Yapılacak,2026-02-09,,,1
+K00369,P02,Bildirim servisi veri modeli,Tasarım,Yapılacak,2026-01-14,,,3
+K00370,P02,Başvuru takip ekranı ekranı,Tasarım,Yapılacak,2026-01-25,,,1
+K00371,P02,Bildirim servisi doğrulaması,Geliştirme,Yapılacak,2026-03-09,,,2
+K00372,P02,Bildirim servisi testleri,Geliştirme,Yapılacak,2026-01-12,,,3
+K00373,P02,E-imza entegrasyonu testleri,Geliştirme,Yapılacak,2026-03-11,,,3
+K00374,P02,Belge yükleme doğrulaması,Geliştirme,Yapılacak,2026-01-25,,,1
+K00375,P02,Belge yükleme doğrulaması,Geliştirme,Yapılacak,2026-02-14,,,2
+K00376,P02,E-imza entegrasyonu veri modeli,Geliştirme,Yapılacak,2026-01-18,,,8
+K00377,P02,Yetki yönetimi raporu,Analiz,Yapılacak,2026-02-13,,,5
+K00378,P02,Başvuru formu testleri,Test,Yapılacak,2026-02-09,,,5
+K00379,P02,E-imza entegrasyonu veri modeli,Geliştirme,Yapılacak,2026-02-24,,,2
+K00380,P02,Bildirim servisi ekranı,Tasarım,Yapılacak,2026-01-17,,,2
+K00381,P02,Yetki yönetimi iyileştirmesi,Analiz,Yapılacak,2026-02-27,,,2
+K00382,P02,Yetki yönetimi entegrasyonu,Geliştirme,Yapılacak,2026-01-18,,,2
+K00383,P02,Belge yükleme entegrasyonu,Test,Yapılacak,2026-01-21,,,2
+K00384,P02,Başvuru takip ekranı iyileştirmesi,Test,Yapılacak,2026-01-22,,,2
+K00385,P02,Yetki yönetimi ekranı,Geliştirme,Yapılacak,2026-01-14,,,8
+K00386,P02,E-imza entegrasyonu entegrasyonu,Geliştirme,İptal,2026-01-12,,2026-09-21,3
+K00387,P02,Başvuru takip ekranı iyileştirmesi,Geliştirme,İptal,2026-01-30,,2026-11-25,1
+K00388,P02,E-imza entegrasyonu doğrulaması,Geliştirme,İptal,2026-02-14,,2026-05-12,2
+K00389,P02,Bildirim servisi veri modeli,Geliştirme,İptal,2026-02-15,,2026-04-19,5
+K00390,P02,Belge yükleme entegrasyonu,Analiz,İptal,2026-02-07,,2026-08-05,8
+K00391,P02,Yetki yönetimi entegrasyonu,Geliştirme,İptal,2026-02-12,,2026-03-27,5
+K00392,P02,Başvuru formu doğrulaması,Analiz,İptal,2026-01-29,,2026-03-05,3
+K00393,P02,Yetki yönetimi raporu,Geliştirme,İptal,2026-02-23,,2026-05-22,1
+K00394,P03,Tek oturum açma veri modeli,Tasarım,Tamamlandı,2026-05-12,2026-08-02,,2
+K00395,P03,Bordro görüntüleme iyileştirmesi,Analiz,Tamamlandı,2026-06-01,2026-07-07,,8
+K00396,P03,Organizasyon şeması doğrulaması,Geliştirme,Tamamlandı,2026-06-30,2026-07-26,,2
+K00397,P03,Bordro görüntüleme entegrasyonu,Tasarım,Tamamlandı,2026-05-20,2026-05-26,,5
+K00398,P03,Organizasyon şeması servisi,Geliştirme,Tamamlandı,2026-05-31,2026-10-03,,3
+K00399,P03,Bordro görüntüleme raporu,Tasarım,Tamamlandı,2026-05-15,2026-06-03,,5
+K00400,P03,İzin talepleri ekranı,Geliştirme,Tamamlandı,2026-07-03,2026-07-17,,8
+K00401,P03,Organizasyon şeması raporu,Tasarım,Tamamlandı,2026-05-22,2026-09-12,,5
+K00402,P03,Bordro görüntüleme servisi,Geliştirme,Tamamlandı,2026-06-14,2026-07-07,,3
+K00403,P03,İzin talepleri ekranı,Analiz,Tamamlandı,2026-06-25,2026-11-04,,1
+K00404,P03,Organizasyon şeması iyileştirmesi,Analiz,Tamamlandı,2026-06-03,2026-09-14,,3
+K00405,P03,Bordro görüntüleme entegrasyonu,Geliştirme,Tamamlandı,2026-06-28,2026-07-19,,5
+K00406,P03,Bordro görüntüleme testleri,Test,Tamamlandı,2026-05-12,2026-07-26,,1
+K00407,P03,Bordro görüntüleme raporu,Geliştirme,Tamamlandı,2026-06-03,2026-09-26,,5
+K00408,P03,Organizasyon şeması doğrulaması,Geliştirme,Tamamlandı,2026-06-06,2026-07-26,,3
+K00409,P03,Tek oturum açma raporu,Analiz,Tamamlandı,2026-05-22,2026-07-12,,2
+K00410,P03,Tek oturum açma testleri,Tasarım,Tamamlandı,2026-06-11,2026-11-11,,3
+K00411,P03,Tek oturum açma ekranı,Tasarım,Tamamlandı,2026-06-24,2026-06-26,,5
+K00412,P03,Performans değerlendirme doğrulaması,Geliştirme,Tamamlandı,2026-06-20,2026-07-22,,3
+K00413,P03,Performans değerlendirme veri modeli,Geliştirme,Tamamlandı,2026-06-27,2026-07-01,,5
+K00414,P03,İzin talepleri iyileştirmesi,Geliştirme,Tamamlandı,2026-05-11,2026-08-01,,1
+K00415,P03,Performans değerlendirme testleri,Tasarım,Tamamlandı,2026-06-12,2026-08-10,,3
+K00416,P03,Organizasyon şeması doğrulaması,Geliştirme,Tamamlandı,2026-05-27,2026-11-14,,2
+K00417,P03,Bordro görüntüleme veri modeli,Test,Tamamlandı,2026-05-10,2026-06-11,,2
+K00418,P03,İzin talepleri testleri,Geliştirme,Tamamlandı,2026-05-30,2026-10-26,,5
+K00419,P03,Tek oturum açma veri modeli,Geliştirme,Tamamlandı,2026-05-31,2026-08-31,,3
+K00420,P03,Tek oturum açma iyileştirmesi,Analiz,Tamamlandı,2026-06-12,2026-08-28,,5
+K00421,P03,Bordro görüntüleme raporu,Analiz,Tamamlandı,2026-06-08,2026-07-10,,1
+K00422,P03,Organizasyon şeması entegrasyonu,Tasarım,Tamamlandı,2026-05-11,2026-10-22,,1
+K00423,P03,İzin talepleri iyileştirmesi,Analiz,Tamamlandı,2026-06-07,2026-09-27,,8
+K00424,P03,Tek oturum açma veri modeli,Analiz,Tamamlandı,2026-05-04,2026-07-31,,3
+K00425,P03,İzin talepleri ekranı,Geliştirme,Tamamlandı,2026-05-19,2026-10-05,,3
+K00426,P03,Organizasyon şeması iyileştirmesi,Tasarım,Tamamlandı,2026-06-02,2026-06-08,,2
+K00427,P03,Tek oturum açma veri modeli,Geliştirme,Tamamlandı,2026-05-11,2026-06-17,,2
+K00428,P03,Performans değerlendirme testleri,Analiz,Tamamlandı,2026-05-08,2026-08-09,,3
+K00429,P03,Performans değerlendirme doğrulaması,Geliştirme,Tamamlandı,2026-05-06,2026-07-20,,2
+K00430,P03,Performans değerlendirme doğrulaması,Tasarım,Tamamlandı,2026-06-04,2026-11-05,,3
+K00431,P03,Tek oturum açma iyileştirmesi,Geliştirme,Tamamlandı,2026-05-13,2026-10-07,,8
+K00432,P03,Organizasyon şeması entegrasyonu,Analiz,Tamamlandı,2026-05-29,2026-08-01,,8
+K00433,P03,Performans değerlendirme iyileştirmesi,Test,Tamamlandı,2026-07-01,2026-07-04,,3
+K00434,P03,Organizasyon şeması ekranı,Tasarım,Tamamlandı,2026-05-19,2026-10-20,,1
+K00435,P03,Tek oturum açma servisi,Geliştirme,Tamamlandı,2026-06-20,2026-07-19,,8
+K00436,P03,Organizasyon şeması doğrulaması,Geliştirme,Tamamlandı,2026-05-30,2026-07-01,,8
+K00437,P03,Bordro görüntüleme veri modeli,Analiz,Tamamlandı,2026-06-03,2026-06-23,,3
+K00438,P03,İzin talepleri testleri,Geliştirme,Tamamlandı,2026-07-01,2026-10-30,,3
+K00439,P03,Tek oturum açma servisi,Geliştirme,Tamamlandı,2026-05-23,2026-06-17,,1
+K00440,P03,Organizasyon şeması testleri,Analiz,Tamamlandı,2026-05-30,2026-07-29,,3
+K00441,P03,Bordro görüntüleme raporu,Test,Tamamlandı,2026-07-03,2026-08-23,,5
+K00442,P03,İzin talepleri servisi,Geliştirme,Tamamlandı,2026-05-14,2026-05-21,,3
+K00443,P03,Organizasyon şeması ekranı,Geliştirme,Tamamlandı,2026-06-23,2026-07-01,,3
+K00444,P03,Organizasyon şeması veri modeli,Geliştirme,Tamamlandı,2026-07-01,2026-11-01,,3
+K00445,P03,İzin talepleri veri modeli,Geliştirme,Tamamlandı,2026-06-17,2026-08-11,,5
+K00446,P03,Tek oturum açma veri modeli,Analiz,Tamamlandı,2026-05-30,2026-11-28,,1
+K00447,P03,Organizasyon şeması ekranı,Tasarım,Tamamlandı,2026-05-10,2026-11-25,,3
+K00448,P03,Bordro görüntüleme testleri,Geliştirme,Tamamlandı,2026-05-22,2026-11-16,,3
+K00449,P03,Tek oturum açma raporu,Analiz,Tamamlandı,2026-06-08,2026-11-17,,3
+K00450,P03,Performans değerlendirme servisi,Analiz,Tamamlandı,2026-05-20,2026-11-18,,5
+K00451,P03,Bordro görüntüleme ekranı,Tasarım,Devam ediyor,2026-05-25,,,3
+K00452,P03,Organizasyon şeması raporu,Analiz,Devam ediyor,2026-06-07,,,1
+K00453,P03,Organizasyon şeması veri modeli,Test,Devam ediyor,2026-06-21,,,1
+K00454,P03,Bordro görüntüleme iyileştirmesi,Analiz,Devam ediyor,2026-05-14,,,1
+K00455,P03,Performans değerlendirme entegrasyonu,Geliştirme,Devam ediyor,2026-05-07,,,3
+K00456,P03,İzin talepleri entegrasyonu,Tasarım,Devam ediyor,2026-05-22,,,5
+K00457,P03,Performans değerlendirme veri modeli,Test,Devam ediyor,2026-07-03,,,8
+K00458,P03,Organizasyon şeması iyileştirmesi,Analiz,Devam ediyor,2026-06-11,,,2
+K00459,P03,Organizasyon şeması entegrasyonu,Geliştirme,Devam ediyor,2026-06-02,,,2
+K00460,P03,Tek oturum açma iyileştirmesi,Geliştirme,Devam ediyor,2026-05-24,,,1
+K00461,P03,Performans değerlendirme ekranı,Test,Yapılacak,2026-05-10,,,1
+K00462,P03,İzin talepleri veri modeli,Geliştirme,Yapılacak,2026-06-19,,,3
+K00463,P03,Organizasyon şeması testleri,Geliştirme,Yapılacak,2026-05-27,,,3
+K00464,P03,Bordro görüntüleme ekranı,Geliştirme,Yapılacak,2026-06-22,,,3
+K00465,P03,Bordro görüntüleme servisi,Geliştirme,Yapılacak,2026-06-22,,,3
+K00466,P03,Performans değerlendirme entegrasyonu,Tasarım,Yapılacak,2026-05-14,,,3
+K00467,P03,İzin talepleri servisi,Geliştirme,Yapılacak,2026-06-01,,,2
+K00468,P03,Bordro görüntüleme entegrasyonu,Geliştirme,Yapılacak,2026-06-27,,,3
+K00469,P03,Organizasyon şeması doğrulaması,Analiz,Yapılacak,2026-06-02,,,8
+K00470,P03,Organizasyon şeması testleri,Geliştirme,Yapılacak,2026-06-18,,,5
+K00471,P03,İzin talepleri veri modeli,Geliştirme,Yapılacak,2026-05-12,,,3
+K00472,P03,Organizasyon şeması doğrulaması,Geliştirme,Yapılacak,2026-06-14,,,1
+K00473,P03,Tek oturum açma servisi,Geliştirme,Yapılacak,2026-05-11,,,5
+K00474,P03,Bordro görüntüleme veri modeli,Geliştirme,Yapılacak,2026-06-23,,,3
+K00475,P03,Tek oturum açma testleri,Tasarım,Yapılacak,2026-05-31,,,3
+K00476,P03,Performans değerlendirme servisi,Test,Yapılacak,2026-06-16,,,8
+K00477,P03,Organizasyon şeması doğrulaması,Geliştirme,Yapılacak,2026-06-15,,,3
+K00478,P03,İzin talepleri raporu,Geliştirme,Yapılacak,2026-05-04,,,3
+K00479,P03,Bordro görüntüleme iyileştirmesi,Geliştirme,Yapılacak,2026-05-08,,,3
+K00480,P03,Performans değerlendirme testleri,Analiz,Yapılacak,2026-05-10,,,1
+K00481,P03,Organizasyon şeması doğrulaması,Geliştirme,Yapılacak,2026-06-27,,,8
+K00482,P03,İzin talepleri ekranı,Geliştirme,Yapılacak,2026-06-09,,,1
+K00483,P03,Performans değerlendirme servisi,Geliştirme,Yapılacak,2026-06-05,,,3
+K00484,P03,İzin talepleri entegrasyonu,Geliştirme,Yapılacak,2026-06-14,,,1
+K00485,P03,Performans değerlendirme servisi,Geliştirme,Yapılacak,2026-06-29,,,3
+K00486,P03,Bordro görüntüleme raporu,Analiz,Yapılacak,2026-07-01,,,8
+K00487,P03,Organizasyon şeması veri modeli,Test,Yapılacak,2026-06-08,,,1
+K00488,P03,Tek oturum açma servisi,Tasarım,Yapılacak,2026-05-24,,,2
+K00489,P03,Performans değerlendirme testleri,Analiz,Yapılacak,2026-05-05,,,3
+K00490,P03,Bordro görüntüleme testleri,Tasarım,Yapılacak,2026-06-04,,,8
+K00491,P03,Bordro görüntüleme iyileştirmesi,Geliştirme,Yapılacak,2026-06-21,,,3
+K00492,P03,İzin talepleri raporu,Geliştirme,Yapılacak,2026-05-15,,,3
+K00493,P03,Organizasyon şeması ekranı,Geliştirme,Yapılacak,2026-06-10,,,2
+K00494,P03,Organizasyon şeması entegrasyonu,Geliştirme,Yapılacak,2026-05-26,,,2
+K00495,P03,Performans değerlendirme iyileştirmesi,Geliştirme,Yapılacak,2026-07-02,,,1
+K00496,P03,Organizasyon şeması ekranı,Test,Yapılacak,2026-05-27,,,3
+K00497,P03,Organizasyon şeması iyileştirmesi,Test,Yapılacak,2026-05-15,,,8
+K00498,P03,Tek oturum açma iyileştirmesi,Tasarım,Yapılacak,2026-06-09,,,3
+K00499,P03,Tek oturum açma ekranı,Geliştirme,Yapılacak,2026-06-19,,,5
+K00500,P03,Bordro görüntüleme ekranı,Test,Yapılacak,2026-05-28,,,5
+K00501,P03,Bordro görüntüleme entegrasyonu,Geliştirme,Yapılacak,2026-05-09,,,5
+K00502,P03,Organizasyon şeması testleri,Tasarım,Yapılacak,2026-05-21,,,8
+K00503,P03,Organizasyon şeması doğrulaması,Analiz,Yapılacak,2026-05-09,,,3
+K00504,P03,İzin talepleri ekranı,Geliştirme,Yapılacak,2026-05-04,,,5
+K00505,P03,Bordro görüntüleme testleri,Analiz,Yapılacak,2026-06-11,,,1
+K00506,P03,Organizasyon şeması doğrulaması,Geliştirme,Yapılacak,2026-06-13,,,8
+K00507,P03,İzin talepleri raporu,Geliştirme,Yapılacak,2026-07-02,,,3
+K00508,P03,Bordro görüntüleme iyileştirmesi,Tasarım,Yapılacak,2026-06-27,,,3
+K00509,P03,Organizasyon şeması doğrulaması,Geliştirme,Yapılacak,2026-05-11,,,5
+K00510,P03,İzin talepleri raporu,Tasarım,Yapılacak,2026-06-05,,,2
+K00511,P03,Performans değerlendirme doğrulaması,Test,Yapılacak,2026-05-23,,,1
+K00512,P03,Bordro görüntüleme doğrulaması,Geliştirme,Yapılacak,2026-05-16,,,5
+K00513,P03,Bordro görüntüleme raporu,Geliştirme,Yapılacak,2026-05-06,,,5
+K00514,P03,Bordro görüntüleme iyileştirmesi,Geliştirme,Yapılacak,2026-05-22,,,5
+K00515,P03,Tek oturum açma testleri,Geliştirme,Yapılacak,2026-06-28,,,8
+K00516,P03,Performans değerlendirme ekranı,Geliştirme,Yapılacak,2026-06-06,,,5
+K00517,P03,Tek oturum açma ekranı,Geliştirme,Yapılacak,2026-06-15,,,3
+K00518,P03,Tek oturum açma veri modeli,Test,Yapılacak,2026-06-14,,,1
+K00519,P03,Organizasyon şeması ekranı,Geliştirme,Yapılacak,2026-06-11,,,3
+K00520,P03,İzin talepleri doğrulaması,Test,Yapılacak,2026-06-09,,,5
+K00521,P03,Performans değerlendirme veri modeli,Tasarım,Yapılacak,2026-05-22,,,1
+K00522,P03,Tek oturum açma raporu,Test,Yapılacak,2026-07-02,,,5
+K00523,P03,İzin talepleri veri modeli,Analiz,Yapılacak,2026-05-05,,,8
+K00524,P03,Tek oturum açma entegrasyonu,Geliştirme,Yapılacak,2026-05-05,,,3
+K00525,P03,Organizasyon şeması doğrulaması,Geliştirme,Yapılacak,2026-06-02,,,5
+K00526,P03,Tek oturum açma raporu,Tasarım,Yapılacak,2026-05-26,,,3
+K00527,P03,Performans değerlendirme iyileştirmesi,Geliştirme,Yapılacak,2026-06-13,,,1
+K00528,P03,İzin talepleri testleri,Tasarım,Yapılacak,2026-07-02,,,5
+K00529,P03,Tek oturum açma ekranı,Geliştirme,Yapılacak,2026-05-31,,,2
+K00530,P03,Organizasyon şeması veri modeli,Geliştirme,Yapılacak,2026-06-07,,,8
+K00531,P03,Organizasyon şeması testleri,Geliştirme,Yapılacak,2026-05-20,,,8
+K00532,P03,Performans değerlendirme ekranı,Analiz,Yapılacak,2026-06-26,,,3
+K00533,P03,Bordro görüntüleme doğrulaması,Analiz,Yapılacak,2026-06-27,,,1
+K00534,P03,Performans değerlendirme testleri,Geliştirme,İptal,2026-06-07,,2026-07-17,2
+K00535,P03,Bordro görüntüleme veri modeli,Geliştirme,İptal,2026-06-13,,2026-11-23,5
+K00536,P03,İzin talepleri iyileştirmesi,Tasarım,İptal,2026-06-28,,2026-07-19,5
+K00537,P03,Bordro görüntüleme testleri,Geliştirme,İptal,2026-06-28,,2026-09-20,1
+K00538,P03,Bordro görüntüleme testleri,Geliştirme,İptal,2026-05-24,,2026-10-27,5
+K00539,P03,Performans değerlendirme raporu,Geliştirme,İptal,2026-05-16,,2026-10-03,2
+K00540,P04,Rota optimizasyonu iyileştirmesi,Geliştirme,Tamamlandı,2026-03-31,2026-07-18,,1
+K00541,P04,Araç takip haritası doğrulaması,Geliştirme,Tamamlandı,2026-03-22,2026-07-30,,3
+K00542,P04,Rota optimizasyonu entegrasyonu,Analiz,Tamamlandı,2026-02-23,2026-10-01,,3
+K00543,P04,Teslimat kanıtı testleri,Analiz,Tamamlandı,2026-02-19,2026-10-23,,3
+K00544,P04,Araç takip haritası raporu,Analiz,Tamamlandı,2026-02-20,2026-04-09,,8
+K00545,P04,Sevkiyat planlama raporu,Geliştirme,Tamamlandı,2026-03-12,2026-10-10,,3
+K00546,P04,Araç takip haritası ekranı,Tasarım,Tamamlandı,2026-03-17,2026-03-31,,3
+K00547,P04,Rota optimizasyonu veri modeli,Test,Tamamlandı,2026-02-15,2026-04-15,,1
+K00548,P04,Araç takip haritası veri modeli,Analiz,Tamamlandı,2026-03-14,2026-08-11,,2
+K00549,P04,Teslimat kanıtı ekranı,Analiz,Tamamlandı,2026-03-17,2026-07-12,,3
+K00550,P04,Teslimat kanıtı raporu,Geliştirme,Tamamlandı,2026-03-20,2026-10-09,,8
+K00551,P04,Sevkiyat planlama testleri,Analiz,Tamamlandı,2026-03-17,2026-10-20,,3
+K00552,P04,Araç takip haritası servisi,Geliştirme,Tamamlandı,2026-03-02,2026-10-24,,1
+K00553,P04,Araç takip haritası ekranı,Geliştirme,Tamamlandı,2026-03-22,2026-10-19,,8
+K00554,P04,Teslimat kanıtı raporu,Geliştirme,Tamamlandı,2026-04-01,2026-07-10,,3
+K00555,P04,Müşteri bildirimleri servisi,Geliştirme,Tamamlandı,2026-03-24,2026-05-28,,2
+K00556,P04,Araç takip haritası raporu,Test,Tamamlandı,2026-03-17,2026-05-19,,1
+K00557,P04,Müşteri bildirimleri testleri,Analiz,Tamamlandı,2026-03-05,2026-10-11,,1
+K00558,P04,Müşteri bildirimleri veri modeli,Geliştirme,Tamamlandı,2026-03-13,2026-10-18,,3
+K00559,P04,Müşteri bildirimleri veri modeli,Geliştirme,Tamamlandı,2026-03-14,2026-07-03,,3
+K00560,P04,Rota optimizasyonu ekranı,Geliştirme,Tamamlandı,2026-03-03,2026-10-25,,3
+K00561,P04,Sevkiyat planlama doğrulaması,Test,Tamamlandı,2026-02-05,2026-09-08,,8
+K00562,P04,Rota optimizasyonu doğrulaması,Analiz,Tamamlandı,2026-02-25,2026-10-20,,3
+K00563,P04,Müşteri bildirimleri veri modeli,Geliştirme,Tamamlandı,2026-02-14,2026-08-17,,3
+K00564,P04,Müşteri bildirimleri servisi,Geliştirme,Tamamlandı,2026-03-17,2026-05-21,,1
+K00565,P04,Araç takip haritası testleri,Tasarım,Tamamlandı,2026-03-25,2026-08-20,,2
+K00566,P04,Müşteri bildirimleri entegrasyonu,Test,Tamamlandı,2026-02-04,2026-08-12,,5
+K00567,P04,Müşteri bildirimleri iyileştirmesi,Geliştirme,Tamamlandı,2026-02-14,2026-06-14,,5
+K00568,P04,Araç takip haritası entegrasyonu,Analiz,Tamamlandı,2026-03-05,2026-04-19,,3
+K00569,P04,Sevkiyat planlama servisi,Geliştirme,Tamamlandı,2026-03-05,2026-08-01,,2
+K00570,P04,Müşteri bildirimleri entegrasyonu,Geliştirme,Tamamlandı,2026-02-07,2026-10-18,,2
+K00571,P04,Sevkiyat planlama servisi,Tasarım,Tamamlandı,2026-03-23,2026-04-01,,3
+K00572,P04,Müşteri bildirimleri veri modeli,Test,Tamamlandı,2026-03-09,2026-08-28,,5
+K00573,P04,Sevkiyat planlama veri modeli,Geliştirme,Tamamlandı,2026-03-30,2026-06-03,,2
+K00574,P04,Araç takip haritası raporu,Analiz,Tamamlandı,2026-02-11,2026-06-15,,1
+K00575,P04,Teslimat kanıtı servisi,Geliştirme,Tamamlandı,2026-03-09,2026-11-10,,2
+K00576,P04,Rota optimizasyonu servisi,Test,Tamamlandı,2026-02-20,2026-06-24,,1
+K00577,P04,Teslimat kanıtı doğrulaması,Test,Tamamlandı,2026-02-16,2026-05-02,,8
+K00578,P04,Müşteri bildirimleri doğrulaması,Geliştirme,Tamamlandı,2026-02-13,2026-06-04,,5
+K00579,P04,Araç takip haritası raporu,Analiz,Tamamlandı,2026-03-23,2026-09-08,,2
+K00580,P04,Sevkiyat planlama doğrulaması,Geliştirme,Tamamlandı,2026-02-08,2026-07-31,,8
+K00581,P04,Araç takip haritası doğrulaması,Analiz,Tamamlandı,2026-03-11,2026-04-13,,1
+K00582,P04,Rota optimizasyonu iyileştirmesi,Tasarım,Tamamlandı,2026-02-06,2026-04-30,,3
+K00583,P04,Müşteri bildirimleri entegrasyonu,Geliştirme,Tamamlandı,2026-02-13,2026-02-19,,2
+K00584,P04,Müşteri bildirimleri entegrasyonu,Geliştirme,Tamamlandı,2026-02-22,2026-05-29,,3
+K00585,P04,Müşteri bildirimleri raporu,Geliştirme,Tamamlandı,2026-04-01,2026-07-14,,8
+K00586,P04,Sevkiyat planlama ekranı,Geliştirme,Tamamlandı,2026-03-09,2026-10-21,,8
+K00587,P04,Araç takip haritası testleri,Geliştirme,Tamamlandı,2026-03-25,2026-08-13,,1
+K00588,P04,Rota optimizasyonu doğrulaması,Geliştirme,Tamamlandı,2026-03-02,2026-11-06,,8
+K00589,P04,Rota optimizasyonu testleri,Tasarım,Tamamlandı,2026-02-06,2026-09-04,,3
+K00590,P04,Araç takip haritası iyileştirmesi,Tasarım,Tamamlandı,2026-03-26,2026-09-12,,3
+K00591,P04,Teslimat kanıtı testleri,Tasarım,Tamamlandı,2026-02-27,2026-02-28,,3
+K00592,P04,Rota optimizasyonu servisi,Geliştirme,Tamamlandı,2026-02-20,2026-07-24,,5
+K00593,P04,Müşteri bildirimleri ekranı,Geliştirme,Tamamlandı,2026-02-04,2026-05-18,,5
+K00594,P04,Müşteri bildirimleri veri modeli,Geliştirme,Tamamlandı,2026-03-16,2026-11-12,,2
+K00595,P04,Teslimat kanıtı entegrasyonu,Geliştirme,Tamamlandı,2026-03-31,2026-09-20,,5
+K00596,P04,Sevkiyat planlama testleri,Geliştirme,Tamamlandı,2026-03-01,2026-09-01,,8
+K00597,P04,Araç takip haritası entegrasyonu,Tasarım,Tamamlandı,2026-03-16,2026-05-21,,8
+K00598,P04,Sevkiyat planlama testleri,Geliştirme,Tamamlandı,2026-02-08,2026-07-22,,1
+K00599,P04,Müşteri bildirimleri veri modeli,Geliştirme,Tamamlandı,2026-02-06,2026-10-28,,1
+K00600,P04,Rota optimizasyonu doğrulaması,Geliştirme,Tamamlandı,2026-02-24,2026-04-15,,8
+K00601,P04,Araç takip haritası doğrulaması,Test,Tamamlandı,2026-03-29,2026-05-16,,3
+K00602,P04,Araç takip haritası entegrasyonu,Tasarım,Tamamlandı,2026-02-25,2026-10-15,,3
+K00603,P04,Araç takip haritası iyileştirmesi,Geliştirme,Tamamlandı,2026-03-04,2026-09-15,,2
+K00604,P04,Müşteri bildirimleri ekranı,Analiz,Tamamlandı,2026-02-26,2026-03-24,,5
+K00605,P04,Müşteri bildirimleri raporu,Analiz,Tamamlandı,2026-03-08,2026-06-17,,3
+K00606,P04,Rota optimizasyonu raporu,Tasarım,Tamamlandı,2026-02-23,2026-04-09,,5
+K00607,P04,Teslimat kanıtı raporu,Tasarım,Tamamlandı,2026-02-15,2026-05-27,,3
+K00608,P04,Rota optimizasyonu doğrulaması,Analiz,Tamamlandı,2026-03-05,2026-05-05,,8
+K00609,P04,Teslimat kanıtı servisi,Analiz,Tamamlandı,2026-03-14,2026-05-28,,3
+K00610,P04,Teslimat kanıtı veri modeli,Geliştirme,Tamamlandı,2026-03-22,2026-11-13,,8
+K00611,P04,Sevkiyat planlama ekranı,Geliştirme,Tamamlandı,2026-03-17,2026-08-18,,8
+K00612,P04,Sevkiyat planlama entegrasyonu,Geliştirme,Tamamlandı,2026-02-22,2026-08-19,,8
+K00613,P04,Teslimat kanıtı ekranı,Test,Tamamlandı,2026-02-20,2026-05-24,,2
+K00614,P04,Müşteri bildirimleri testleri,Analiz,Tamamlandı,2026-03-23,2026-11-10,,2
+K00615,P04,Müşteri bildirimleri entegrasyonu,Geliştirme,Tamamlandı,2026-03-21,2026-05-06,,3
+K00616,P04,Rota optimizasyonu raporu,Geliştirme,Tamamlandı,2026-04-02,2026-08-13,,8
+K00617,P04,Teslimat kanıtı ekranı,Tasarım,Tamamlandı,2026-03-07,2026-07-20,,1
+K00618,P04,Araç takip haritası testleri,Test,Tamamlandı,2026-02-08,2026-06-30,,8
+K00619,P04,Rota optimizasyonu raporu,Geliştirme,Tamamlandı,2026-02-17,2026-08-21,,5
+K00620,P04,Rota optimizasyonu entegrasyonu,Geliştirme,Tamamlandı,2026-03-10,2026-10-25,,2
+K00621,P04,Araç takip haritası doğrulaması,Geliştirme,Tamamlandı,2026-03-02,2026-08-22,,5
+K00622,P04,Müşteri bildirimleri veri modeli,Geliştirme,Tamamlandı,2026-03-23,2026-04-20,,8
+K00623,P04,Teslimat kanıtı servisi,Geliştirme,Tamamlandı,2026-02-28,2026-07-21,,3
+K00624,P04,Sevkiyat planlama veri modeli,Test,Tamamlandı,2026-02-17,2026-10-10,,1
+K00625,P04,Teslimat kanıtı iyileştirmesi,Tasarım,Tamamlandı,2026-02-10,2026-10-06,,1
+K00626,P04,Rota optimizasyonu veri modeli,Analiz,Tamamlandı,2026-02-18,2026-09-11,,5
+K00627,P04,Sevkiyat planlama raporu,Geliştirme,Tamamlandı,2026-02-27,2026-04-19,,3
+K00628,P04,Araç takip haritası iyileştirmesi,Geliştirme,Tamamlandı,2026-03-10,2026-03-21,,8
+K00629,P04,Müşteri bildirimleri testleri,Tasarım,Tamamlandı,2026-02-17,2026-09-29,,3
+K00630,P04,Sevkiyat planlama raporu,Tasarım,Tamamlandı,2026-03-09,2026-11-17,,3
+K00631,P04,Teslimat kanıtı veri modeli,Geliştirme,Tamamlandı,2026-02-19,2026-11-17,,1
+K00632,P04,Müşteri bildirimleri doğrulaması,Geliştirme,Tamamlandı,2026-02-24,2026-11-28,,2
+K00633,P04,Sevkiyat planlama ekranı,Analiz,Tamamlandı,2026-03-11,2026-11-28,,3
+K00634,P04,Araç takip haritası veri modeli,Geliştirme,Devam ediyor,2026-03-06,,,1
+K00635,P04,Teslimat kanıtı entegrasyonu,Analiz,Devam ediyor,2026-03-19,,,1
+K00636,P04,Araç takip haritası iyileştirmesi,Analiz,Devam ediyor,2026-03-19,,,8
+K00637,P04,Rota optimizasyonu doğrulaması,Geliştirme,Devam ediyor,2026-03-24,,,8
+K00638,P04,Müşteri bildirimleri entegrasyonu,Tasarım,Devam ediyor,2026-03-04,,,3
+K00639,P04,Rota optimizasyonu iyileştirmesi,Tasarım,Devam ediyor,2026-02-06,,,2
+K00640,P04,Teslimat kanıtı veri modeli,Geliştirme,Devam ediyor,2026-03-01,,,1
+K00641,P04,Müşteri bildirimleri servisi,Tasarım,Devam ediyor,2026-03-21,,,1
+K00642,P04,Rota optimizasyonu doğrulaması,Tasarım,Devam ediyor,2026-02-03,,,5
+K00643,P04,Teslimat kanıtı doğrulaması,Geliştirme,Yapılacak,2026-03-25,,,1
+K00644,P04,Rota optimizasyonu raporu,Geliştirme,Yapılacak,2026-03-22,,,1
+K00645,P04,Rota optimizasyonu servisi,Tasarım,Yapılacak,2026-03-04,,,3
+K00646,P04,Araç takip haritası entegrasyonu,Geliştirme,Yapılacak,2026-02-17,,,3
+K00647,P04,Müşteri bildirimleri entegrasyonu,Test,Yapılacak,2026-02-08,,,8
+K00648,P04,Sevkiyat planlama veri modeli,Geliştirme,Yapılacak,2026-03-31,,,2
+K00649,P04,Teslimat kanıtı doğrulaması,Tasarım,Yapılacak,2026-02-18,,,8
+K00650,P04,Müşteri bildirimleri doğrulaması,Analiz,Yapılacak,2026-02-21,,,8
+K00651,P04,Teslimat kanıtı raporu,Test,Yapılacak,2026-04-01,,,3
+K00652,P04,Sevkiyat planlama entegrasyonu,Geliştirme,Yapılacak,2026-04-02,,,2
+K00653,P04,Müşteri bildirimleri servisi,Tasarım,Yapılacak,2026-03-13,,,1
+K00654,P04,Rota optimizasyonu entegrasyonu,Tasarım,Yapılacak,2026-03-20,,,1
+K00655,P04,Müşteri bildirimleri doğrulaması,Test,Yapılacak,2026-03-03,,,5
+K00656,P04,Sevkiyat planlama servisi,Test,Yapılacak,2026-03-14,,,1
+K00657,P04,Araç takip haritası iyileştirmesi,Analiz,Yapılacak,2026-03-05,,,3
+K00658,P04,Sevkiyat planlama raporu,Geliştirme,Yapılacak,2026-03-27,,,3
+K00659,P04,Müşteri bildirimleri doğrulaması,Analiz,Yapılacak,2026-03-21,,,3
+K00660,P04,Araç takip haritası veri modeli,Geliştirme,Yapılacak,2026-02-03,,,8
+K00661,P04,Müşteri bildirimleri doğrulaması,Test,Yapılacak,2026-03-20,,,8
+K00662,P04,Müşteri bildirimleri servisi,Geliştirme,Yapılacak,2026-02-08,,,2
+K00663,P04,Sevkiyat planlama raporu,Geliştirme,Yapılacak,2026-03-31,,,3
+K00664,P04,Rota optimizasyonu veri modeli,Geliştirme,Yapılacak,2026-02-11,,,2
+K00665,P04,Teslimat kanıtı raporu,Geliştirme,Yapılacak,2026-02-05,,,3
+K00666,P04,Rota optimizasyonu ekranı,Geliştirme,Yapılacak,2026-03-01,,,1
+K00667,P04,Rota optimizasyonu entegrasyonu,Tasarım,Yapılacak,2026-03-19,,,3
+K00668,P04,Sevkiyat planlama veri modeli,Geliştirme,Yapılacak,2026-02-09,,,3
+K00669,P04,Araç takip haritası ekranı,Tasarım,Yapılacak,2026-02-21,,,3
+K00670,P04,Müşteri bildirimleri entegrasyonu,Analiz,Yapılacak,2026-03-05,,,2
+K00671,P04,Müşteri bildirimleri doğrulaması,Tasarım,Yapılacak,2026-02-13,,,8
+K00672,P04,Müşteri bildirimleri doğrulaması,Geliştirme,Yapılacak,2026-03-17,,,1
+K00673,P04,Sevkiyat planlama raporu,Test,Yapılacak,2026-02-07,,,1
+K00674,P04,Teslimat kanıtı raporu,Geliştirme,Yapılacak,2026-02-19,,,8
+K00675,P04,Sevkiyat planlama servisi,Geliştirme,Yapılacak,2026-03-30,,,1
+K00676,P04,Sevkiyat planlama servisi,Analiz,Yapılacak,2026-03-18,,,2
+K00677,P04,Araç takip haritası servisi,Tasarım,Yapılacak,2026-02-21,,,1
+K00678,P04,Rota optimizasyonu raporu,Test,Yapılacak,2026-03-24,,,3
+K00679,P04,Teslimat kanıtı iyileştirmesi,Analiz,Yapılacak,2026-02-21,,,2
+K00680,P04,Sevkiyat planlama testleri,Geliştirme,Yapılacak,2026-02-04,,,3
+K00681,P04,Rota optimizasyonu iyileştirmesi,Geliştirme,Yapılacak,2026-02-12,,,2
+K00682,P04,Sevkiyat planlama veri modeli,Geliştirme,Yapılacak,2026-04-03,,,8
+K00683,P04,Araç takip haritası ekranı,Geliştirme,Yapılacak,2026-02-08,,,5
+K00684,P04,Teslimat kanıtı testleri,Analiz,Yapılacak,2026-02-19,,,1
+K00685,P04,Araç takip haritası iyileştirmesi,Geliştirme,Yapılacak,2026-02-12,,,3
+K00686,P04,Sevkiyat planlama ekranı,Analiz,Yapılacak,2026-02-18,,,3
+K00687,P04,Müşteri bildirimleri raporu,Geliştirme,Yapılacak,2026-03-15,,,3
+K00688,P04,Araç takip haritası entegrasyonu,Geliştirme,Yapılacak,2026-02-26,,,5
+K00689,P04,Rota optimizasyonu testleri,Geliştirme,Yapılacak,2026-02-27,,,2
+K00690,P04,Araç takip haritası raporu,Geliştirme,Yapılacak,2026-03-08,,,3
+K00691,P04,Teslimat kanıtı raporu,Analiz,Yapılacak,2026-02-04,,,3
+K00692,P04,Teslimat kanıtı doğrulaması,Tasarım,Yapılacak,2026-03-10,,,3
+K00693,P04,Teslimat kanıtı iyileştirmesi,Geliştirme,Yapılacak,2026-03-11,,,3
+K00694,P04,Rota optimizasyonu veri modeli,Geliştirme,Yapılacak,2026-02-04,,,1
+K00695,P04,Sevkiyat planlama entegrasyonu,Geliştirme,Yapılacak,2026-03-27,,,2
+K00696,P04,Müşteri bildirimleri testleri,Analiz,Yapılacak,2026-03-20,,,2
+K00697,P04,Sevkiyat planlama ekranı,Analiz,Yapılacak,2026-02-02,,,1
+K00698,P04,Müşteri bildirimleri iyileştirmesi,Geliştirme,Yapılacak,2026-02-21,,,3
+K00699,P04,Araç takip haritası testleri,Geliştirme,Yapılacak,2026-03-08,,,2
+K00700,P04,Araç takip haritası doğrulaması,Geliştirme,Yapılacak,2026-02-04,,,8
+K00701,P04,Sevkiyat planlama testleri,Geliştirme,Yapılacak,2026-02-28,,,3
+K00702,P04,Rota optimizasyonu entegrasyonu,Geliştirme,Yapılacak,2026-02-11,,,1
+K00703,P04,Teslimat kanıtı servisi,Test,Yapılacak,2026-03-03,,,2
+K00704,P04,Sevkiyat planlama raporu,Geliştirme,Yapılacak,2026-03-20,,,1
+K00705,P04,Teslimat kanıtı testleri,Test,Yapılacak,2026-03-05,,,1
+K00706,P04,Araç takip haritası testleri,Tasarım,Yapılacak,2026-03-21,,,8
+K00707,P04,Araç takip haritası ekranı,Tasarım,Yapılacak,2026-03-01,,,3
+K00708,P04,Teslimat kanıtı doğrulaması,Test,Yapılacak,2026-02-08,,,2
+K00709,P04,Müşteri bildirimleri raporu,Geliştirme,Yapılacak,2026-03-31,,,2
+K00710,P04,Araç takip haritası doğrulaması,Geliştirme,Yapılacak,2026-03-09,,,8
+K00711,P04,Teslimat kanıtı entegrasyonu,Geliştirme,Yapılacak,2026-03-08,,,1
+K00712,P04,Sevkiyat planlama entegrasyonu,Analiz,Yapılacak,2026-03-13,,,5
+K00713,P04,Sevkiyat planlama entegrasyonu,Geliştirme,Yapılacak,2026-03-29,,,8
+K00714,P04,Rota optimizasyonu servisi,Geliştirme,Yapılacak,2026-02-28,,,8
+K00715,P04,Araç takip haritası servisi,Geliştirme,Yapılacak,2026-02-28,,,8
+K00716,P04,Araç takip haritası veri modeli,Geliştirme,Yapılacak,2026-03-03,,,3
+K00717,P04,Müşteri bildirimleri servisi,Geliştirme,Yapılacak,2026-04-03,,,2
+K00718,P04,Sevkiyat planlama doğrulaması,Geliştirme,Yapılacak,2026-03-15,,,3
+K00719,P04,Teslimat kanıtı ekranı,Geliştirme,Yapılacak,2026-02-28,,,5
+K00720,P04,Araç takip haritası veri modeli,Tasarım,İptal,2026-03-08,,2026-10-17,2
+K00721,P04,Rota optimizasyonu doğrulaması,Tasarım,İptal,2026-03-05,,2026-06-13,1
+K00722,P04,Araç takip haritası servisi,Geliştirme,İptal,2026-02-23,,2026-05-04,3
+K00723,P04,Müşteri bildirimleri entegrasyonu,Geliştirme,İptal,2026-02-14,,2026-03-19,2
+K00724,P04,Müşteri bildirimleri iyileştirmesi,Geliştirme,İptal,2026-03-16,,2026-11-09,1
+K00725,P04,Teslimat kanıtı entegrasyonu,Geliştirme,İptal,2026-04-01,,2026-07-06,2
+K00726,P04,Araç takip haritası iyileştirmesi,Analiz,İptal,2026-02-15,,2026-06-28,3
+K00727,P04,Teslimat kanıtı entegrasyonu,Test,İptal,2026-03-17,,2026-07-13,3
+K00728,P04,Rota optimizasyonu iyileştirmesi,Analiz,İptal,2026-03-17,,2026-08-08,1
+K00729,P04,Sevkiyat planlama servisi,Geliştirme,İptal,2026-02-11,,2026-10-26,3
+K00730,P05,Randevu takvimi iyileştirmesi,Geliştirme,Tamamlandı,2026-01-06,2026-02-02,,3
+K00731,P05,Randevu takvimi raporu,Geliştirme,Tamamlandı,2026-01-15,2026-09-21,,5
+K00732,P05,Poliklinik ekranı testleri,Geliştirme,Tamamlandı,2025-12-14,2026-07-09,,3
+K00733,P05,SMS hatırlatma iyileştirmesi,Tasarım,Tamamlandı,2026-01-22,2026-10-05,,2
+K00734,P05,SMS hatırlatma iyileştirmesi,Geliştirme,Tamamlandı,2025-12-25,2026-07-29,,3
+K00735,P05,Hekim çalışma planı testleri,Geliştirme,Tamamlandı,2026-01-30,2026-08-03,,3
+K00736,P05,Poliklinik ekranı doğrulaması,Geliştirme,Tamamlandı,2025-12-16,2026-07-26,,1
+K00737,P05,Poliklinik ekranı entegrasyonu,Geliştirme,Tamamlandı,2025-12-22,2026-03-04,,8
+K00738,P05,Raporlama doğrulaması,Geliştirme,Tamamlandı,2025-12-29,2026-07-04,,2
+K00739,P05,Randevu takvimi testleri,Geliştirme,Tamamlandı,2025-12-25,2026-09-23,,8
+K00740,P05,Raporlama servisi,Test,Tamamlandı,2025-12-08,2026-05-12,,1
+K00741,P05,Hekim çalışma planı servisi,Test,Tamamlandı,2025-12-27,2026-01-09,,2
+K00742,P05,Poliklinik ekranı entegrasyonu,Test,Tamamlandı,2025-12-20,2026-09-21,,1
+K00743,P05,Poliklinik ekranı iyileştirmesi,Geliştirme,Tamamlandı,2025-12-31,2026-02-08,,1
+K00744,P05,Randevu takvimi entegrasyonu,Tasarım,Tamamlandı,2026-01-27,2026-05-02,,5
+K00745,P05,Hasta kabul veri modeli,Analiz,Tamamlandı,2025-12-29,2026-06-23,,1
+K00746,P05,Hekim çalışma planı veri modeli,Tasarım,Tamamlandı,2025-12-05,2026-01-21,,8
+K00747,P05,Hasta kabul entegrasyonu,Test,Tamamlandı,2026-01-03,2026-07-06,,3
+K00748,P05,Hekim çalışma planı servisi,Geliştirme,Tamamlandı,2026-01-26,2026-07-15,,3
+K00749,P05,SMS hatırlatma doğrulaması,Geliştirme,Tamamlandı,2026-01-13,2026-06-21,,2
+K00750,P05,Randevu takvimi servisi,Geliştirme,Tamamlandı,2025-12-09,2026-08-03,,2
+K00751,P05,SMS hatırlatma iyileştirmesi,Tasarım,Tamamlandı,2025-12-01,2026-01-01,,3
+K00752,P05,Hekim çalışma planı raporu,Geliştirme,Tamamlandı,2025-12-12,2026-01-08,,3
+K00753,P05,Hasta kabul testleri,Test,Tamamlandı,2026-01-01,2026-08-16,,5
+K00754,P05,Randevu takvimi entegrasyonu,Geliştirme,Tamamlandı,2025-12-02,2026-06-08,,1
+K00755,P05,SMS hatırlatma servisi,Geliştirme,Tamamlandı,2026-01-18,2026-03-28,,5
+K00756,P05,Hekim çalışma planı ekranı,Analiz,Tamamlandı,2026-01-28,2026-11-11,,1
+K00757,P05,Hasta kabul testleri,Geliştirme,Tamamlandı,2025-12-24,2026-03-08,,5
+K00758,P05,Hekim çalışma planı iyileştirmesi,Test,Tamamlandı,2026-01-19,2026-10-16,,1
+K00759,P05,Raporlama testleri,Geliştirme,Tamamlandı,2025-12-06,2025-12-23,,3
+K00760,P05,Poliklinik ekranı raporu,Test,Tamamlandı,2026-01-17,2026-09-19,,3
+K00761,P05,SMS hatırlatma veri modeli,Tasarım,Tamamlandı,2025-12-21,2026-01-02,,2
+K00762,P05,Poliklinik ekranı entegrasyonu,Geliştirme,Tamamlandı,2025-12-09,2026-01-12,,3
+K00763,P05,Randevu takvimi ekranı,Geliştirme,Tamamlandı,2026-01-04,2026-06-18,,1
+K00764,P05,Randevu takvimi veri modeli,Analiz,Tamamlandı,2026-01-08,2026-09-02,,3
+K00765,P05,Randevu takvimi testleri,Geliştirme,Tamamlandı,2025-12-25,2026-10-04,,8
+K00766,P05,Hekim çalışma planı raporu,Geliştirme,Tamamlandı,2025-12-31,2026-09-25,,5
+K00767,P05,Raporlama veri modeli,Tasarım,Tamamlandı,2026-01-05,2026-02-08,,8
+K00768,P05,Raporlama entegrasyonu,Geliştirme,Tamamlandı,2026-01-03,2026-02-13,,3
+K00769,P05,Randevu takvimi testleri,Geliştirme,Tamamlandı,2026-01-01,2026-09-07,,5
+K00770,P05,SMS hatırlatma veri modeli,Tasarım,Tamamlandı,2026-01-03,2026-10-22,,1
+K00771,P05,Hekim çalışma planı doğrulaması,Analiz,Tamamlandı,2025-12-04,2026-06-02,,3
+K00772,P05,Randevu takvimi iyileştirmesi,Geliştirme,Tamamlandı,2025-12-21,2026-08-14,,5
+K00773,P05,Hekim çalışma planı raporu,Geliştirme,Tamamlandı,2026-01-29,2026-05-24,,3
+K00774,P05,Raporlama entegrasyonu,Geliştirme,Tamamlandı,2025-12-02,2026-08-01,,1
+K00775,P05,SMS hatırlatma testleri,Geliştirme,Tamamlandı,2026-01-19,2026-05-09,,2
+K00776,P05,Poliklinik ekranı iyileştirmesi,Analiz,Tamamlandı,2026-01-29,2026-01-31,,8
+K00777,P05,Poliklinik ekranı servisi,Tasarım,Tamamlandı,2025-12-25,2026-09-01,,5
+K00778,P05,SMS hatırlatma testleri,Tasarım,Tamamlandı,2026-01-22,2026-03-22,,2
+K00779,P05,Hasta kabul servisi,Geliştirme,Tamamlandı,2026-01-11,2026-07-13,,8
+K00780,P05,Poliklinik ekranı entegrasyonu,Geliştirme,Tamamlandı,2026-01-25,2026-10-15,,3
+K00781,P05,Hasta kabul iyileştirmesi,Tasarım,Tamamlandı,2025-12-11,2026-10-24,,1
+K00782,P05,SMS hatırlatma entegrasyonu,Geliştirme,Tamamlandı,2025-12-19,2026-05-25,,2
+K00783,P05,Poliklinik ekranı veri modeli,Geliştirme,Tamamlandı,2026-01-28,2026-09-23,,1
+K00784,P05,Hasta kabul ekranı,Geliştirme,Tamamlandı,2025-12-07,2026-09-04,,1
+K00785,P05,Hekim çalışma planı veri modeli,Tasarım,Tamamlandı,2026-01-26,2026-06-01,,3
+K00786,P05,Raporlama testleri,Analiz,Tamamlandı,2025-12-22,2026-06-21,,1
+K00787,P05,Hekim çalışma planı servisi,Analiz,Tamamlandı,2025-12-18,2026-09-14,,5
+K00788,P05,Hekim çalışma planı iyileştirmesi,Test,Tamamlandı,2025-12-22,2026-08-11,,2
+K00789,P05,Hekim çalışma planı ekranı,Tasarım,Tamamlandı,2026-01-10,2026-05-04,,8
+K00790,P05,Poliklinik ekranı doğrulaması,Geliştirme,Tamamlandı,2025-12-15,2026-04-04,,2
+K00791,P05,SMS hatırlatma ekranı,Geliştirme,Tamamlandı,2025-12-03,2026-04-07,,2
+K00792,P05,Hasta kabul doğrulaması,Test,Tamamlandı,2025-12-01,2026-10-29,,8
+K00793,P05,Randevu takvimi raporu,Geliştirme,Tamamlandı,2025-12-04,2026-05-30,,3
+K00794,P05,Hekim çalışma planı veri modeli,Test,Tamamlandı,2025-12-09,2026-08-23,,5
+K00795,P05,Hekim çalışma planı servisi,Geliştirme,Tamamlandı,2026-01-24,2026-10-26,,5
+K00796,P05,SMS hatırlatma testleri,Geliştirme,Tamamlandı,2025-12-19,2026-05-25,,3
+K00797,P05,Poliklinik ekranı raporu,Tasarım,Tamamlandı,2026-01-02,2026-04-16,,3
+K00798,P05,Poliklinik ekranı doğrulaması,Geliştirme,Tamamlandı,2025-12-09,2026-10-23,,3
+K00799,P05,Poliklinik ekranı testleri,Tasarım,Tamamlandı,2026-01-28,2026-02-23,,8
+K00800,P05,Randevu takvimi iyileştirmesi,Geliştirme,Tamamlandı,2025-12-10,2026-01-29,,1
+K00801,P05,Hekim çalışma planı ekranı,Geliştirme,Tamamlandı,2026-01-22,2026-09-15,,1
+K00802,P05,Hasta kabul veri modeli,Test,Tamamlandı,2025-12-09,2026-08-27,,1
+K00803,P05,Randevu takvimi raporu,Geliştirme,Tamamlandı,2026-01-30,2026-10-10,,3
+K00804,P05,Randevu takvimi iyileştirmesi,Test,Tamamlandı,2026-01-22,2026-06-17,,1
+K00805,P05,Hasta kabul ekranı,Geliştirme,Tamamlandı,2025-12-30,2026-04-15,,1
+K00806,P05,Hekim çalışma planı testleri,Geliştirme,Tamamlandı,2025-12-31,2026-07-15,,2
+K00807,P05,Poliklinik ekranı testleri,Geliştirme,Tamamlandı,2026-01-19,2026-05-09,,3
+K00808,P05,Raporlama veri modeli,Geliştirme,Tamamlandı,2026-01-26,2026-07-02,,3
+K00809,P05,Randevu takvimi veri modeli,Analiz,Tamamlandı,2026-01-26,2026-08-14,,3
+K00810,P05,Raporlama servisi,Analiz,Tamamlandı,2025-12-09,2026-04-16,,3
+K00811,P05,Raporlama testleri,Tasarım,Tamamlandı,2025-12-23,2026-08-12,,5
+K00812,P05,Hekim çalışma planı doğrulaması,Test,Tamamlandı,2026-01-30,2026-08-05,,8
+K00813,P05,Randevu takvimi ekranı,Tasarım,Tamamlandı,2025-12-24,2026-07-02,,2
+K00814,P05,Hasta kabul entegrasyonu,Test,Tamamlandı,2026-01-16,2026-05-10,,3
+K00815,P05,Poliklinik ekranı ekranı,Tasarım,Tamamlandı,2026-01-30,2026-08-28,,5
+K00816,P05,Raporlama ekranı,Geliştirme,Tamamlandı,2025-12-26,2026-08-02,,3
+K00817,P05,Hasta kabul ekranı,Geliştirme,Tamamlandı,2026-01-18,2026-07-09,,3
+K00818,P05,Randevu takvimi doğrulaması,Tasarım,Tamamlandı,2025-12-14,2026-03-10,,2
+K00819,P05,Randevu takvimi entegrasyonu,Geliştirme,Tamamlandı,2026-01-17,2026-10-15,,1
+K00820,P05,SMS hatırlatma servisi,Test,Tamamlandı,2025-12-13,2026-06-01,,1
+K00821,P05,Poliklinik ekranı doğrulaması,Analiz,Tamamlandı,2025-12-07,2026-02-19,,2
+K00822,P05,Hekim çalışma planı testleri,Geliştirme,Tamamlandı,2026-01-01,2026-03-10,,5
+K00823,P05,Poliklinik ekranı raporu,Geliştirme,Tamamlandı,2026-01-05,2026-03-24,,5
+K00824,P05,SMS hatırlatma ekranı,Test,Tamamlandı,2025-12-02,2025-12-31,,5
+K00825,P05,Hasta kabul entegrasyonu,Geliştirme,Tamamlandı,2026-01-21,2026-01-25,,3
+K00826,P05,Randevu takvimi doğrulaması,Tasarım,Tamamlandı,2026-01-16,2026-06-02,,3
+K00827,P05,Raporlama testleri,Test,Tamamlandı,2025-12-29,2026-11-06,,3
+K00828,P05,Hasta kabul doğrulaması,Analiz,Tamamlandı,2025-12-18,2026-03-22,,2
+K00829,P05,Poliklinik ekranı veri modeli,Tasarım,Tamamlandı,2025-12-09,2026-08-02,,1
+K00830,P05,Hekim çalışma planı veri modeli,Tasarım,Tamamlandı,2026-01-10,2026-04-27,,1
+K00831,P05,Hekim çalışma planı testleri,Analiz,Tamamlandı,2026-01-09,2026-04-08,,5
+K00832,P05,SMS hatırlatma raporu,Geliştirme,Tamamlandı,2026-01-17,2026-04-13,,3
+K00833,P05,Randevu takvimi raporu,Geliştirme,Tamamlandı,2026-01-17,2026-09-07,,5
+K00834,P05,Hasta kabul iyileştirmesi,Tasarım,Tamamlandı,2025-12-08,2026-01-06,,3
+K00835,P05,SMS hatırlatma veri modeli,Geliştirme,Tamamlandı,2025-12-11,2026-02-10,,5
+K00836,P05,Raporlama doğrulaması,Geliştirme,Tamamlandı,2026-01-20,2026-07-31,,8
+K00837,P05,SMS hatırlatma iyileştirmesi,Geliştirme,Tamamlandı,2025-12-12,2026-05-16,,8
+K00838,P05,Poliklinik ekranı servisi,Geliştirme,Tamamlandı,2026-01-26,2026-03-13,,3
+K00839,P05,Raporlama entegrasyonu,Geliştirme,Tamamlandı,2025-12-16,2026-06-11,,2
+K00840,P05,Hasta kabul ekranı,Geliştirme,Tamamlandı,2026-01-30,2026-06-25,,2
+K00841,P05,Poliklinik ekranı testleri,Geliştirme,Tamamlandı,2026-01-14,2026-06-28,,8
+K00842,P05,Hasta kabul ekranı,Tasarım,Tamamlandı,2026-01-03,2026-03-23,,2
+K00843,P05,Hasta kabul testleri,Geliştirme,Tamamlandı,2025-12-12,2026-02-26,,2
+K00844,P05,Randevu takvimi testleri,Tasarım,Tamamlandı,2026-01-05,2026-09-04,,3
+K00845,P05,Raporlama servisi,Tasarım,Tamamlandı,2025-12-13,2026-04-01,,3
+K00846,P05,Hasta kabul testleri,Geliştirme,Tamamlandı,2025-12-27,2026-08-20,,5
+K00847,P05,Poliklinik ekranı iyileştirmesi,Analiz,Tamamlandı,2025-12-30,2026-04-28,,3
+K00848,P05,Hekim çalışma planı ekranı,Analiz,Tamamlandı,2026-01-09,2026-04-01,,3
+K00849,P05,SMS hatırlatma doğrulaması,Analiz,Tamamlandı,2025-12-02,2026-04-13,,8
+K00850,P05,SMS hatırlatma iyileştirmesi,Geliştirme,Tamamlandı,2025-12-16,2026-02-14,,2
+K00851,P05,Raporlama ekranı,Test,Tamamlandı,2025-12-07,2026-09-12,,5
+K00852,P05,Randevu takvimi entegrasyonu,Geliştirme,Tamamlandı,2025-12-14,2026-05-31,,3
+K00853,P05,Hasta kabul ekranı,Analiz,Tamamlandı,2025-12-22,2026-05-02,,3
+K00854,P05,Poliklinik ekranı veri modeli,Geliştirme,Tamamlandı,2025-12-09,2026-02-08,,5
+K00855,P05,Hekim çalışma planı entegrasyonu,Tasarım,Tamamlandı,2025-12-13,2026-04-13,,3
+K00856,P05,Hasta kabul ekranı,Geliştirme,Tamamlandı,2025-12-14,2026-02-27,,3
+K00857,P05,Hasta kabul raporu,Analiz,Tamamlandı,2025-12-04,2026-03-11,,3
+K00858,P05,Randevu takvimi veri modeli,Tasarım,Tamamlandı,2025-12-23,2026-09-20,,5
+K00859,P05,Hasta kabul doğrulaması,Geliştirme,Tamamlandı,2025-12-10,2026-08-08,,5
+K00860,P05,Hasta kabul servisi,Tasarım,Tamamlandı,2026-01-09,2026-08-27,,3
+K00861,P05,Raporlama ekranı,Analiz,Tamamlandı,2026-01-15,2026-04-18,,1
+K00862,P05,Hasta kabul testleri,Geliştirme,Tamamlandı,2025-12-04,2026-01-22,,3
+K00863,P05,Poliklinik ekranı entegrasyonu,Geliştirme,Tamamlandı,2026-01-29,2026-02-26,,8
+K00864,P05,Randevu takvimi veri modeli,Test,Tamamlandı,2025-12-24,2026-06-14,,3
+K00865,P05,Hekim çalışma planı testleri,Test,Tamamlandı,2025-12-23,2026-08-21,,3
+K00866,P05,SMS hatırlatma doğrulaması,Test,Tamamlandı,2025-12-25,2026-06-25,,2
+K00867,P05,Poliklinik ekranı veri modeli,Geliştirme,Tamamlandı,2026-01-05,2026-06-26,,8
+K00868,P05,SMS hatırlatma ekranı,Tasarım,Tamamlandı,2025-12-02,2026-09-24,,5
+K00869,P05,Hasta kabul entegrasyonu,Test,Tamamlandı,2025-12-23,2026-11-04,,8
+K00870,P05,Hekim çalışma planı ekranı,Test,Tamamlandı,2025-12-28,2026-10-13,,3
+K00871,P05,Poliklinik ekranı raporu,Geliştirme,Tamamlandı,2026-01-13,2026-10-10,,5
+K00872,P05,Poliklinik ekranı veri modeli,Test,Tamamlandı,2026-01-08,2026-08-18,,3
+K00873,P05,Hekim çalışma planı ekranı,Tasarım,Tamamlandı,2025-12-22,2026-10-21,,5
+K00874,P05,Randevu takvimi doğrulaması,Geliştirme,Tamamlandı,2026-01-27,2026-07-16,,8
+K00875,P05,Randevu takvimi veri modeli,Tasarım,Tamamlandı,2026-01-29,2026-09-15,,8
+K00876,P05,Hekim çalışma planı servisi,Analiz,Tamamlandı,2026-01-14,2026-08-18,,3
+K00877,P05,Poliklinik ekranı iyileştirmesi,Geliştirme,Tamamlandı,2025-12-04,2026-06-06,,8
+K00878,P05,Hekim çalışma planı iyileştirmesi,Test,Tamamlandı,2026-01-29,2026-11-13,,2
+K00879,P05,Poliklinik ekranı testleri,Analiz,Tamamlandı,2025-12-05,2026-04-03,,8
+K00880,P05,Hasta kabul servisi,Geliştirme,Tamamlandı,2026-01-16,2026-05-22,,3
+K00881,P05,Hekim çalışma planı doğrulaması,Tasarım,Tamamlandı,2025-12-13,2026-05-04,,2
+K00882,P05,SMS hatırlatma testleri,Analiz,Tamamlandı,2026-01-06,2026-08-10,,3
+K00883,P05,Hasta kabul entegrasyonu,Geliştirme,Tamamlandı,2026-01-11,2026-03-28,,2
+K00884,P05,Hasta kabul entegrasyonu,Geliştirme,Tamamlandı,2025-12-24,2026-08-16,,8
+K00885,P05,SMS hatırlatma doğrulaması,Geliştirme,Tamamlandı,2026-01-03,2026-05-15,,3
+K00886,P05,Hekim çalışma planı doğrulaması,Geliştirme,Tamamlandı,2026-01-03,2026-05-10,,1
+K00887,P05,Raporlama entegrasyonu,Analiz,Tamamlandı,2026-01-13,2026-11-14,,3
+K00888,P05,Randevu takvimi raporu,Analiz,Tamamlandı,2026-01-25,2026-06-01,,3
+K00889,P05,Poliklinik ekranı ekranı,Geliştirme,Tamamlandı,2025-12-21,2026-05-03,,2
+K00890,P05,Randevu takvimi entegrasyonu,Geliştirme,Tamamlandı,2026-01-13,2026-07-05,,3
+K00891,P05,Poliklinik ekranı entegrasyonu,Geliştirme,Tamamlandı,2025-12-03,2026-07-14,,8
+K00892,P05,Hekim çalışma planı entegrasyonu,Geliştirme,Tamamlandı,2026-01-17,2026-08-25,,2
+K00893,P05,Hekim çalışma planı veri modeli,Geliştirme,Tamamlandı,2026-01-06,2026-01-13,,3
+K00894,P05,Poliklinik ekranı iyileştirmesi,Geliştirme,Tamamlandı,2025-12-21,2026-05-20,,5
+K00895,P05,Hekim çalışma planı testleri,Test,Tamamlandı,2026-01-05,2026-06-07,,5
+K00896,P05,Hekim çalışma planı entegrasyonu,Test,Tamamlandı,2025-12-14,2026-09-28,,3
+K00897,P05,Poliklinik ekranı entegrasyonu,Tasarım,Tamamlandı,2026-01-16,2026-11-24,,3
+K00898,P05,SMS hatırlatma veri modeli,Geliştirme,Tamamlandı,2025-12-14,2026-11-28,,3
+K00899,P05,SMS hatırlatma testleri,Geliştirme,Tamamlandı,2026-01-09,2026-11-21,,3
+K00900,P05,Randevu takvimi ekranı,Test,Tamamlandı,2026-01-07,2026-11-25,,3
+K00901,P05,Hasta kabul testleri,Analiz,Tamamlandı,2026-01-04,2026-11-28,,8
+K00902,P05,SMS hatırlatma servisi,Analiz,Tamamlandı,2025-12-18,2026-11-29,,5
+K00903,P05,Raporlama raporu,Test,Tamamlandı,2025-12-26,2026-11-24,,2
+K00904,P05,Randevu takvimi testleri,Geliştirme,Tamamlandı,2025-12-25,2026-11-19,,8
+K00905,P05,SMS hatırlatma iyileştirmesi,Analiz,Tamamlandı,2025-12-02,2026-11-19,,3
+K00906,P05,Poliklinik ekranı entegrasyonu,Analiz,Devam ediyor,2025-12-26,,,8
+K00907,P05,Hekim çalışma planı ekranı,Geliştirme,Devam ediyor,2025-12-03,,,1
+K00908,P05,Hasta kabul entegrasyonu,Tasarım,Devam ediyor,2025-12-25,,,8
+K00909,P05,Raporlama iyileştirmesi,Test,Devam ediyor,2025-12-27,,,3
+K00910,P05,Hekim çalışma planı ekranı,Tasarım,Devam ediyor,2025-12-22,,,3
+K00911,P05,SMS hatırlatma iyileştirmesi,Tasarım,Devam ediyor,2025-12-30,,,1
+K00912,P05,Hekim çalışma planı raporu,Geliştirme,Devam ediyor,2025-12-19,,,3
+K00913,P05,Hekim çalışma planı servisi,Geliştirme,Devam ediyor,2026-01-10,,,3
+K00914,P05,Hasta kabul raporu,Geliştirme,Devam ediyor,2025-12-05,,,5
+K00915,P05,SMS hatırlatma entegrasyonu,Geliştirme,Yapılacak,2026-01-19,,,2
+K00916,P05,Raporlama testleri,Analiz,Yapılacak,2026-01-03,,,5
+K00917,P05,SMS hatırlatma raporu,Analiz,Yapılacak,2026-01-06,,,2
+K00918,P05,Hekim çalışma planı doğrulaması,Test,Yapılacak,2026-01-05,,,2
+K00919,P05,Randevu takvimi entegrasyonu,Geliştirme,Yapılacak,2026-01-29,,,2
+K00920,P05,Hekim çalışma planı testleri,Test,Yapılacak,2026-01-12,,,3
+K00921,P05,Hekim çalışma planı veri modeli,Geliştirme,Yapılacak,2025-12-24,,,3
+K00922,P05,Hekim çalışma planı testleri,Analiz,Yapılacak,2025-12-28,,,8
+K00923,P05,Hasta kabul veri modeli,Geliştirme,Yapılacak,2025-12-26,,,3
+K00924,P05,Raporlama doğrulaması,Test,Yapılacak,2026-01-13,,,1
+K00925,P05,Raporlama ekranı,Tasarım,Yapılacak,2026-01-27,,,1
+K00926,P05,Hekim çalışma planı iyileştirmesi,Analiz,Yapılacak,2026-01-20,,,2
+K00927,P05,Randevu takvimi testleri,Geliştirme,Yapılacak,2025-12-04,,,3
+K00928,P05,Hekim çalışma planı testleri,Geliştirme,Yapılacak,2025-12-09,,,2
+K00929,P05,Hekim çalışma planı iyileştirmesi,Geliştirme,Yapılacak,2026-01-12,,,5
+K00930,P05,Raporlama entegrasyonu,Test,Yapılacak,2026-01-17,,,3
+K00931,P05,SMS hatırlatma ekranı,Analiz,Yapılacak,2025-12-17,,,2
+K00932,P05,SMS hatırlatma ekranı,Tasarım,Yapılacak,2025-12-29,,,5
+K00933,P05,Raporlama doğrulaması,Geliştirme,Yapılacak,2025-12-23,,,3
+K00934,P05,Hekim çalışma planı ekranı,Geliştirme,Yapılacak,2025-12-23,,,1
+K00935,P05,Hekim çalışma planı servisi,Tasarım,Yapılacak,2025-12-18,,,3
+K00936,P05,Randevu takvimi doğrulaması,Geliştirme,Yapılacak,2026-01-30,,,3
+K00937,P05,Raporlama iyileştirmesi,Geliştirme,Yapılacak,2025-12-28,,,3
+K00938,P05,SMS hatırlatma veri modeli,Tasarım,Yapılacak,2026-01-07,,,8
+K00939,P05,Randevu takvimi raporu,Geliştirme,Yapılacak,2025-12-23,,,1
+K00940,P05,Raporlama entegrasyonu,Test,Yapılacak,2025-12-06,,,5
+K00941,P05,Hasta kabul doğrulaması,Geliştirme,Yapılacak,2025-12-22,,,1
+K00942,P05,Hasta kabul iyileştirmesi,Geliştirme,Yapılacak,2026-01-27,,,2
+K00943,P05,Hasta kabul ekranı,Geliştirme,Yapılacak,2025-12-18,,,3
+K00944,P05,Poliklinik ekranı veri modeli,Geliştirme,Yapılacak,2025-12-30,,,5
+K00945,P05,Hekim çalışma planı veri modeli,Analiz,Yapılacak,2026-01-02,,,5
+K00946,P05,Randevu takvimi iyileştirmesi,Geliştirme,Yapılacak,2025-12-15,,,1
+K00947,P05,Hekim çalışma planı raporu,Geliştirme,Yapılacak,2025-12-19,,,3
+K00948,P05,Raporlama testleri,Tasarım,Yapılacak,2025-12-23,,,2
+K00949,P05,SMS hatırlatma iyileştirmesi,Tasarım,Yapılacak,2025-12-29,,,2
+K00950,P05,Hekim çalışma planı servisi,Geliştirme,İptal,2025-12-11,,2026-02-11,2
+K00951,P05,Hasta kabul testleri,Tasarım,İptal,2025-12-23,,2026-03-01,3
+K00952,P05,Hekim çalışma planı ekranı,Geliştirme,İptal,2025-12-01,,2026-03-04,3
+K00953,P05,Hekim çalışma planı iyileştirmesi,Tasarım,İptal,2026-01-10,,2026-02-28,3
+K00954,P05,Poliklinik ekranı raporu,Geliştirme,İptal,2025-12-10,,2026-11-15,5
+K00955,P05,Randevu takvimi iyileştirmesi,Tasarım,İptal,2025-12-14,,2026-11-26,3
+K00956,P05,Raporlama iyileştirmesi,Geliştirme,İptal,2026-01-04,,2026-03-12,8
+K00957,P05,Hasta kabul veri modeli,Geliştirme,İptal,2025-12-29,,2026-10-29,5
+K00958,P05,Randevu takvimi veri modeli,Geliştirme,İptal,2025-12-10,,2026-07-16,3
+K00959,P05,Randevu takvimi raporu,Tasarım,İptal,2025-12-12,,2026-08-22,3
+K00960,P05,Hasta kabul doğrulaması,Geliştirme,İptal,2025-12-18,,2026-04-29,3
+K00961,P05,Raporlama doğrulaması,Tasarım,İptal,2026-01-15,,2026-11-05,5
+K00962,P06,Dışa aktarma testleri,Geliştirme,Tamamlandı,2026-04-17,2026-05-26,,5
+K00963,P06,Gösterge kartları veri modeli,Tasarım,Tamamlandı,2026-05-02,2026-05-29,,5
+K00964,P06,Gösterge kartları entegrasyonu,Geliştirme,Tamamlandı,2026-05-03,2026-10-03,,3
+K00965,P06,Gösterge kartları veri modeli,Test,Tamamlandı,2026-05-31,2026-06-30,,1
+K00966,P06,Dışa aktarma entegrasyonu,Geliştirme,Tamamlandı,2026-05-16,2026-06-08,,3
+K00967,P06,Rapor şablonları raporu,Analiz,Tamamlandı,2026-05-08,2026-07-17,,2
+K00968,P06,Yetkilendirme entegrasyonu,Geliştirme,Tamamlandı,2026-05-18,2026-05-31,,5
+K00969,P06,Gösterge kartları raporu,Tasarım,Tamamlandı,2026-04-06,2026-06-07,,2
+K00970,P06,Rapor şablonları raporu,Geliştirme,Tamamlandı,2026-04-20,2026-08-10,,2
+K00971,P06,Yetkilendirme raporu,Test,Tamamlandı,2026-05-04,2026-10-01,,8
+K00972,P06,Gösterge kartları entegrasyonu,Geliştirme,Tamamlandı,2026-05-28,2026-08-19,,3
+K00973,P06,Yetkilendirme testleri,Geliştirme,Tamamlandı,2026-05-09,2026-07-30,,8
+K00974,P06,Yetkilendirme testleri,Analiz,Tamamlandı,2026-05-24,2026-08-29,,8
+K00975,P06,Rapor şablonları iyileştirmesi,Tasarım,Tamamlandı,2026-04-24,2026-05-27,,3
+K00976,P06,Yetkilendirme servisi,Geliştirme,Tamamlandı,2026-04-14,2026-09-17,,3
+K00977,P06,Veri aktarımı servisi,Geliştirme,Tamamlandı,2026-05-02,2026-11-10,,5
+K00978,P06,Rapor şablonları testleri,Geliştirme,Tamamlandı,2026-04-16,2026-07-11,,5
+K00979,P06,Gösterge kartları doğrulaması,Test,Tamamlandı,2026-06-03,2026-07-16,,5
+K00980,P06,Gösterge kartları ekranı,Geliştirme,Tamamlandı,2026-04-25,2026-09-23,,3
+K00981,P06,Gösterge kartları iyileştirmesi,Geliştirme,Tamamlandı,2026-04-09,2026-06-20,,3
+K00982,P06,Dışa aktarma testleri,Geliştirme,Tamamlandı,2026-05-15,2026-08-20,,3
+K00983,P06,Gösterge kartları testleri,Analiz,Tamamlandı,2026-04-19,2026-09-21,,5
+K00984,P06,Gösterge kartları testleri,Analiz,Tamamlandı,2026-04-23,2026-08-19,,3
+K00985,P06,Yetkilendirme entegrasyonu,Analiz,Tamamlandı,2026-05-16,2026-09-26,,3
+K00986,P06,Dışa aktarma veri modeli,Analiz,Tamamlandı,2026-05-23,2026-10-10,,8
+K00987,P06,Gösterge kartları ekranı,Test,Tamamlandı,2026-04-18,2026-08-05,,3
+K00988,P06,Yetkilendirme ekranı,Test,Tamamlandı,2026-04-17,2026-07-28,,8
+K00989,P06,Dışa aktarma entegrasyonu,Test,Tamamlandı,2026-04-19,2026-06-12,,5
+K00990,P06,Dışa aktarma testleri,Geliştirme,Tamamlandı,2026-06-01,2026-08-19,,8
+K00991,P06,Yetkilendirme iyileştirmesi,Geliştirme,Tamamlandı,2026-05-19,2026-07-08,,2
+K00992,P06,Dışa aktarma ekranı,Analiz,Tamamlandı,2026-05-05,2026-06-26,,3
+K00993,P06,Rapor şablonları servisi,Geliştirme,Tamamlandı,2026-06-02,2026-07-12,,8
+K00994,P06,Dışa aktarma entegrasyonu,Geliştirme,Tamamlandı,2026-05-12,2026-09-08,,1
+K00995,P06,Rapor şablonları entegrasyonu,Geliştirme,Tamamlandı,2026-04-09,2026-04-24,,3
+K00996,P06,Gösterge kartları testleri,Tasarım,Tamamlandı,2026-05-28,2026-11-11,,2
+K00997,P06,Rapor şablonları entegrasyonu,Geliştirme,Tamamlandı,2026-05-08,2026-08-09,,3
+K00998,P06,Veri aktarımı ekranı,Analiz,Tamamlandı,2026-04-30,2026-07-22,,5
+K00999,P06,Dışa aktarma iyileştirmesi,Test,Tamamlandı,2026-05-19,2026-06-07,,1
+K01000,P06,Yetkilendirme iyileştirmesi,Analiz,Tamamlandı,2026-04-23,2026-10-28,,5
+K01001,P06,Dışa aktarma ekranı,Tasarım,Tamamlandı,2026-05-25,2026-10-31,,3
+K01002,P06,Dışa aktarma iyileştirmesi,Geliştirme,Tamamlandı,2026-06-03,2026-07-04,,3
+K01003,P06,Rapor şablonları iyileştirmesi,Test,Tamamlandı,2026-05-01,2026-09-06,,8
+K01004,P06,Gösterge kartları entegrasyonu,Geliştirme,Tamamlandı,2026-06-01,2026-07-03,,2
+K01005,P06,Rapor şablonları veri modeli,Test,Tamamlandı,2026-04-26,2026-10-07,,8
+K01006,P06,Rapor şablonları entegrasyonu,Geliştirme,Tamamlandı,2026-04-13,2026-05-11,,2
+K01007,P06,Veri aktarımı raporu,Geliştirme,Tamamlandı,2026-05-24,2026-05-27,,5
+K01008,P06,Gösterge kartları servisi,Geliştirme,Tamamlandı,2026-04-17,2026-07-23,,3
+K01009,P06,Dışa aktarma raporu,Geliştirme,Tamamlandı,2026-04-11,2026-10-28,,3
+K01010,P06,Yetkilendirme doğrulaması,Geliştirme,Tamamlandı,2026-05-23,2026-05-26,,1
+K01011,P06,Yetkilendirme iyileştirmesi,Analiz,Tamamlandı,2026-04-12,2026-10-28,,1
+K01012,P06,Yetkilendirme servisi,Geliştirme,Tamamlandı,2026-04-29,2026-07-11,,5
+K01013,P06,Dışa aktarma ekranı,Geliştirme,Tamamlandı,2026-04-16,2026-08-16,,1
+K01014,P06,Yetkilendirme iyileştirmesi,Geliştirme,Tamamlandı,2026-05-28,2026-11-27,,3
+K01015,P06,Gösterge kartları testleri,Analiz,Tamamlandı,2026-04-22,2026-11-24,,5
+K01016,P06,Gösterge kartları ekranı,Geliştirme,Tamamlandı,2026-04-10,2026-11-27,,3
+K01017,P06,Gösterge kartları testleri,Geliştirme,Tamamlandı,2026-04-14,2026-11-23,,3
+K01018,P06,Dışa aktarma doğrulaması,Geliştirme,Devam ediyor,2026-04-24,,,5
+K01019,P06,Veri aktarımı raporu,Analiz,Devam ediyor,2026-05-31,,,5
+K01020,P06,Rapor şablonları veri modeli,Analiz,Devam ediyor,2026-04-21,,,8
+K01021,P06,Yetkilendirme servisi,Analiz,Devam ediyor,2026-05-17,,,8
+K01022,P06,Veri aktarımı veri modeli,Geliştirme,Devam ediyor,2026-04-07,,,3
+K01023,P06,Yetkilendirme testleri,Geliştirme,Devam ediyor,2026-04-17,,,2
+K01024,P06,Veri aktarımı veri modeli,Geliştirme,Devam ediyor,2026-04-07,,,3
+K01025,P06,Rapor şablonları servisi,Tasarım,Devam ediyor,2026-05-14,,,3
+K01026,P06,Yetkilendirme raporu,Tasarım,Devam ediyor,2026-04-13,,,8
+K01027,P06,Dışa aktarma entegrasyonu,Tasarım,Devam ediyor,2026-05-11,,,2
+K01028,P06,Rapor şablonları entegrasyonu,Analiz,Devam ediyor,2026-05-18,,,2
+K01029,P06,Rapor şablonları doğrulaması,Tasarım,Yapılacak,2026-04-26,,,5
+K01030,P06,Veri aktarımı ekranı,Tasarım,Yapılacak,2026-06-03,,,1
+K01031,P06,Gösterge kartları iyileştirmesi,Tasarım,Yapılacak,2026-06-03,,,2
+K01032,P06,Dışa aktarma entegrasyonu,Geliştirme,Yapılacak,2026-04-17,,,5
+K01033,P06,Gösterge kartları iyileştirmesi,Test,Yapılacak,2026-04-06,,,8
+K01034,P06,Rapor şablonları servisi,Geliştirme,Yapılacak,2026-05-26,,,3
+K01035,P06,Veri aktarımı servisi,Tasarım,Yapılacak,2026-04-12,,,8
+K01036,P06,Dışa aktarma ekranı,Geliştirme,Yapılacak,2026-04-29,,,2
+K01037,P06,Yetkilendirme testleri,Geliştirme,Yapılacak,2026-05-03,,,3
+K01038,P06,Veri aktarımı ekranı,Geliştirme,Yapılacak,2026-05-08,,,3
+K01039,P06,Veri aktarımı raporu,Geliştirme,Yapılacak,2026-04-11,,,3
+K01040,P06,Veri aktarımı servisi,Test,Yapılacak,2026-05-22,,,1
+K01041,P06,Veri aktarımı ekranı,Test,Yapılacak,2026-04-21,,,1
+K01042,P06,Yetkilendirme doğrulaması,Tasarım,Yapılacak,2026-05-16,,,3
+K01043,P06,Veri aktarımı testleri,Analiz,Yapılacak,2026-05-15,,,2
+K01044,P06,Gösterge kartları iyileştirmesi,Tasarım,Yapılacak,2026-05-30,,,8
+K01045,P06,Dışa aktarma raporu,Analiz,Yapılacak,2026-04-21,,,8
+K01046,P06,Yetkilendirme testleri,Tasarım,Yapılacak,2026-04-30,,,2
+K01047,P06,Rapor şablonları doğrulaması,Test,Yapılacak,2026-04-17,,,3
+K01048,P06,Dışa aktarma raporu,Geliştirme,Yapılacak,2026-05-16,,,2
+K01049,P06,Dışa aktarma testleri,Analiz,Yapılacak,2026-05-02,,,3
+K01050,P06,Gösterge kartları entegrasyonu,Tasarım,Yapılacak,2026-05-09,,,3
+K01051,P06,Rapor şablonları entegrasyonu,Test,Yapılacak,2026-05-09,,,3
+K01052,P06,Dışa aktarma iyileştirmesi,Geliştirme,Yapılacak,2026-04-10,,,5
+K01053,P06,Yetkilendirme entegrasyonu,Tasarım,Yapılacak,2026-05-05,,,1
+K01054,P06,Dışa aktarma iyileştirmesi,Tasarım,Yapılacak,2026-04-21,,,3
+K01055,P06,Veri aktarımı testleri,Test,Yapılacak,2026-05-21,,,3
+K01056,P06,Gösterge kartları ekranı,Analiz,Yapılacak,2026-04-18,,,1
+K01057,P06,Veri aktarımı raporu,Test,Yapılacak,2026-05-02,,,1
+K01058,P06,Gösterge kartları entegrasyonu,Geliştirme,Yapılacak,2026-05-20,,,3
+K01059,P06,Veri aktarımı veri modeli,Geliştirme,Yapılacak,2026-04-27,,,1
+K01060,P06,Rapor şablonları iyileştirmesi,Tasarım,Yapılacak,2026-04-15,,,3
+K01061,P06,Dışa aktarma veri modeli,Tasarım,Yapılacak,2026-05-31,,,8
+K01062,P06,Veri aktarımı iyileştirmesi,Test,Yapılacak,2026-04-11,,,3
+K01063,P06,Rapor şablonları servisi,Analiz,Yapılacak,2026-05-19,,,1
+K01064,P06,Gösterge kartları testleri,Analiz,Yapılacak,2026-05-04,,,3
+K01065,P06,Yetkilendirme ekranı,Geliştirme,Yapılacak,2026-05-03,,,2
+K01066,P06,Dışa aktarma veri modeli,Geliştirme,Yapılacak,2026-04-20,,,5
+K01067,P06,Yetkilendirme iyileştirmesi,Analiz,Yapılacak,2026-05-31,,,5
+K01068,P06,Dışa aktarma ekranı,Analiz,Yapılacak,2026-04-27,,,8
+K01069,P06,Yetkilendirme entegrasyonu,Tasarım,Yapılacak,2026-05-06,,,3
+K01070,P06,Veri aktarımı iyileştirmesi,Test,Yapılacak,2026-05-03,,,8
+K01071,P06,Gösterge kartları testleri,Geliştirme,Yapılacak,2026-04-12,,,2
+K01072,P06,Yetkilendirme raporu,Geliştirme,Yapılacak,2026-05-19,,,2
+K01073,P06,Rapor şablonları entegrasyonu,Analiz,Yapılacak,2026-04-21,,,8
+K01074,P06,Yetkilendirme doğrulaması,Geliştirme,Yapılacak,2026-05-17,,,8
+K01075,P06,Yetkilendirme ekranı,Tasarım,Yapılacak,2026-05-13,,,3
+K01076,P06,Gösterge kartları entegrasyonu,Tasarım,Yapılacak,2026-06-04,,,3
+K01077,P06,Rapor şablonları testleri,Geliştirme,Yapılacak,2026-05-23,,,3
+K01078,P06,Gösterge kartları ekranı,Analiz,Yapılacak,2026-04-19,,,3
+K01079,P06,Dışa aktarma raporu,Geliştirme,Yapılacak,2026-05-15,,,8
+K01080,P06,Veri aktarımı iyileştirmesi,Geliştirme,Yapılacak,2026-05-30,,,5
+K01081,P06,Yetkilendirme veri modeli,Analiz,Yapılacak,2026-04-18,,,1
+K01082,P06,Gösterge kartları testleri,Tasarım,İptal,2026-05-09,,2026-06-26,2
+K01083,P06,Rapor şablonları ekranı,Tasarım,İptal,2026-04-22,,2026-07-12,5
+K01084,P06,Gösterge kartları ekranı,Geliştirme,İptal,2026-05-04,,2026-07-09,2
+K01085,P06,Gösterge kartları doğrulaması,Analiz,İptal,2026-05-21,,2026-05-25,1
+K01086,P06,Rapor şablonları doğrulaması,Tasarım,İptal,2026-05-02,,2026-05-20,8
+K01087,P07,Servis kataloğu doğrulaması,Geliştirme,Tamamlandı,2025-11-07,2025-12-14,,3
+K01088,P07,Hız sınırlama raporu,Analiz,Tamamlandı,2025-12-26,2026-07-11,,2
+K01089,P07,Kimlik doğrulama iyileştirmesi,Test,Tamamlandı,2025-11-19,2025-12-20,,3
+K01090,P07,Hız sınırlama iyileştirmesi,Analiz,Tamamlandı,2025-12-11,2026-04-29,,1
+K01091,P07,Kayıt ve izleme entegrasyonu,Geliştirme,Tamamlandı,2025-12-09,2026-08-13,,3
+K01092,P07,Kayıt ve izleme iyileştirmesi,Geliştirme,Tamamlandı,2025-12-31,2026-04-30,,5
+K01093,P07,Servis kataloğu doğrulaması,Geliştirme,Tamamlandı,2025-12-04,2026-06-17,,5
+K01094,P07,Hız sınırlama raporu,Test,Tamamlandı,2025-12-29,2026-03-09,,1
+K01095,P07,Servis kataloğu testleri,Test,Tamamlandı,2025-11-26,2026-05-31,,8
+K01096,P07,API geçidi testleri,Test,Tamamlandı,2025-11-19,2026-08-06,,8
+K01097,P07,Kayıt ve izleme veri modeli,Test,Tamamlandı,2025-12-25,2026-08-28,,8
+K01098,P07,Kimlik doğrulama testleri,Analiz,Tamamlandı,2025-11-20,2026-04-04,,3
+K01099,P07,Kayıt ve izleme veri modeli,Geliştirme,Tamamlandı,2025-12-11,2026-07-07,,5
+K01100,P07,API geçidi doğrulaması,Test,Tamamlandı,2025-12-08,2026-05-14,,8
+K01101,P07,Hız sınırlama entegrasyonu,Geliştirme,Tamamlandı,2025-11-29,2026-08-08,,5
+K01102,P07,Kayıt ve izleme entegrasyonu,Geliştirme,Tamamlandı,2025-11-12,2026-09-21,,3
+K01103,P07,Kimlik doğrulama veri modeli,Geliştirme,Tamamlandı,2025-12-14,2026-06-15,,8
+K01104,P07,Kayıt ve izleme entegrasyonu,Tasarım,Tamamlandı,2025-12-23,2026-09-23,,5
+K01105,P07,Kimlik doğrulama testleri,Test,Tamamlandı,2025-12-28,2026-01-02,,5
+K01106,P07,Kayıt ve izleme servisi,Tasarım,Tamamlandı,2025-11-17,2026-03-25,,5
+K01107,P07,Kayıt ve izleme entegrasyonu,Tasarım,Tamamlandı,2025-11-18,2026-06-02,,1
+K01108,P07,Servis kataloğu entegrasyonu,Tasarım,Tamamlandı,2025-12-23,2026-07-29,,5
+K01109,P07,API geçidi ekranı,Analiz,Tamamlandı,2025-12-17,2026-04-21,,3
+K01110,P07,API geçidi testleri,Geliştirme,Tamamlandı,2025-11-23,2026-02-03,,8
+K01111,P07,API geçidi veri modeli,Tasarım,Tamamlandı,2025-11-05,2026-03-24,,2
+K01112,P07,Kimlik doğrulama ekranı,Tasarım,Tamamlandı,2025-11-05,2025-12-13,,2
+K01113,P07,Hız sınırlama doğrulaması,Tasarım,Tamamlandı,2025-11-04,2026-10-04,,3
+K01114,P07,Servis kataloğu servisi,Geliştirme,Tamamlandı,2025-11-05,2026-08-04,,8
+K01115,P07,Kimlik doğrulama servisi,Geliştirme,Tamamlandı,2025-12-31,2026-04-28,,8
+K01116,P07,Kimlik doğrulama servisi,Geliştirme,Tamamlandı,2025-11-22,2026-02-25,,3
+K01117,P07,Servis kataloğu ekranı,Geliştirme,Tamamlandı,2025-12-31,2026-10-13,,5
+K01118,P07,Servis kataloğu entegrasyonu,Test,Tamamlandı,2025-11-16,2026-09-01,,5
+K01119,P07,Kimlik doğrulama entegrasyonu,Test,Tamamlandı,2025-11-18,2026-03-09,,2
+K01120,P07,Kayıt ve izleme raporu,Analiz,Tamamlandı,2025-11-13,2026-04-03,,5
+K01121,P07,Kayıt ve izleme entegrasyonu,Geliştirme,Tamamlandı,2025-11-06,2026-07-19,,2
+K01122,P07,Servis kataloğu doğrulaması,Tasarım,Tamamlandı,2025-12-10,2026-08-28,,5
+K01123,P07,Servis kataloğu entegrasyonu,Test,Tamamlandı,2025-12-21,2026-10-05,,5
+K01124,P07,Kimlik doğrulama raporu,Tasarım,Tamamlandı,2025-12-10,2026-04-15,,2
+K01125,P07,Hız sınırlama entegrasyonu,Geliştirme,Tamamlandı,2025-11-04,2026-03-16,,2
+K01126,P07,Kayıt ve izleme doğrulaması,Geliştirme,Tamamlandı,2025-12-18,2026-10-06,,2
+K01127,P07,API geçidi veri modeli,Test,Tamamlandı,2025-11-29,2026-10-25,,3
+K01128,P07,Kimlik doğrulama veri modeli,Test,Tamamlandı,2025-11-17,2026-06-25,,8
+K01129,P07,Kayıt ve izleme doğrulaması,Analiz,Tamamlandı,2025-11-05,2026-07-15,,2
+K01130,P07,API geçidi raporu,Geliştirme,Tamamlandı,2025-11-22,2026-07-18,,1
+K01131,P07,Kayıt ve izleme servisi,Geliştirme,Tamamlandı,2025-11-23,2026-04-11,,1
+K01132,P07,Servis kataloğu iyileştirmesi,Geliştirme,Tamamlandı,2025-11-04,2026-04-07,,3
+K01133,P07,Kayıt ve izleme raporu,Geliştirme,Tamamlandı,2025-12-20,2026-04-04,,2
+K01134,P07,Kayıt ve izleme entegrasyonu,Geliştirme,Tamamlandı,2025-11-18,2026-10-12,,8
+K01135,P07,Kimlik doğrulama veri modeli,Geliştirme,Tamamlandı,2025-12-07,2026-10-17,,1
+K01136,P07,Servis kataloğu doğrulaması,Tasarım,Tamamlandı,2025-12-09,2026-09-15,,1
+K01137,P07,Servis kataloğu doğrulaması,Analiz,Tamamlandı,2026-01-01,2026-11-14,,3
+K01138,P07,API geçidi testleri,Analiz,Tamamlandı,2025-11-13,2026-04-04,,3
+K01139,P07,Kimlik doğrulama iyileştirmesi,Geliştirme,Tamamlandı,2025-11-09,2026-03-31,,5
+K01140,P07,Kayıt ve izleme servisi,Geliştirme,Tamamlandı,2025-12-04,2026-10-04,,8
+K01141,P07,Kayıt ve izleme doğrulaması,Test,Tamamlandı,2025-12-04,2026-07-14,,3
+K01142,P07,Kayıt ve izleme entegrasyonu,Geliştirme,Tamamlandı,2025-11-29,2026-07-12,,3
+K01143,P07,Servis kataloğu testleri,Analiz,Tamamlandı,2025-12-17,2026-09-26,,1
+K01144,P07,Kayıt ve izleme testleri,Geliştirme,Tamamlandı,2025-12-16,2026-10-04,,1
+K01145,P07,Servis kataloğu testleri,Geliştirme,Tamamlandı,2025-12-10,2026-03-02,,3
+K01146,P07,API geçidi servisi,Geliştirme,Tamamlandı,2025-11-09,2025-12-09,,5
+K01147,P07,Kimlik doğrulama iyileştirmesi,Geliştirme,Tamamlandı,2025-11-29,2026-02-09,,8
+K01148,P07,Servis kataloğu ekranı,Analiz,Tamamlandı,2025-12-06,2026-02-04,,2
+K01149,P07,Kimlik doğrulama veri modeli,Test,Tamamlandı,2025-12-11,2026-07-27,,3
+K01150,P07,API geçidi iyileştirmesi,Geliştirme,Tamamlandı,2025-11-04,2026-03-20,,8
+K01151,P07,Kayıt ve izleme testleri,Geliştirme,Tamamlandı,2025-11-22,2026-11-03,,5
+K01152,P07,Hız sınırlama ekranı,Geliştirme,Tamamlandı,2025-12-03,2026-10-19,,3
+K01153,P07,API geçidi servisi,Tasarım,Tamamlandı,2025-11-21,2026-02-16,,3
+K01154,P07,API geçidi testleri,Test,Tamamlandı,2025-11-21,2026-05-19,,3
+K01155,P07,Kayıt ve izleme ekranı,Analiz,Tamamlandı,2025-12-12,2026-10-07,,8
+K01156,P07,Hız sınırlama doğrulaması,Test,Tamamlandı,2025-11-04,2026-07-10,,3
+K01157,P07,Kimlik doğrulama iyileştirmesi,Geliştirme,Tamamlandı,2025-12-08,2026-09-18,,3
+K01158,P07,Servis kataloğu doğrulaması,Geliştirme,Tamamlandı,2025-12-15,2026-09-27,,3
+K01159,P07,Kayıt ve izleme iyileştirmesi,Analiz,Tamamlandı,2025-11-13,2026-07-26,,8
+K01160,P07,Hız sınırlama iyileştirmesi,Geliştirme,Tamamlandı,2025-12-04,2026-03-23,,8
+K01161,P07,Kayıt ve izleme testleri,Geliştirme,Tamamlandı,2025-11-10,2026-06-11,,3
+K01162,P07,Kayıt ve izleme testleri,Geliştirme,Tamamlandı,2025-11-06,2026-10-25,,3
+K01163,P07,Hız sınırlama servisi,Tasarım,Tamamlandı,2025-11-21,2026-02-06,,5
+K01164,P07,API geçidi doğrulaması,Analiz,Tamamlandı,2025-12-30,2026-05-19,,1
+K01165,P07,Kayıt ve izleme veri modeli,Geliştirme,Tamamlandı,2025-12-14,2026-01-29,,3
+K01166,P07,Kayıt ve izleme doğrulaması,Tasarım,Tamamlandı,2025-12-21,2026-02-05,,3
+K01167,P07,API geçidi raporu,Test,Tamamlandı,2025-11-25,2026-06-07,,3
+K01168,P07,API geçidi raporu,Geliştirme,Tamamlandı,2025-12-15,2026-04-29,,3
+K01169,P07,Servis kataloğu testleri,Tasarım,Tamamlandı,2025-11-12,2026-10-23,,5
+K01170,P07,Kimlik doğrulama doğrulaması,Geliştirme,Tamamlandı,2025-11-26,2026-03-15,,3
+K01171,P07,Servis kataloğu testleri,Geliştirme,Tamamlandı,2025-12-30,2026-06-22,,3
+K01172,P07,Kimlik doğrulama testleri,Geliştirme,Tamamlandı,2025-12-22,2026-04-14,,5
+K01173,P07,Hız sınırlama testleri,Tasarım,Tamamlandı,2025-12-05,2026-09-27,,3
+K01174,P07,API geçidi raporu,Tasarım,Tamamlandı,2025-12-19,2026-01-21,,5
+K01175,P07,Kayıt ve izleme entegrasyonu,Tasarım,Tamamlandı,2025-12-10,2026-06-10,,5
+K01176,P07,Servis kataloğu raporu,Tasarım,Tamamlandı,2025-11-28,2026-01-17,,8
+K01177,P07,Hız sınırlama doğrulaması,Geliştirme,Tamamlandı,2025-12-13,2026-07-30,,2
+K01178,P07,Servis kataloğu ekranı,Test,Tamamlandı,2025-12-01,2026-09-10,,3
+K01179,P07,Kayıt ve izleme iyileştirmesi,Tasarım,Tamamlandı,2025-11-07,2026-08-22,,5
+K01180,P07,Hız sınırlama entegrasyonu,Tasarım,Tamamlandı,2025-12-26,2026-11-08,,3
+K01181,P07,Servis kataloğu iyileştirmesi,Geliştirme,Tamamlandı,2025-11-15,2026-06-29,,5
+K01182,P07,Hız sınırlama ekranı,Tasarım,Tamamlandı,2025-12-24,2026-06-10,,8
+K01183,P07,Servis kataloğu raporu,Analiz,Tamamlandı,2025-12-19,2026-06-29,,3
+K01184,P07,Kayıt ve izleme veri modeli,Analiz,Tamamlandı,2025-11-18,2026-07-23,,3
+K01185,P07,Kayıt ve izleme ekranı,Geliştirme,Tamamlandı,2025-11-08,2026-02-07,,1
+K01186,P07,API geçidi raporu,Geliştirme,Tamamlandı,2025-12-18,2026-02-22,,3
+K01187,P07,Kayıt ve izleme veri modeli,Geliştirme,Tamamlandı,2025-12-13,2026-07-18,,1
+K01188,P07,Kimlik doğrulama veri modeli,Geliştirme,Tamamlandı,2025-11-29,2025-11-29,,1
+K01189,P07,API geçidi testleri,Analiz,Tamamlandı,2025-11-04,2025-12-14,,2
+K01190,P07,Kimlik doğrulama ekranı,Analiz,Tamamlandı,2025-12-03,2026-11-14,,5
+K01191,P07,Servis kataloğu raporu,Tasarım,Tamamlandı,2025-12-11,2026-10-07,,1
+K01192,P07,Servis kataloğu veri modeli,Geliştirme,Tamamlandı,2025-12-22,2026-11-18,,3
+K01193,P07,Kayıt ve izleme veri modeli,Geliştirme,Tamamlandı,2025-12-20,2026-11-29,,8
+K01194,P07,API geçidi entegrasyonu,Geliştirme,Tamamlandı,2025-11-06,2026-11-29,,3
+K01195,P07,Servis kataloğu raporu,Geliştirme,Tamamlandı,2025-12-27,2026-11-19,,2
+K01196,P07,Kimlik doğrulama entegrasyonu,Analiz,Tamamlandı,2026-01-01,2026-11-17,,8
+K01197,P07,Kimlik doğrulama testleri,Geliştirme,Devam ediyor,2025-11-23,,,5
+K01198,P07,Servis kataloğu doğrulaması,Geliştirme,Devam ediyor,2025-11-22,,,1
+K01199,P07,Kimlik doğrulama iyileştirmesi,Test,Devam ediyor,2025-12-20,,,3
+K01200,P07,Servis kataloğu veri modeli,Geliştirme,Devam ediyor,2025-12-30,,,3
+K01201,P07,Kimlik doğrulama servisi,Geliştirme,Devam ediyor,2025-11-07,,,3
+K01202,P07,Kimlik doğrulama iyileştirmesi,Test,Devam ediyor,2025-11-03,,,8
+K01203,P07,Hız sınırlama ekranı,Geliştirme,Devam ediyor,2025-11-16,,,3
+K01204,P07,API geçidi entegrasyonu,Analiz,Devam ediyor,2025-12-13,,,3
+K01205,P07,Hız sınırlama doğrulaması,Geliştirme,Devam ediyor,2025-12-25,,,1
+K01206,P07,Kayıt ve izleme veri modeli,Geliştirme,Devam ediyor,2025-12-13,,,5
+K01207,P07,Kimlik doğrulama iyileştirmesi,Tasarım,Devam ediyor,2025-12-16,,,3
+K01208,P07,Kayıt ve izleme servisi,Geliştirme,Yapılacak,2025-11-29,,,3
+K01209,P07,Kayıt ve izleme veri modeli,Test,Yapılacak,2025-11-21,,,5
+K01210,P07,Hız sınırlama iyileştirmesi,Tasarım,Yapılacak,2025-11-20,,,3
+K01211,P07,API geçidi doğrulaması,Geliştirme,Yapılacak,2025-12-26,,,2
+K01212,P07,API geçidi veri modeli,Geliştirme,Yapılacak,2025-11-26,,,1
+K01213,P07,Kayıt ve izleme iyileştirmesi,Analiz,Yapılacak,2025-11-21,,,1
+K01214,P07,Kayıt ve izleme servisi,Geliştirme,Yapılacak,2025-12-18,,,2
+K01215,P07,API geçidi raporu,Geliştirme,Yapılacak,2025-12-28,,,5
+K01216,P07,API geçidi servisi,Geliştirme,Yapılacak,2025-12-22,,,3
+K01217,P07,API geçidi veri modeli,Geliştirme,İptal,2025-12-05,,2026-08-19,3
+K01218,P07,Kimlik doğrulama iyileştirmesi,Geliştirme,İptal,2025-11-12,,2026-09-04,1
+K01219,P07,Kimlik doğrulama raporu,Test,İptal,2025-12-09,,2025-12-20,8
+K01220,P07,Servis kataloğu testleri,Geliştirme,İptal,2025-11-30,,2026-09-02,8
+K01221,P07,Servis kataloğu veri modeli,Geliştirme,İptal,2025-11-10,,2026-06-16,3
+K01222,P07,Kayıt ve izleme servisi,Analiz,İptal,2025-12-23,,2026-07-07,5
+K01223,P07,Kayıt ve izleme testleri,Geliştirme,İptal,2025-11-14,,2026-02-19,5
+K01224,P08,Saha iş emri raporu,Geliştirme,Tamamlandı,2026-07-08,2026-11-05,,8
+K01225,P08,Çevrimdışı çalışma testleri,Tasarım,Tamamlandı,2026-07-10,2026-07-22,,1
+K01226,P08,Çevrimdışı çalışma doğrulaması,Geliştirme,Tamamlandı,2026-08-20,2026-10-16,,3
+K01227,P08,Konum takibi doğrulaması,Analiz,Tamamlandı,2026-07-07,2026-10-07,,8
+K01228,P08,Saha iş emri servisi,Tasarım,Tamamlandı,2026-08-05,2026-08-17,,2
+K01229,P08,Fotoğraf ekleme servisi,Geliştirme,Tamamlandı,2026-07-15,2026-11-05,,1
+K01230,P08,Konum takibi testleri,Test,Tamamlandı,2026-08-12,2026-10-09,,1
+K01231,P08,Çevrimdışı çalışma raporu,Geliştirme,Tamamlandı,2026-07-31,2026-09-10,,3
+K01232,P08,Saha iş emri doğrulaması,Tasarım,Tamamlandı,2026-07-21,2026-07-24,,1
+K01233,P08,Fotoğraf ekleme entegrasyonu,Test,Tamamlandı,2026-07-22,2026-08-21,,5
+K01234,P08,Konum takibi veri modeli,Analiz,Tamamlandı,2026-08-03,2026-09-09,,8
+K01235,P08,Arıza bildirimi veri modeli,Geliştirme,Tamamlandı,2026-08-30,2026-10-24,,3
+K01236,P08,Fotoğraf ekleme servisi,Analiz,Tamamlandı,2026-08-08,2026-10-22,,2
+K01237,P08,Arıza bildirimi iyileştirmesi,Geliştirme,Tamamlandı,2026-08-08,2026-08-21,,2
+K01238,P08,Çevrimdışı çalışma iyileştirmesi,Analiz,Tamamlandı,2026-07-19,2026-09-08,,5
+K01239,P08,Fotoğraf ekleme ekranı,Geliştirme,Tamamlandı,2026-08-13,2026-11-11,,3
+K01240,P08,Saha iş emri entegrasyonu,Test,Tamamlandı,2026-07-29,2026-08-21,,1
+K01241,P08,Fotoğraf ekleme raporu,Test,Tamamlandı,2026-07-27,2026-08-20,,3
+K01242,P08,Fotoğraf ekleme raporu,Tasarım,Tamamlandı,2026-08-12,2026-11-05,,5
+K01243,P08,Fotoğraf ekleme entegrasyonu,Geliştirme,Tamamlandı,2026-09-03,2026-11-07,,3
+K01244,P08,Çevrimdışı çalışma servisi,Geliştirme,Tamamlandı,2026-07-10,2026-07-23,,1
+K01245,P08,Saha iş emri veri modeli,Tasarım,Tamamlandı,2026-07-06,2026-08-20,,3
+K01246,P08,Arıza bildirimi servisi,Analiz,Tamamlandı,2026-07-17,2026-07-27,,3
+K01247,P08,Fotoğraf ekleme veri modeli,Geliştirme,Tamamlandı,2026-08-22,2026-09-08,,5
+K01248,P08,Arıza bildirimi testleri,Tasarım,Tamamlandı,2026-07-21,2026-10-10,,2
+K01249,P08,Çevrimdışı çalışma entegrasyonu,Geliştirme,Tamamlandı,2026-07-29,2026-08-01,,1
+K01250,P08,Çevrimdışı çalışma entegrasyonu,Geliştirme,Tamamlandı,2026-07-06,2026-10-16,,3
+K01251,P08,Konum takibi raporu,Test,Tamamlandı,2026-08-23,2026-09-25,,8
+K01252,P08,Saha iş emri raporu,Geliştirme,Tamamlandı,2026-07-30,2026-08-05,,3
+K01253,P08,Arıza bildirimi veri modeli,Geliştirme,Tamamlandı,2026-08-01,2026-09-07,,1
+K01254,P08,Arıza bildirimi testleri,Geliştirme,Tamamlandı,2026-07-21,2026-09-22,,3
+K01255,P08,Arıza bildirimi ekranı,Geliştirme,Tamamlandı,2026-07-25,2026-10-23,,3
+K01256,P08,Saha iş emri entegrasyonu,Test,Tamamlandı,2026-08-28,2026-10-15,,1
+K01257,P08,Çevrimdışı çalışma raporu,Test,Tamamlandı,2026-08-06,2026-08-08,,5
+K01258,P08,Konum takibi iyileştirmesi,Geliştirme,Tamamlandı,2026-08-18,2026-09-04,,3
+K01259,P08,Fotoğraf ekleme ekranı,Geliştirme,Tamamlandı,2026-07-06,2026-11-09,,3
+K01260,P08,Arıza bildirimi servisi,Geliştirme,Tamamlandı,2026-07-07,2026-10-11,,5
+K01261,P08,Çevrimdışı çalışma doğrulaması,Geliştirme,Tamamlandı,2026-08-07,2026-11-26,,3
+K01262,P08,Fotoğraf ekleme raporu,Geliştirme,Tamamlandı,2026-07-11,2026-11-18,,5
+K01263,P08,Fotoğraf ekleme testleri,Test,Tamamlandı,2026-08-21,2026-11-25,,3
+K01264,P08,Arıza bildirimi servisi,Analiz,Tamamlandı,2026-07-12,2026-11-18,,5
+K01265,P08,Saha iş emri testleri,Tasarım,Tamamlandı,2026-07-11,2026-11-26,,2
+K01266,P08,Saha iş emri iyileştirmesi,Tasarım,Devam ediyor,2026-08-30,,,3
+K01267,P08,Fotoğraf ekleme ekranı,Test,Devam ediyor,2026-08-23,,,5
+K01268,P08,Saha iş emri doğrulaması,Test,Devam ediyor,2026-07-10,,,3
+K01269,P08,Arıza bildirimi ekranı,Geliştirme,Devam ediyor,2026-08-01,,,8
+K01270,P08,Arıza bildirimi entegrasyonu,Geliştirme,Devam ediyor,2026-08-28,,,5
+K01271,P08,Konum takibi raporu,Analiz,Devam ediyor,2026-09-02,,,2
+K01272,P08,Çevrimdışı çalışma iyileştirmesi,Test,Devam ediyor,2026-07-21,,,8
+K01273,P08,Çevrimdışı çalışma iyileştirmesi,Analiz,Devam ediyor,2026-07-06,,,5
+K01274,P08,Saha iş emri doğrulaması,Test,Devam ediyor,2026-07-08,,,2
+K01275,P08,Arıza bildirimi servisi,Test,Devam ediyor,2026-07-15,,,1
+K01276,P08,Fotoğraf ekleme testleri,Geliştirme,Devam ediyor,2026-08-06,,,1
+K01277,P08,Çevrimdışı çalışma doğrulaması,Geliştirme,Devam ediyor,2026-07-08,,,5
+K01278,P08,Arıza bildirimi veri modeli,Test,Devam ediyor,2026-08-06,,,1
+K01279,P08,Saha iş emri servisi,Geliştirme,Devam ediyor,2026-07-27,,,5
+K01280,P08,Fotoğraf ekleme doğrulaması,Geliştirme,Devam ediyor,2026-09-02,,,3
+K01281,P08,Çevrimdışı çalışma entegrasyonu,Geliştirme,Devam ediyor,2026-07-29,,,3
+K01282,P08,Arıza bildirimi doğrulaması,Geliştirme,Yapılacak,2026-07-31,,,5
+K01283,P08,Konum takibi veri modeli,Geliştirme,Yapılacak,2026-08-17,,,3
+K01284,P08,Saha iş emri testleri,Geliştirme,Yapılacak,2026-07-18,,,2
+K01285,P08,Çevrimdışı çalışma ekranı,Test,Yapılacak,2026-07-23,,,2
+K01286,P08,Arıza bildirimi iyileştirmesi,Test,Yapılacak,2026-07-13,,,1
+K01287,P08,Çevrimdışı çalışma raporu,Analiz,Yapılacak,2026-08-11,,,8
+K01288,P08,Saha iş emri raporu,Test,Yapılacak,2026-07-29,,,3
+K01289,P08,Arıza bildirimi servisi,Geliştirme,Yapılacak,2026-07-15,,,3
+K01290,P08,Arıza bildirimi entegrasyonu,Tasarım,Yapılacak,2026-09-03,,,1
+K01291,P08,Fotoğraf ekleme entegrasyonu,Test,Yapılacak,2026-07-19,,,5
+K01292,P08,Saha iş emri raporu,Test,Yapılacak,2026-08-21,,,5
+K01293,P08,Arıza bildirimi testleri,Test,Yapılacak,2026-07-06,,,1
+K01294,P08,Fotoğraf ekleme testleri,Geliştirme,Yapılacak,2026-07-29,,,8
+K01295,P08,Çevrimdışı çalışma doğrulaması,Geliştirme,Yapılacak,2026-08-18,,,1
+K01296,P08,Saha iş emri raporu,Geliştirme,Yapılacak,2026-08-04,,,8
+K01297,P08,Saha iş emri raporu,Geliştirme,Yapılacak,2026-08-22,,,3
+K01298,P08,Saha iş emri entegrasyonu,Tasarım,Yapılacak,2026-07-22,,,1
+K01299,P08,Arıza bildirimi veri modeli,Analiz,Yapılacak,2026-08-03,,,1
+K01300,P08,Saha iş emri raporu,Geliştirme,Yapılacak,2026-08-01,,,3
+K01301,P08,Saha iş emri ekranı,Geliştirme,Yapılacak,2026-07-16,,,3
+K01302,P08,Saha iş emri raporu,Analiz,Yapılacak,2026-08-11,,,2
+K01303,P08,Çevrimdışı çalışma testleri,Test,Yapılacak,2026-08-16,,,3
+K01304,P08,Saha iş emri iyileştirmesi,Analiz,Yapılacak,2026-07-29,,,2
+K01305,P08,Konum takibi servisi,Geliştirme,Yapılacak,2026-08-30,,,1
+K01306,P08,Çevrimdışı çalışma veri modeli,Geliştirme,Yapılacak,2026-07-11,,,8
+K01307,P08,Konum takibi doğrulaması,Analiz,Yapılacak,2026-08-29,,,3
+K01308,P08,Saha iş emri doğrulaması,Geliştirme,Yapılacak,2026-08-03,,,1
+K01309,P08,Konum takibi veri modeli,Test,Yapılacak,2026-08-06,,,3
+K01310,P08,Konum takibi iyileştirmesi,Geliştirme,Yapılacak,2026-07-25,,,3
+K01311,P08,Arıza bildirimi doğrulaması,Geliştirme,Yapılacak,2026-08-09,,,3
+K01312,P08,Çevrimdışı çalışma iyileştirmesi,Geliştirme,Yapılacak,2026-08-23,,,1
+K01313,P08,Fotoğraf ekleme raporu,Tasarım,Yapılacak,2026-08-17,,,3
+K01314,P08,Saha iş emri testleri,Tasarım,Yapılacak,2026-07-26,,,3
+K01315,P08,Saha iş emri doğrulaması,Tasarım,Yapılacak,2026-08-11,,,2
+K01316,P08,Arıza bildirimi entegrasyonu,Geliştirme,Yapılacak,2026-07-10,,,5
+K01317,P08,Konum takibi ekranı,Analiz,Yapılacak,2026-08-13,,,1
+K01318,P08,Fotoğraf ekleme raporu,Analiz,Yapılacak,2026-08-13,,,3
+K01319,P08,Fotoğraf ekleme entegrasyonu,Analiz,Yapılacak,2026-07-10,,,8
+K01320,P08,Saha iş emri veri modeli,Geliştirme,Yapılacak,2026-07-23,,,3
+K01321,P08,Arıza bildirimi iyileştirmesi,Geliştirme,Yapılacak,2026-07-22,,,1
+K01322,P08,Fotoğraf ekleme raporu,Geliştirme,Yapılacak,2026-07-22,,,3
+K01323,P08,Çevrimdışı çalışma testleri,Analiz,Yapılacak,2026-08-28,,,2
+K01324,P08,Saha iş emri testleri,Analiz,Yapılacak,2026-07-16,,,8
+K01325,P08,Konum takibi ekranı,Geliştirme,Yapılacak,2026-07-09,,,2
+K01326,P08,Çevrimdışı çalışma ekranı,Test,Yapılacak,2026-09-01,,,8
+K01327,P08,Çevrimdışı çalışma entegrasyonu,Tasarım,Yapılacak,2026-07-11,,,1
+K01328,P08,Arıza bildirimi iyileştirmesi,Geliştirme,Yapılacak,2026-08-22,,,5
+K01329,P08,Konum takibi doğrulaması,Test,Yapılacak,2026-08-17,,,5
+K01330,P08,Fotoğraf ekleme entegrasyonu,Geliştirme,Yapılacak,2026-07-28,,,8
+K01331,P08,Konum takibi veri modeli,Tasarım,Yapılacak,2026-07-23,,,2
+K01332,P08,Arıza bildirimi doğrulaması,Geliştirme,Yapılacak,2026-08-05,,,8
+K01333,P08,Saha iş emri servisi,Geliştirme,Yapılacak,2026-07-31,,,3
+K01334,P08,Konum takibi entegrasyonu,Geliştirme,Yapılacak,2026-07-08,,,8
+K01335,P08,Arıza bildirimi ekranı,Geliştirme,Yapılacak,2026-07-15,,,3
+K01336,P08,Saha iş emri servisi,Geliştirme,Yapılacak,2026-08-11,,,5
+K01337,P08,Fotoğraf ekleme servisi,Geliştirme,Yapılacak,2026-07-10,,,5
+K01338,P08,Saha iş emri raporu,Geliştirme,Yapılacak,2026-07-21,,,3
+K01339,P08,Arıza bildirimi raporu,Tasarım,Yapılacak,2026-09-01,,,1
+K01340,P08,Fotoğraf ekleme entegrasyonu,Geliştirme,Yapılacak,2026-07-15,,,2
+K01341,P08,Fotoğraf ekleme entegrasyonu,Analiz,Yapılacak,2026-07-15,,,2
+K01342,P08,Çevrimdışı çalışma testleri,Tasarım,Yapılacak,2026-08-16,,,3
+K01343,P08,Arıza bildirimi raporu,Geliştirme,Yapılacak,2026-07-16,,,3
+K01344,P08,Arıza bildirimi doğrulaması,Tasarım,Yapılacak,2026-08-15,,,1
+K01345,P08,Saha iş emri veri modeli,Test,Yapılacak,2026-07-28,,,3
+K01346,P08,Konum takibi doğrulaması,Test,Yapılacak,2026-07-23,,,1
+K01347,P08,Fotoğraf ekleme raporu,Geliştirme,Yapılacak,2026-07-27,,,3
+K01348,P08,Fotoğraf ekleme ekranı,Geliştirme,Yapılacak,2026-07-11,,,1
+K01349,P08,Fotoğraf ekleme iyileştirmesi,Analiz,Yapılacak,2026-08-31,,,8
+K01350,P08,Konum takibi testleri,Geliştirme,Yapılacak,2026-08-13,,,3
+K01351,P08,Arıza bildirimi iyileştirmesi,Tasarım,Yapılacak,2026-07-31,,,1
+K01352,P08,Konum takibi entegrasyonu,Analiz,Yapılacak,2026-08-27,,,3
+K01353,P08,Çevrimdışı çalışma iyileştirmesi,Tasarım,Yapılacak,2026-08-11,,,2
+K01354,P08,Arıza bildirimi servisi,Tasarım,Yapılacak,2026-08-28,,,1
+K01355,P08,Konum takibi servisi,Analiz,Yapılacak,2026-08-18,,,8
+K01356,P08,Konum takibi raporu,Analiz,Yapılacak,2026-08-28,,,3
+K01357,P08,Çevrimdışı çalışma ekranı,Analiz,Yapılacak,2026-08-02,,,1
+K01358,P08,Çevrimdışı çalışma veri modeli,Tasarım,Yapılacak,2026-09-04,,,5
+K01359,P08,Konum takibi entegrasyonu,Geliştirme,Yapılacak,2026-08-16,,,2
+K01360,P08,Arıza bildirimi testleri,Geliştirme,Yapılacak,2026-08-10,,,1
+K01361,P08,Fotoğraf ekleme raporu,Geliştirme,Yapılacak,2026-07-30,,,8
+K01362,P08,Çevrimdışı çalışma testleri,Geliştirme,Yapılacak,2026-08-20,,,3
+K01363,P08,Fotoğraf ekleme veri modeli,Geliştirme,Yapılacak,2026-07-25,,,2
+K01364,P08,Saha iş emri doğrulaması,Geliştirme,Yapılacak,2026-08-28,,,8
+K01365,P08,Arıza bildirimi testleri,Tasarım,Yapılacak,2026-07-21,,,3
+K01366,P08,Konum takibi doğrulaması,Analiz,Yapılacak,2026-07-14,,,1
+K01367,P08,Arıza bildirimi ekranı,Geliştirme,Yapılacak,2026-07-12,,,3
+K01368,P08,Arıza bildirimi veri modeli,Test,Yapılacak,2026-08-26,,,1
+K01369,P08,Saha iş emri doğrulaması,Geliştirme,Yapılacak,2026-07-22,,,8
+K01370,P08,Konum takibi veri modeli,Test,Yapılacak,2026-07-17,,,3
+K01371,P08,Fotoğraf ekleme doğrulaması,Geliştirme,Yapılacak,2026-08-10,,,3
+K01372,P08,Çevrimdışı çalışma servisi,Geliştirme,Yapılacak,2026-07-06,,,2
+K01373,P08,Konum takibi entegrasyonu,Analiz,Yapılacak,2026-07-15,,,1
+K01374,P08,Arıza bildirimi entegrasyonu,Analiz,Yapılacak,2026-07-08,,,3
+K01375,P08,Fotoğraf ekleme ekranı,Test,Yapılacak,2026-09-01,,,5
+K01376,P08,Arıza bildirimi entegrasyonu,Geliştirme,Yapılacak,2026-08-15,,,5
+K01377,P08,Çevrimdışı çalışma doğrulaması,Geliştirme,Yapılacak,2026-07-27,,,8
+K01378,P08,Konum takibi doğrulaması,Test,Yapılacak,2026-08-31,,,3
+K01379,P08,Arıza bildirimi veri modeli,Geliştirme,Yapılacak,2026-07-18,,,3
+K01380,P08,Çevrimdışı çalışma testleri,Analiz,Yapılacak,2026-08-11,,,3
+K01381,P08,Saha iş emri testleri,Analiz,Yapılacak,2026-07-07,,,5
+K01382,P08,Arıza bildirimi veri modeli,Analiz,Yapılacak,2026-08-10,,,5
+K01383,P08,Konum takibi iyileştirmesi,Geliştirme,Yapılacak,2026-07-06,,,2
+K01384,P08,Çevrimdışı çalışma raporu,Geliştirme,Yapılacak,2026-08-28,,,3
+K01385,P08,Arıza bildirimi raporu,Tasarım,Yapılacak,2026-08-08,,,3
+K01386,P08,Fotoğraf ekleme ekranı,Tasarım,Yapılacak,2026-08-17,,,8
+K01387,P08,Fotoğraf ekleme raporu,Geliştirme,Yapılacak,2026-08-29,,,5
+K01388,P08,Saha iş emri servisi,Geliştirme,Yapılacak,2026-08-04,,,2
+K01389,P08,Arıza bildirimi entegrasyonu,Geliştirme,Yapılacak,2026-07-18,,,5
+K01390,P08,Fotoğraf ekleme doğrulaması,Test,Yapılacak,2026-07-29,,,3
+K01391,P08,Fotoğraf ekleme veri modeli,Geliştirme,Yapılacak,2026-09-03,,,1
+K01392,P08,Çevrimdışı çalışma ekranı,Geliştirme,Yapılacak,2026-08-25,,,5
+K01393,P08,Saha iş emri doğrulaması,Geliştirme,Yapılacak,2026-08-10,,,3
+K01394,P08,Çevrimdışı çalışma ekranı,Geliştirme,İptal,2026-07-22,,2026-10-31,3
+K01395,P08,Konum takibi testleri,Geliştirme,İptal,2026-07-13,,2026-09-03,5
+K01396,P08,Çevrimdışı çalışma veri modeli,Geliştirme,İptal,2026-07-21,,2026-11-25,2
+K01397,P08,Arıza bildirimi raporu,Tasarım,İptal,2026-07-27,,2026-10-30,3
